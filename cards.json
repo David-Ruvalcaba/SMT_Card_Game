@@ -1,0 +1,5991 @@
+{
+  "demo": {
+    "magnetitePerTurn": 5,
+    "playerDeck": [
+      "fairy-jack-frost",
+      "fairy-pixie",
+      "fairy-high-pixie",
+      "jaki-black-frost",
+      "genma-cu-chulainn",
+      "divine-angel",
+      "jirae-hua-po",
+      "beast-nekomata"
+    ],
+    "opponentActive": "beast-cerberus",
+    "opponentDeck": [
+      "jaki-black-frost",
+      "beast-nekomata",
+      "jirae-hua-po",
+      "divine-angel",
+      "genma-cu-chulainn",
+      "fairy-high-pixie",
+      "fairy-pixie"
+    ]
+  },
+  "typeColors": {
+    "Amatsu": "#99cdec",
+    "Avatar": "#e88dd1",
+    "Avian": "#e275b9",
+    "Beast": "#78a3ec",
+    "Brute": "#9de374",
+    "Chaos": "#dd80d2",
+    "Deity": "#eaea73",
+    "Divine": "#dfe89b",
+    "Dragon": "#a0f0dc",
+    "Drake": "#8e9aee",
+    "Element": "#b476d9",
+    "Enigma": "#bd99e2",
+    "Entity": "#92e786",
+    "Fairy": "#7cd69e",
+    "Fallen": "#ece39f",
+    "Famed": "#e389f0",
+    "Femme": "#90d1e7",
+    "Fiend": "#e7818e",
+    "Flight": "#da86a6",
+    "Food": "#bae093",
+    "Foul": "#d6f088",
+    "Fury": "#f2a59a",
+    "Genma": "#9a9ae3",
+    "Ghost": "#9ff1a9",
+    "Godly": "#e8b99e",
+    "Herald": "#ea9cb0",
+    "Holy": "#aa85ea",
+    "Jaki": "#f1da96",
+    "Jirae": "#98ebcb",
+    "Kishin": "#e89797",
+    "Kunitsu": "#a5ebc8",
+    "Lady": "#c0e581",
+    "Megami": "#8d71e2",
+    "Night": "#f0a991",
+    "Nymph": "#95ec79",
+    "Raptor": "#ada5e6",
+    "Reaper": "#edd1a2",
+    "Snake": "#e283b2",
+    "Spirit": "#7ab1e7",
+    "Tree": "#d08de6",
+    "Tyrant": "#85db85",
+    "Undead": "#efb67d",
+    "Vermin": "#7fddeb",
+    "Vile": "#698aeb",
+    "Wilder": "#8eede1",
+    "Wood": "#8de0a2",
+    "Yoma": "#f2a0f2",
+    "Zealot": "#6ee7e7"
+  },
+  "cards": [
+    {
+      "id": "amatsu-amaterasu",
+      "type": "Amatsu",
+      "name": "Amaterasu",
+      "image": "Sprites/Demons/Amatsu/Status/Amaterasu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "amatsu-ame-no-uzume",
+      "type": "Amatsu",
+      "name": "Ame no Uzume",
+      "image": "Sprites/Demons/Amatsu/Status/Ame%20no%20Uzume.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "amatsu-omoikane",
+      "type": "Amatsu",
+      "name": "Omoikane",
+      "image": "Sprites/Demons/Amatsu/Status/Omoikane.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "amatsu-take-mikazuchi",
+      "type": "Amatsu",
+      "name": "Take-Mikazuchi",
+      "image": "Sprites/Demons/Amatsu/Status/Take-Mikazuchi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-anubis",
+      "type": "Avatar",
+      "name": "Anubis",
+      "image": "Sprites/Demons/Avatar/Status/Anubis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-barong",
+      "type": "Avatar",
+      "name": "Barong",
+      "image": "Sprites/Demons/Avatar/Status/Barong.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-chimera",
+      "type": "Avatar",
+      "name": "Chimera",
+      "image": "Sprites/Demons/Avatar/Status/Chimera.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-kaiming-shou",
+      "type": "Avatar",
+      "name": "Kaiming Shou",
+      "image": "Sprites/Demons/Avatar/Status/Kaiming%20Shou.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-kamapua-a",
+      "type": "Avatar",
+      "name": "Kamapua'a",
+      "image": "Sprites/Demons/Avatar/Status/Kamapua%27a.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-makami",
+      "type": "Avatar",
+      "name": "Makami",
+      "image": "Sprites/Demons/Avatar/Status/Makami.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-shiisaa",
+      "type": "Avatar",
+      "name": "Shiisaa",
+      "image": "Sprites/Demons/Avatar/Status/Shiisaa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-ukano-mitama",
+      "type": "Avatar",
+      "name": "Ukano Mitama",
+      "image": "Sprites/Demons/Avatar/Status/Ukano%20Mitama.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avatar-kampua-a",
+      "type": "Avatar",
+      "name": "Kampua'a",
+      "image": "Sprites/Demons/Avatar/Icons/Kampua%27a.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-feng-huang",
+      "type": "Avian",
+      "name": "Feng Huang",
+      "image": "Sprites/Demons/Avian/Status/Feng%20Huang.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-garuda",
+      "type": "Avian",
+      "name": "Garuda",
+      "image": "Sprites/Demons/Avian/Status/Garuda.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-hamsa",
+      "type": "Avian",
+      "name": "Hamsa",
+      "image": "Sprites/Demons/Avian/Status/Hamsa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-phoenix",
+      "type": "Avian",
+      "name": "Phoenix",
+      "image": "Sprites/Demons/Avian/Status/Phoenix.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-suparna",
+      "type": "Avian",
+      "name": "Suparna",
+      "image": "Sprites/Demons/Avian/Status/Suparna.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-thunderbird",
+      "type": "Avian",
+      "name": "Thunderbird",
+      "image": "Sprites/Demons/Avian/Status/Thunderbird.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-vidolfnir",
+      "type": "Avian",
+      "name": "Vidolfnir",
+      "image": "Sprites/Demons/Avian/Dialogue/Vidolfnir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-yatagarasu",
+      "type": "Avian",
+      "name": "Yatagarasu",
+      "image": "Sprites/Demons/Avian/Status/Yatagarasu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "avian-vidofnir",
+      "type": "Avian",
+      "name": "Vidofnir",
+      "image": "Sprites/Demons/Avian/Status/Vidofnir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-ammut",
+      "type": "Beast",
+      "name": "Ammut",
+      "image": "Sprites/Demons/Beast/Status/Ammut.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-asterius",
+      "type": "Beast",
+      "name": "Asterius",
+      "image": "Sprites/Demons/Beast/Status/Asterius.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-cerberus",
+      "type": "Beast",
+      "name": "Cerberus",
+      "image": "Sprites/Demons/Beast/Status/Cerberus.png",
+      "hp": 90,
+      "mp": 20,
+      "magnetite": 3,
+      "skills": [
+        {
+          "name": "Fire Breath",
+          "kind": "attack",
+          "mpCost": 5,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 22
+        },
+        {
+          "name": "Rally",
+          "kind": "support",
+          "mpCost": 3,
+          "target": {
+            "side": "self",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "hp",
+              "amount": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beast-dormarth",
+      "type": "Beast",
+      "name": "Dormarth",
+      "image": "Sprites/Demons/Beast/Status/Dormarth.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-gryphon",
+      "type": "Beast",
+      "name": "Gryphon",
+      "image": "Sprites/Demons/Beast/Status/Gryphon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-hairy-jack",
+      "type": "Beast",
+      "name": "Hairy Jack",
+      "image": "Sprites/Demons/Beast/Status/Hairy%20Jack.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-hsing-hsing",
+      "type": "Beast",
+      "name": "Hsing-Hsing",
+      "image": "Sprites/Demons/Beast/Status/Hsing-Hsing.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-inugami",
+      "type": "Beast",
+      "name": "Inugami",
+      "image": "Sprites/Demons/Beast/Status/Inugami.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-kabuso",
+      "type": "Beast",
+      "name": "Kabuso",
+      "image": "Sprites/Demons/Beast/Status/Kabuso.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-kaso",
+      "type": "Beast",
+      "name": "Kaso",
+      "image": "Sprites/Demons/Beast/Status/Kaso.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-minotaur",
+      "type": "Beast",
+      "name": "Minotaur",
+      "image": "Sprites/Demons/Beast/Status/Minotaur.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-nekomata",
+      "type": "Beast",
+      "name": "Nekomata",
+      "image": "Sprites/Demons/Beast/Status/Nekomata.png",
+      "hp": 74,
+      "mp": 22,
+      "magnetite": 2,
+      "skills": [
+        {
+          "name": "Claw Swipe",
+          "kind": "attack",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 17
+        },
+        {
+          "name": "Disrupt",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "mp",
+              "amount": -5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beast-orthrus",
+      "type": "Beast",
+      "name": "Orthrus",
+      "image": "Sprites/Demons/Beast/Status/Orthrus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "beast-stonka",
+      "type": "Beast",
+      "name": "Stonka",
+      "image": "Sprites/Demons/Beast/Status/Stonka.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-azumi",
+      "type": "Brute",
+      "name": "Azumi",
+      "image": "Sprites/Demons/Brute/Status/Azumi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-berserker",
+      "type": "Brute",
+      "name": "Berserker",
+      "image": "Sprites/Demons/Brute/Status/Berserker.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-bilwis",
+      "type": "Brute",
+      "name": "Bilwis",
+      "image": "Sprites/Demons/Brute/Status/Bilwis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-fuu-ki",
+      "type": "Brute",
+      "name": "Fuu-Ki",
+      "image": "Sprites/Demons/Brute/Status/Fuu-Ki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-kin-ki",
+      "type": "Brute",
+      "name": "Kin-Ki",
+      "image": "Sprites/Demons/Brute/Status/Kin-Ki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-momunofu",
+      "type": "Brute",
+      "name": "Momunofu",
+      "image": "Sprites/Demons/Brute/Status/Momunofu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-ongyo-ki",
+      "type": "Brute",
+      "name": "Ongyo-Ki",
+      "image": "Sprites/Demons/Brute/Status/Ongyo-Ki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-oni",
+      "type": "Brute",
+      "name": "Oni",
+      "image": "Sprites/Demons/Brute/Status/Oni.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-sui-ki",
+      "type": "Brute",
+      "name": "Sui-Ki",
+      "image": "Sprites/Demons/Brute/Status/Sui-Ki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-yaksha",
+      "type": "Brute",
+      "name": "Yaksha",
+      "image": "Sprites/Demons/Brute/Status/Yaksha.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-yamawaro",
+      "type": "Brute",
+      "name": "Yamawaro",
+      "image": "Sprites/Demons/Brute/Status/Yamawaro.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "brute-yomotsu-ikusa",
+      "type": "Brute",
+      "name": "Yomotsu Ikusa",
+      "image": "Sprites/Demons/Brute/Status/Yomotsu%20Ikusa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-apsu",
+      "type": "Deity",
+      "name": "Apsu",
+      "image": "Sprites/Demons/Deity/Status/Apsu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-baal",
+      "type": "Deity",
+      "name": "Baal",
+      "image": "Sprites/Demons/Deity/Status/Baal.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-hachiman",
+      "type": "Deity",
+      "name": "Hachiman",
+      "image": "Sprites/Demons/Deity/Status/Hachiman.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-inti",
+      "type": "Deity",
+      "name": "Inti",
+      "image": "Sprites/Demons/Deity/Status/Inti.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-lord-nandou",
+      "type": "Deity",
+      "name": "Lord Nandou",
+      "image": "Sprites/Demons/Deity/Status/Lord%20Nandou.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-mahamayuri",
+      "type": "Deity",
+      "name": "Mahamayuri",
+      "image": "Sprites/Demons/Deity/Status/Mahamayuri.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-odin",
+      "type": "Deity",
+      "name": "Odin",
+      "image": "Sprites/Demons/Deity/Status/Odin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-ometeotl",
+      "type": "Deity",
+      "name": "Ometeotl",
+      "image": "Sprites/Demons/Deity/Status/Ometeotl.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-osiris",
+      "type": "Deity",
+      "name": "Osiris",
+      "image": "Sprites/Demons/Deity/Status/Osiris.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-prometheus",
+      "type": "Deity",
+      "name": "Prometheus",
+      "image": "Sprites/Demons/Deity/Status/Prometheus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-thoth",
+      "type": "Deity",
+      "name": "Thoth",
+      "image": "Sprites/Demons/Deity/Status/Thoth.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deity-vishnu",
+      "type": "Deity",
+      "name": "Vishnu",
+      "image": "Sprites/Demons/Deity/Status/Vishnu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-angel",
+      "type": "Divine",
+      "name": "Angel",
+      "image": "Sprites/Demons/Divine/Status/Angel.png",
+      "hp": 68,
+      "mp": 26,
+      "magnetite": 2,
+      "skills": [
+        {
+          "name": "Light Strike",
+          "kind": "attack",
+          "mpCost": 5,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 17
+        },
+        {
+          "name": "Blessing",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "ally",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "magnetite",
+              "amount": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divine-archangel",
+      "type": "Divine",
+      "name": "Archangel",
+      "image": "Sprites/Demons/Divine/Status/Archangel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-cherub",
+      "type": "Divine",
+      "name": "Cherub",
+      "image": "Sprites/Demons/Divine/Status/Cherub.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-dominion",
+      "type": "Divine",
+      "name": "Dominion",
+      "image": "Sprites/Demons/Divine/Status/Dominion.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-power",
+      "type": "Divine",
+      "name": "Power",
+      "image": "Sprites/Demons/Divine/Status/Power.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-principality",
+      "type": "Divine",
+      "name": "Principality",
+      "image": "Sprites/Demons/Divine/Status/Principality.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-throne",
+      "type": "Divine",
+      "name": "Throne",
+      "image": "Sprites/Demons/Divine/Status/Throne.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "divine-virtue",
+      "type": "Divine",
+      "name": "Virtue",
+      "image": "Sprites/Demons/Divine/Status/Virtue.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-gucumatz",
+      "type": "Dragon",
+      "name": "Gucumatz",
+      "image": "Sprites/Demons/Dragon/Status/Gucumatz.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-huang-long",
+      "type": "Dragon",
+      "name": "Huang Long",
+      "image": "Sprites/Demons/Dragon/Status/Huang%20Long.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-illuyanka",
+      "type": "Dragon",
+      "name": "Illuyanka",
+      "image": "Sprites/Demons/Dragon/Status/Illuyanka.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-koga-saburo",
+      "type": "Dragon",
+      "name": "Koga Saburo",
+      "image": "Sprites/Demons/Dragon/Status/Koga%20Saburo.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-long",
+      "type": "Dragon",
+      "name": "Long",
+      "image": "Sprites/Demons/Dragon/Status/Long.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-makara",
+      "type": "Dragon",
+      "name": "Makara",
+      "image": "Sprites/Demons/Dragon/Status/Makara.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-patrimpas",
+      "type": "Dragon",
+      "name": "Patrimpas",
+      "image": "Sprites/Demons/Dragon/Status/Patrimpas.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-quetzalcoatl",
+      "type": "Dragon",
+      "name": "Quetzalcoatl",
+      "image": "Sprites/Demons/Dragon/Status/Quetzalcoatl.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "dragon-zhu-yin",
+      "type": "Dragon",
+      "name": "Zhu Yin",
+      "image": "Sprites/Demons/Dragon/Status/Zhu%20Yin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-bai-suzhen",
+      "type": "Drake",
+      "name": "Bai Suzhen",
+      "image": "Sprites/Demons/Drake/Status/Bai%20Suzhen.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-basilisk",
+      "type": "Drake",
+      "name": "Basilisk",
+      "image": "Sprites/Demons/Drake/Status/Basilisk.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-fafnir",
+      "type": "Drake",
+      "name": "Fafnir",
+      "image": "Sprites/Demons/Drake/Status/Fafnir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-kingu",
+      "type": "Drake",
+      "name": "Kingu",
+      "image": "Sprites/Demons/Drake/Status/Kingu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-mushussu",
+      "type": "Drake",
+      "name": "Mushussu",
+      "image": "Sprites/Demons/Drake/Status/Mushussu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-niddhoggr",
+      "type": "Drake",
+      "name": "Niddhoggr",
+      "image": "Sprites/Demons/Drake/Status/Niddhoggr.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-python",
+      "type": "Drake",
+      "name": "Python",
+      "image": "Sprites/Demons/Drake/Status/Python.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-tiamat",
+      "type": "Drake",
+      "name": "Tiamat",
+      "image": "Sprites/Demons/Drake/Status/Tiamat.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-toubyou",
+      "type": "Drake",
+      "name": "Toubyou",
+      "image": "Sprites/Demons/Drake/Status/Toubyou.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-vasuki",
+      "type": "Drake",
+      "name": "Vasuki",
+      "image": "Sprites/Demons/Drake/Status/Vasuki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-ym",
+      "type": "Drake",
+      "name": "Ym",
+      "image": "Sprites/Demons/Drake/Status/Ym.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "drake-zhu-tun-she",
+      "type": "Drake",
+      "name": "Zhu Tun She",
+      "image": "Sprites/Demons/Drake/Status/Zhu%20Tun%20She.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-aeros",
+      "type": "Element",
+      "name": "Aeros",
+      "image": "Sprites/Demons/Element/Status/Aeros.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-aquans",
+      "type": "Element",
+      "name": "Aquans",
+      "image": "Sprites/Demons/Element/Status/Aquans.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-erthys",
+      "type": "Element",
+      "name": "Erthys",
+      "image": "Sprites/Demons/Element/Status/Erthys.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-flaemis",
+      "type": "Element",
+      "name": "Flaemis",
+      "image": "Sprites/Demons/Element/Status/Flaemis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-gnome",
+      "type": "Element",
+      "name": "Gnome",
+      "image": "Sprites/Demons/Element/Status/Gnome.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-salamander",
+      "type": "Element",
+      "name": "Salamander",
+      "image": "Sprites/Demons/Element/Status/Salamander.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-sylph",
+      "type": "Element",
+      "name": "Sylph",
+      "image": "Sprites/Demons/Element/Status/Sylph.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "element-undine",
+      "type": "Element",
+      "name": "Undine",
+      "image": "Sprites/Demons/Element/Status/Undine.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "enigma-futotama",
+      "type": "Enigma",
+      "name": "Futotama",
+      "image": "Sprites/Demons/Enigma/Status/Futotama.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "enigma-kama",
+      "type": "Enigma",
+      "name": "Kama",
+      "image": "Sprites/Demons/Enigma/Status/Kama.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "enigma-kanbari",
+      "type": "Enigma",
+      "name": "Kanbari",
+      "image": "Sprites/Demons/Enigma/Status/Kanbari.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "enigma-kangiten",
+      "type": "Enigma",
+      "name": "Kangiten",
+      "image": "Sprites/Demons/Enigma/Status/Kangiten.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "enigma-kinmamon",
+      "type": "Enigma",
+      "name": "Kinmamon",
+      "image": "Sprites/Demons/Enigma/Status/Kinmamon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-demonee-ho",
+      "type": "Fairy",
+      "name": "Demonee-ho",
+      "image": "Sprites/Demons/Fairy/Status/Demonee-ho.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-goblin",
+      "type": "Fairy",
+      "name": "Goblin",
+      "image": "Sprites/Demons/Fairy/Status/Goblin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-high-pixie",
+      "type": "Fairy",
+      "name": "High Pixie",
+      "image": "Sprites/Demons/Fairy/Status/High%20Pixie.png",
+      "hp": 65,
+      "mp": 30,
+      "magnetite": 2,
+      "skills": [
+        {
+          "name": "Zionga",
+          "kind": "attack",
+          "mpCost": 6,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 21
+        },
+        {
+          "name": "Mana Gift",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "ally",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "mp",
+              "amount": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fairy-jack-frost",
+      "type": "Fairy",
+      "name": "Jack Frost",
+      "image": "Sprites/Demons/Fairy/Status/Jack%20Frost.png",
+      "hp": 80,
+      "mp": 30,
+      "magnetite": 2,
+      "skills": [
+        {
+          "name": "Bufu",
+          "kind": "attack",
+          "mpCost": 5,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 18
+        },
+        {
+          "name": "Chill",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "mp",
+              "amount": -6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fairy-kelpie",
+      "type": "Fairy",
+      "name": "Kelpie",
+      "image": "Sprites/Demons/Fairy/Status/Kelpie.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-lorelei",
+      "type": "Fairy",
+      "name": "Lorelei",
+      "image": "Sprites/Demons/Fairy/Status/Lorelei.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-nadja",
+      "type": "Fairy",
+      "name": "Nadja",
+      "image": "Sprites/Demons/Fairy/Status/Nadja.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-napaea",
+      "type": "Fairy",
+      "name": "Napaea",
+      "image": "Sprites/Demons/Fairy/Status/Napaea.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-oberon",
+      "type": "Fairy",
+      "name": "Oberon",
+      "image": "Sprites/Demons/Fairy/Status/Oberon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-oread",
+      "type": "Fairy",
+      "name": "Oread",
+      "image": "Sprites/Demons/Fairy/Status/Oread.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-pixie",
+      "type": "Fairy",
+      "name": "Pixie",
+      "image": "Sprites/Demons/Fairy/Status/Pixie.png",
+      "hp": 55,
+      "mp": 28,
+      "magnetite": 1,
+      "skills": [
+        {
+          "name": "Zio",
+          "kind": "attack",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 13
+        },
+        {
+          "name": "Dia",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "ally",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "hp",
+              "amount": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fairy-pyro-jack",
+      "type": "Fairy",
+      "name": "Pyro Jack",
+      "image": "Sprites/Demons/Fairy/Status/Pyro%20Jack.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-setanta",
+      "type": "Fairy",
+      "name": "Setanta",
+      "image": "Sprites/Demons/Fairy/Status/Setanta.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-silky",
+      "type": "Fairy",
+      "name": "Silky",
+      "image": "Sprites/Demons/Fairy/Status/Silky.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-spriggan",
+      "type": "Fairy",
+      "name": "Spriggan",
+      "image": "Sprites/Demons/Fairy/Status/Spriggan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-titania",
+      "type": "Fairy",
+      "name": "Titania",
+      "image": "Sprites/Demons/Fairy/Status/Titania.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fairy-vivian",
+      "type": "Fairy",
+      "name": "Vivian",
+      "image": "Sprites/Demons/Fairy/Status/Vivian.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-barbatos",
+      "type": "Fallen",
+      "name": "Barbatos",
+      "image": "Sprites/Demons/Fallen/Status/Barbatos.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-bifrons",
+      "type": "Fallen",
+      "name": "Bifrons",
+      "image": "Sprites/Demons/Fallen/Status/Bifrons.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-botis",
+      "type": "Fallen",
+      "name": "Botis",
+      "image": "Sprites/Demons/Fallen/Status/Botis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-dantalian",
+      "type": "Fallen",
+      "name": "Dantalian",
+      "image": "Sprites/Demons/Fallen/Status/Dantalian.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-decarabia",
+      "type": "Fallen",
+      "name": "Decarabia",
+      "image": "Sprites/Demons/Fallen/Status/Decarabia.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-gemori",
+      "type": "Fallen",
+      "name": "Gemori",
+      "image": "Sprites/Demons/Fallen/Status/Gemori.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-halphas",
+      "type": "Fallen",
+      "name": "Halphas",
+      "image": "Sprites/Demons/Fallen/Status/Halphas.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-melchom",
+      "type": "Fallen",
+      "name": "Melchom",
+      "image": "Sprites/Demons/Fallen/Status/Melchom.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-mitra",
+      "type": "Fallen",
+      "name": "Mitra",
+      "image": "Sprites/Demons/Fallen/Status/Mitra.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-murmur",
+      "type": "Fallen",
+      "name": "Murmur",
+      "image": "Sprites/Demons/Fallen/Status/Murmur.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-nebiros",
+      "type": "Fallen",
+      "name": "Nebiros",
+      "image": "Sprites/Demons/Fallen/Status/Nebiros.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-orias",
+      "type": "Fallen",
+      "name": "Orias",
+      "image": "Sprites/Demons/Fallen/Status/Orias.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-ose",
+      "type": "Fallen",
+      "name": "Ose",
+      "image": "Sprites/Demons/Fallen/Status/Ose.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-samael",
+      "type": "Fallen",
+      "name": "Samael",
+      "image": "Sprites/Demons/Fallen/Status/Samael.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fallen-shax",
+      "type": "Fallen",
+      "name": "Shax",
+      "image": "Sprites/Demons/Fallen/Status/Shax.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-hagen",
+      "type": "Famed",
+      "name": "Hagen",
+      "image": "Sprites/Demons/Famed/Status/Hagen.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-huang-di",
+      "type": "Famed",
+      "name": "Huang Di",
+      "image": "Sprites/Demons/Famed/Status/Huang%20Di.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-jeanne-d-arc",
+      "type": "Famed",
+      "name": "Jeanne d'Arc",
+      "image": "Sprites/Demons/Famed/Status/Jeanne%20d%27Arc.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-kanseiteikun",
+      "type": "Famed",
+      "name": "Kanseiteikun",
+      "image": "Sprites/Demons/Famed/Status/Kanseiteikun.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-lanling-wang",
+      "type": "Famed",
+      "name": "Lanling Wang",
+      "image": "Sprites/Demons/Famed/Status/Lanling%20Wang.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-michizane",
+      "type": "Famed",
+      "name": "Michizane",
+      "image": "Sprites/Demons/Famed/Status/Michizane.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-rama",
+      "type": "Famed",
+      "name": "Rama",
+      "image": "Sprites/Demons/Famed/Status/Rama.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-siegfried",
+      "type": "Famed",
+      "name": "Siegfried",
+      "image": "Sprites/Demons/Famed/Status/Siegfried.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-tenkai",
+      "type": "Famed",
+      "name": "Tenkai",
+      "image": "Sprites/Demons/Famed/Status/Tenkai.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-tokisada",
+      "type": "Famed",
+      "name": "Tokisada",
+      "image": "Sprites/Demons/Famed/Status/Tokisada.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-yamato-takeru",
+      "type": "Famed",
+      "name": "Yamato Takeru",
+      "image": "Sprites/Demons/Famed/Status/Yamato%20Takeru.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "famed-yoshitsune",
+      "type": "Famed",
+      "name": "Yoshitsune",
+      "image": "Sprites/Demons/Famed/Status/Yoshitsune.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-atropos",
+      "type": "Femme",
+      "name": "Atropos",
+      "image": "Sprites/Demons/Femme/Status/Atropos.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-clotho",
+      "type": "Femme",
+      "name": "Clotho",
+      "image": "Sprites/Demons/Femme/Status/Clotho.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-dakini",
+      "type": "Femme",
+      "name": "Dakini",
+      "image": "Sprites/Demons/Femme/Status/Dakini.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-kali",
+      "type": "Femme",
+      "name": "Kali",
+      "image": "Sprites/Demons/Femme/Status/Kali.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-lachesis",
+      "type": "Femme",
+      "name": "Lachesis",
+      "image": "Sprites/Demons/Femme/Status/Lachesis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-leanan-sidhe",
+      "type": "Femme",
+      "name": "Leanan Sidhe",
+      "image": "Sprites/Demons/Femme/Status/Leanan%20Sidhe.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-medusa",
+      "type": "Femme",
+      "name": "Medusa",
+      "image": "Sprites/Demons/Femme/Status/Medusa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-rangda",
+      "type": "Femme",
+      "name": "Rangda",
+      "image": "Sprites/Demons/Femme/Status/Rangda.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-shikome",
+      "type": "Femme",
+      "name": "Shikome",
+      "image": "Sprites/Demons/Femme/Status/Shikome.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-strix",
+      "type": "Femme",
+      "name": "Strix",
+      "image": "Sprites/Demons/Femme/Status/Strix.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-taraka",
+      "type": "Femme",
+      "name": "Taraka",
+      "image": "Sprites/Demons/Femme/Status/Taraka.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "femme-yuki-jyorou",
+      "type": "Femme",
+      "name": "Yuki Jyorou",
+      "image": "Sprites/Demons/Femme/Status/Yuki%20Jyorou.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-black-rider",
+      "type": "Fiend",
+      "name": "Black Rider",
+      "image": "Sprites/Demons/Fiend/Status/Black%20Rider.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-chemtrail",
+      "type": "Fiend",
+      "name": "Chemtrail",
+      "image": "Sprites/Demons/Fiend/Status/Chemtrail.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-david",
+      "type": "Fiend",
+      "name": "David",
+      "image": "Sprites/Demons/Fiend/Status/David.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-matador",
+      "type": "Fiend",
+      "name": "Matador",
+      "image": "Sprites/Demons/Fiend/Status/Matador.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-mother-harlot",
+      "type": "Fiend",
+      "name": "Mother Harlot",
+      "image": "Sprites/Demons/Fiend/Status/Mother%20Harlot.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-pale-rider",
+      "type": "Fiend",
+      "name": "Pale Rider",
+      "image": "Sprites/Demons/Fiend/Status/Pale%20Rider.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-plasma",
+      "type": "Fiend",
+      "name": "Plasma",
+      "image": "Sprites/Demons/Fiend/Status/Plasma.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-red-rider",
+      "type": "Fiend",
+      "name": "Red Rider",
+      "image": "Sprites/Demons/Fiend/Status/Red%20Rider.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-trumpeter",
+      "type": "Fiend",
+      "name": "Trumpeter",
+      "image": "Sprites/Demons/Fiend/Status/Trumpeter.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fiend-white-rider",
+      "type": "Fiend",
+      "name": "White Rider",
+      "image": "Sprites/Demons/Fiend/Status/White%20Rider.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-caladrius",
+      "type": "Flight",
+      "name": "Caladrius",
+      "image": "Sprites/Demons/Flight/Status/Caladrius.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-da-peng",
+      "type": "Flight",
+      "name": "Da Peng",
+      "image": "Sprites/Demons/Flight/Status/Da%20Peng.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-gu-huo-niao",
+      "type": "Flight",
+      "name": "Gu Huo Niao",
+      "image": "Sprites/Demons/Flight/Status/Gu%20Huo%20Niao.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-harpy",
+      "type": "Flight",
+      "name": "Harpy",
+      "image": "Sprites/Demons/Flight/Status/Harpy.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-rukh",
+      "type": "Flight",
+      "name": "Rukh",
+      "image": "Sprites/Demons/Flight/Status/Rukh.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-tangata-manu",
+      "type": "Flight",
+      "name": "Tangata Manu",
+      "image": "Sprites/Demons/Flight/Status/Tangata%20Manu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-tuo-fei",
+      "type": "Flight",
+      "name": "Tuo Fei",
+      "image": "Sprites/Demons/Flight/Dialogue/Tuo%20Fei.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "flight-tuofei",
+      "type": "Flight",
+      "name": "Tuofei",
+      "image": "Sprites/Demons/Flight/Status/Tuofei.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-chupacabra",
+      "type": "Food",
+      "name": "Chupacabra",
+      "image": "Sprites/Demons/Food/Status/Chupacabra.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-hare-of-inaba",
+      "type": "Food",
+      "name": "Hare of Inaba",
+      "image": "Sprites/Demons/Food/Status/Hare%20of%20Inaba.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-katakirauwa",
+      "type": "Food",
+      "name": "Katakirauwa",
+      "image": "Sprites/Demons/Food/Status/Katakirauwa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-kuda",
+      "type": "Food",
+      "name": "Kuda",
+      "image": "Sprites/Demons/Food/Status/Kuda.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-mamedanuki",
+      "type": "Food",
+      "name": "Mamedanuki",
+      "image": "Sprites/Demons/Food/Status/Mamedanuki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "food-onmoraki",
+      "type": "Food",
+      "name": "Onmoraki",
+      "image": "Sprites/Demons/Food/Status/Onmoraki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-hooligan",
+      "type": "Foul",
+      "name": "Hooligan",
+      "image": "Sprites/Demons/Foul/Status/Hooligan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-jack-the-ripper",
+      "type": "Foul",
+      "name": "Jack the Ripper",
+      "image": "Sprites/Demons/Foul/Status/Jack%20the%20Ripper.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-mad-gasser",
+      "type": "Foul",
+      "name": "Mad Gasser",
+      "image": "Sprites/Demons/Foul/Status/Mad%20Gasser.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-night-stalker",
+      "type": "Foul",
+      "name": "Night Stalker",
+      "image": "Sprites/Demons/Foul/Status/Night%20Stalker.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-slime",
+      "type": "Foul",
+      "name": "Slime",
+      "image": "Sprites/Demons/Foul/Status/Slime.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "foul-tattooed-man",
+      "type": "Foul",
+      "name": "Tattooed Man",
+      "image": "Sprites/Demons/Foul/Status/Tattooed%20Man.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-ares",
+      "type": "Fury",
+      "name": "Ares",
+      "image": "Sprites/Demons/Fury/Status/Ares.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-asura",
+      "type": "Fury",
+      "name": "Asura",
+      "image": "Sprites/Demons/Fury/Status/Asura.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-beiji-weng",
+      "type": "Fury",
+      "name": "Beiji-Weng",
+      "image": "Sprites/Demons/Fury/Status/Beiji-Weng.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-chernobog",
+      "type": "Fury",
+      "name": "Chernobog",
+      "image": "Sprites/Demons/Fury/Status/Chernobog.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-kartikeya",
+      "type": "Fury",
+      "name": "Kartikeya",
+      "image": "Sprites/Demons/Fury/Status/Kartikeya.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-masakado-s-shadow",
+      "type": "Fury",
+      "name": "Masakado's Shadow",
+      "image": "Sprites/Demons/Fury/Status/Masakado%27s%20Shadow.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-masakado",
+      "type": "Fury",
+      "name": "Masakado",
+      "image": "Sprites/Demons/Fury/Status/Masakado.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-shiva",
+      "type": "Fury",
+      "name": "Shiva",
+      "image": "Sprites/Demons/Fury/Status/Shiva.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-susano-o",
+      "type": "Fury",
+      "name": "Susano-o",
+      "image": "Sprites/Demons/Fury/Status/Susano-o.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-tonatiuh",
+      "type": "Fury",
+      "name": "Tonatiuh",
+      "image": "Sprites/Demons/Fury/Status/Tonatiuh.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "fury-wu-kong",
+      "type": "Fury",
+      "name": "Wu Kong",
+      "image": "Sprites/Demons/Fury/Status/Wu%20Kong.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-baldur",
+      "type": "Genma",
+      "name": "Baldur",
+      "image": "Sprites/Demons/Genma/Status/Baldur.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-cu-chulainn",
+      "type": "Genma",
+      "name": "Cu Chulainn",
+      "image": "Sprites/Demons/Genma/Status/Cu%20Chulainn.png",
+      "hp": 85,
+      "mp": 22,
+      "magnetite": 3,
+      "skills": [
+        {
+          "name": "Gae Bolg",
+          "kind": "attack",
+          "mpCost": 5,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 23
+        },
+        {
+          "name": "Field Aid",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "ally",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "hp",
+              "amount": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genma-frost-ace",
+      "type": "Genma",
+      "name": "Frost Ace",
+      "image": "Sprites/Demons/Genma/Status/Frost%20Ace.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-hanuman",
+      "type": "Genma",
+      "name": "Hanuman",
+      "image": "Sprites/Demons/Genma/Status/Hanuman.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-heimdall",
+      "type": "Genma",
+      "name": "Heimdall",
+      "image": "Sprites/Demons/Genma/Status/Heimdall.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-ictinike",
+      "type": "Genma",
+      "name": "Ictinike",
+      "image": "Sprites/Demons/Genma/Status/Ictinike.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-jarilo",
+      "type": "Genma",
+      "name": "Jarilo",
+      "image": "Sprites/Demons/Genma/Status/Jarilo.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-kresnik",
+      "type": "Genma",
+      "name": "Kresnik",
+      "image": "Sprites/Demons/Genma/Status/Kresnik.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-kurama-tengu",
+      "type": "Genma",
+      "name": "Kurama Tengu",
+      "image": "Sprites/Demons/Genma/Status/Kurama%20Tengu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-nata-taishi",
+      "type": "Genma",
+      "name": "Nata Taishi",
+      "image": "Sprites/Demons/Genma/Status/Nata%20Taishi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-tam-lin",
+      "type": "Genma",
+      "name": "Tam Lin",
+      "image": "Sprites/Demons/Genma/Status/Tam%20Lin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "genma-tlaloc",
+      "type": "Genma",
+      "name": "Tlaloc",
+      "image": "Sprites/Demons/Genma/Status/Tlaloc.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-churel",
+      "type": "Ghost",
+      "name": "Churel",
+      "image": "Sprites/Demons/Ghost/Status/Churel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-dullahan",
+      "type": "Ghost",
+      "name": "Dullahan",
+      "image": "Sprites/Demons/Ghost/Status/Dullahan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-enku",
+      "type": "Ghost",
+      "name": "Enku",
+      "image": "Sprites/Demons/Ghost/Status/Enku.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-ghoul",
+      "type": "Ghost",
+      "name": "Ghoul",
+      "image": "Sprites/Demons/Ghost/Status/Ghoul.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-kudlak",
+      "type": "Ghost",
+      "name": "Kudlak",
+      "image": "Sprites/Demons/Ghost/Status/Kudlak.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-mou-ryo",
+      "type": "Ghost",
+      "name": "Mou-Ryo",
+      "image": "Sprites/Demons/Ghost/Dialogue/Mou-Ryo.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-obariyon",
+      "type": "Ghost",
+      "name": "Obariyon",
+      "image": "Sprites/Demons/Ghost/Status/Obariyon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-preta",
+      "type": "Ghost",
+      "name": "Preta",
+      "image": "Sprites/Demons/Ghost/Status/Preta.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-strigoii",
+      "type": "Ghost",
+      "name": "Strigoii",
+      "image": "Sprites/Demons/Ghost/Status/Strigoii.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-vetala",
+      "type": "Ghost",
+      "name": "Vetala",
+      "image": "Sprites/Demons/Ghost/Status/Vetala.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "ghost-mou-ryou",
+      "type": "Ghost",
+      "name": "Mou-Ryou",
+      "image": "Sprites/Demons/Ghost/Status/Mou-Ryou.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-aniel",
+      "type": "Herald",
+      "name": "Aniel",
+      "image": "Sprites/Demons/Herald/Status/Aniel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-azrael",
+      "type": "Herald",
+      "name": "Azrael",
+      "image": "Sprites/Demons/Herald/Status/Azrael.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-gabriel",
+      "type": "Herald",
+      "name": "Gabriel",
+      "image": "Sprites/Demons/Herald/Status/Gabriel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-israfel",
+      "type": "Herald",
+      "name": "Israfel",
+      "image": "Sprites/Demons/Herald/Status/Israfel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-kazfiel",
+      "type": "Herald",
+      "name": "Kazfiel",
+      "image": "Sprites/Demons/Herald/Status/Kazfiel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-lailah",
+      "type": "Herald",
+      "name": "Lailah",
+      "image": "Sprites/Demons/Herald/Status/Lailah.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-mastema",
+      "type": "Herald",
+      "name": "Mastema",
+      "image": "Sprites/Demons/Herald/Status/Mastema.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-metatron",
+      "type": "Herald",
+      "name": "Metatron",
+      "image": "Sprites/Demons/Herald/Status/Metatron.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-michael",
+      "type": "Herald",
+      "name": "Michael",
+      "image": "Sprites/Demons/Herald/Status/Michael.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-raphael",
+      "type": "Herald",
+      "name": "Raphael",
+      "image": "Sprites/Demons/Herald/Status/Raphael.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-seraph",
+      "type": "Herald",
+      "name": "Seraph",
+      "image": "Sprites/Demons/Herald/Status/Seraph.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-sraosha",
+      "type": "Herald",
+      "name": "Sraosha",
+      "image": "Sprites/Demons/Herald/Status/Sraosha.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-uriel",
+      "type": "Herald",
+      "name": "Uriel",
+      "image": "Sprites/Demons/Herald/Status/Uriel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "herald-victor",
+      "type": "Herald",
+      "name": "Victor",
+      "image": "Sprites/Demons/Herald/Status/Victor.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-airavata",
+      "type": "Holy",
+      "name": "Airavata",
+      "image": "Sprites/Demons/Holy/Status/Airavata.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-apis",
+      "type": "Holy",
+      "name": "Apis",
+      "image": "Sprites/Demons/Holy/Status/Apis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-baihu",
+      "type": "Holy",
+      "name": "Baihu",
+      "image": "Sprites/Demons/Holy/Status/Baihu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-heqet",
+      "type": "Holy",
+      "name": "Heqet",
+      "image": "Sprites/Demons/Holy/Status/Heqet.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-pabilsag",
+      "type": "Holy",
+      "name": "Pabilsag",
+      "image": "Sprites/Demons/Holy/Status/Pabilsag.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-qing-niugai",
+      "type": "Holy",
+      "name": "Qing Niugai",
+      "image": "Sprites/Demons/Holy/Status/Qing%20Niugai.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-sleipnir",
+      "type": "Holy",
+      "name": "Sleipnir",
+      "image": "Sprites/Demons/Holy/Dialogue/Sleipnir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-sphinx",
+      "type": "Holy",
+      "name": "Sphinx",
+      "image": "Sprites/Demons/Holy/Status/Sphinx.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "holy-slepnir",
+      "type": "Holy",
+      "name": "Slepnir",
+      "image": "Sprites/Demons/Holy/Status/Slepnir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-black-frost",
+      "type": "Jaki",
+      "name": "Black Frost",
+      "image": "Sprites/Demons/Jaki/Status/Black%20Frost.png",
+      "hp": 82,
+      "mp": 28,
+      "magnetite": 3,
+      "skills": [
+        {
+          "name": "Bufula",
+          "kind": "attack",
+          "mpCost": 6,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 24
+        },
+        {
+          "name": "Cold Snap",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "mp",
+              "amount": -7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jaki-girimekhala",
+      "type": "Jaki",
+      "name": "Girimekhala",
+      "image": "Sprites/Demons/Jaki/Status/Girimekhala.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-gremlin",
+      "type": "Jaki",
+      "name": "Gremlin",
+      "image": "Sprites/Demons/Jaki/Status/Gremlin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-grendel",
+      "type": "Jaki",
+      "name": "Grendel",
+      "image": "Sprites/Demons/Jaki/Status/Grendel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-hekatoncheires",
+      "type": "Jaki",
+      "name": "Hekatoncheires",
+      "image": "Sprites/Demons/Jaki/Status/Hekatoncheires.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-ippon-datara",
+      "type": "Jaki",
+      "name": "Ippon-Datara",
+      "image": "Sprites/Demons/Jaki/Status/Ippon-Datara.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-lham-dearg",
+      "type": "Jaki",
+      "name": "Lham Dearg",
+      "image": "Sprites/Demons/Jaki/Status/Lham%20Dearg.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-ogre",
+      "type": "Jaki",
+      "name": "Ogre",
+      "image": "Sprites/Demons/Jaki/Status/Ogre.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-rakshasa",
+      "type": "Jaki",
+      "name": "Rakshasa",
+      "image": "Sprites/Demons/Jaki/Status/Rakshasa.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jaki-wendigo",
+      "type": "Jaki",
+      "name": "Wendigo",
+      "image": "Sprites/Demons/Jaki/Status/Wendigo.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-dwarf",
+      "type": "Jirae",
+      "name": "Dwarf",
+      "image": "Sprites/Demons/Jirae/Status/Dwarf.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-gogmagog",
+      "type": "Jirae",
+      "name": "Gogmagog",
+      "image": "Sprites/Demons/Jirae/Status/Gogmagog.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-hua-po",
+      "type": "Jirae",
+      "name": "Hua Po",
+      "image": "Sprites/Demons/Jirae/Status/Hua%20Po.png",
+      "hp": 61,
+      "mp": 26,
+      "magnetite": 2,
+      "skills": [
+        {
+          "name": "Agi",
+          "kind": "attack",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "damage": 16
+        },
+        {
+          "name": "Ember Seal",
+          "kind": "support",
+          "mpCost": 4,
+          "target": {
+            "side": "enemy",
+            "count": 1
+          },
+          "effects": [
+            {
+              "stat": "magnetite",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jirae-knocker",
+      "type": "Jirae",
+      "name": "Knocker",
+      "image": "Sprites/Demons/Jirae/Status/Knocker.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-kuebiko",
+      "type": "Jirae",
+      "name": "Kuebiko",
+      "image": "Sprites/Demons/Jirae/Status/Kuebiko.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-kwancha",
+      "type": "Jirae",
+      "name": "Kwancha",
+      "image": "Sprites/Demons/Jirae/Status/Kwancha.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-sudama",
+      "type": "Jirae",
+      "name": "Sudama",
+      "image": "Sprites/Demons/Jirae/Status/Sudama.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-titan",
+      "type": "Jirae",
+      "name": "Titan",
+      "image": "Sprites/Demons/Jirae/Status/Titan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-tlaltecuhtli",
+      "type": "Jirae",
+      "name": "Tlaltecuhtli",
+      "image": "Sprites/Demons/Jirae/Status/Tlaltecuhtli.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "jirae-tsuchigumo",
+      "type": "Jirae",
+      "name": "Tsuchigumo",
+      "image": "Sprites/Demons/Jirae/Status/Tsuchigumo.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-bishamonten",
+      "type": "Kishin",
+      "name": "Bishamonten",
+      "image": "Sprites/Demons/Kishin/Status/Bishamonten.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-jikokuten",
+      "type": "Kishin",
+      "name": "Jikokuten",
+      "image": "Sprites/Demons/Kishin/Status/Jikokuten.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-koumokuten",
+      "type": "Kishin",
+      "name": "Koumokuten",
+      "image": "Sprites/Demons/Kishin/Status/Koumokuten.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-marici",
+      "type": "Kishin",
+      "name": "Marici",
+      "image": "Sprites/Demons/Kishin/Status/Marici.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-thor",
+      "type": "Kishin",
+      "name": "Thor",
+      "image": "Sprites/Demons/Kishin/Status/Thor.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-zhong-kui",
+      "type": "Kishin",
+      "name": "Zhong Kui",
+      "image": "Sprites/Demons/Kishin/Status/Zhong%20Kui.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kishin-zouchouten",
+      "type": "Kishin",
+      "name": "Zouchouten",
+      "image": "Sprites/Demons/Kishin/Status/Zouchouten.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-arahabaki",
+      "type": "Kunitsu",
+      "name": "Arahabaki",
+      "image": "Sprites/Demons/Kunitsu/Status/Arahabaki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-hitokotonushi",
+      "type": "Kunitsu",
+      "name": "Hitokotonushi",
+      "image": "Sprites/Demons/Kunitsu/Status/Hitokotonushi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-kushinada-hime",
+      "type": "Kunitsu",
+      "name": "Kushinada-Hime",
+      "image": "Sprites/Demons/Kunitsu/Dialogue/Kushinada-Hime.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-okuninushi",
+      "type": "Kunitsu",
+      "name": "Okuninushi",
+      "image": "Sprites/Demons/Kunitsu/Status/Okuninushi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-oumitsunu",
+      "type": "Kunitsu",
+      "name": "Oumitsunu",
+      "image": "Sprites/Demons/Kunitsu/Status/Oumitsunu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-take-minakata",
+      "type": "Kunitsu",
+      "name": "Take-Minakata",
+      "image": "Sprites/Demons/Kunitsu/Status/Take-Minakata.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kunitsu-kushinada-hime-2",
+      "type": "Kunitsu",
+      "name": "Kushinada-hime",
+      "image": "Sprites/Demons/Kunitsu/Status/Kushinada-hime.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-asherah",
+      "type": "Lady",
+      "name": "Asherah",
+      "image": "Sprites/Demons/Lady/Status/Asherah.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-black-maria",
+      "type": "Lady",
+      "name": "Black Maria",
+      "image": "Sprites/Demons/Lady/Status/Black%20Maria.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-diana",
+      "type": "Lady",
+      "name": "Diana",
+      "image": "Sprites/Demons/Lady/Status/Diana.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-dzelarhons",
+      "type": "Lady",
+      "name": "Dzelarhons",
+      "image": "Sprites/Demons/Lady/Status/Dzelarhons.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-hariti",
+      "type": "Lady",
+      "name": "Hariti",
+      "image": "Sprites/Demons/Lady/Status/Hariti.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-isis",
+      "type": "Lady",
+      "name": "Isis",
+      "image": "Sprites/Demons/Lady/Status/Isis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-pele",
+      "type": "Lady",
+      "name": "Pele",
+      "image": "Sprites/Demons/Lady/Status/Pele.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-sedna",
+      "type": "Lady",
+      "name": "Sedna",
+      "image": "Sprites/Demons/Lady/Status/Sedna.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-skadi",
+      "type": "Lady",
+      "name": "Skadi",
+      "image": "Sprites/Demons/Lady/Status/Skadi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "lady-xi-wangmu",
+      "type": "Lady",
+      "name": "Xi Wangmu",
+      "image": "Sprites/Demons/Lady/Status/Xi%20Wangmu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-anat",
+      "type": "Megami",
+      "name": "Anat",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Anat.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-brigid",
+      "type": "Megami",
+      "name": "Brigid",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Brigid.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-fortuna",
+      "type": "Megami",
+      "name": "Fortuna",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Fortuna.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-hathor",
+      "type": "Megami",
+      "name": "Hathor",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Hathor.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-ishtar",
+      "type": "Megami",
+      "name": "Ishtar",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Ishtar.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-izanami",
+      "type": "Megami",
+      "name": "Izanami",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Izanami.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-lakshmi",
+      "type": "Megami",
+      "name": "Lakshmi",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Lakshmi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-norn",
+      "type": "Megami",
+      "name": "Norn",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Norn.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-pallas-athena",
+      "type": "Megami",
+      "name": "Pallas Athena",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Pallas%20Athena.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-parvati",
+      "type": "Megami",
+      "name": "Parvati",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Parvati.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-scathach",
+      "type": "Megami",
+      "name": "Scathach",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Scathach.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "megami-tlazolteotl",
+      "type": "Megami",
+      "name": "Tlazolteotl",
+      "image": "Sprites/Demons/Megami/Status%20Portraits/Tlazolteotl.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "chaos-sanat-dialogue",
+      "type": "Chaos",
+      "name": "Sanat (dialogue)",
+      "image": "Sprites/Demons/Miscellaneous/Chaos/Sanat%20%28dialogue%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "chaos-sanat-icon",
+      "type": "Chaos",
+      "name": "Sanat (Icon)",
+      "image": "Sprites/Demons/Miscellaneous/Chaos/Sanat%20%28Icon%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "chaos-sanat-status",
+      "type": "Chaos",
+      "name": "Sanat (Status)",
+      "image": "Sprites/Demons/Miscellaneous/Chaos/Sanat%20%28Status%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "entity-alilat-dialogue",
+      "type": "Entity",
+      "name": "Alilat (Dialogue)",
+      "image": "Sprites/Demons/Miscellaneous/Entity/Alilat%20%28Dialogue%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "entity-alilat-icon",
+      "type": "Entity",
+      "name": "Alilat (Icon)",
+      "image": "Sprites/Demons/Miscellaneous/Entity/Alilat%20%28Icon%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "entity-alilat-status",
+      "type": "Entity",
+      "name": "Alilat (Status)",
+      "image": "Sprites/Demons/Miscellaneous/Entity/Alilat%20%28Status%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "godly-ancient-of-days-dialogue",
+      "type": "Godly",
+      "name": "Ancient of Days (Dialogue)",
+      "image": "Sprites/Demons/Miscellaneous/Godly/Ancient%20of%20Days%20%28Dialogue%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "godly-ancient-of-days-icon",
+      "type": "Godly",
+      "name": "Ancient of Days (Icon)",
+      "image": "Sprites/Demons/Miscellaneous/Godly/Ancient%20of%20Days%20%28Icon%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "godly-ancient-of-days-status",
+      "type": "Godly",
+      "name": "Ancient of Days (Status)",
+      "image": "Sprites/Demons/Miscellaneous/Godly/Ancient%20of%20Days%20%28Status%29.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-fomorian",
+      "type": "Night",
+      "name": "Fomorian",
+      "image": "Sprites/Demons/Night/Status/Fomorian.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-incubus",
+      "type": "Night",
+      "name": "Incubus",
+      "image": "Sprites/Demons/Night/Status/Incubus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-kaiwan",
+      "type": "Night",
+      "name": "Kaiwan",
+      "image": "Sprites/Demons/Night/Status/Kaiwan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-kikimora",
+      "type": "Night",
+      "name": "Kikimora",
+      "image": "Sprites/Demons/Night/Status/Kikimora.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-lilim",
+      "type": "Night",
+      "name": "Lilim",
+      "image": "Sprites/Demons/Night/Status/Lilim.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-lilith",
+      "type": "Night",
+      "name": "Lilith",
+      "image": "Sprites/Demons/Night/Status/Lilith.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-maya",
+      "type": "Night",
+      "name": "Maya",
+      "image": "Sprites/Demons/Night/Status/Maya.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-mokoi",
+      "type": "Night",
+      "name": "Mokoi",
+      "image": "Sprites/Demons/Night/Status/Mokoi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-queen-mab",
+      "type": "Night",
+      "name": "Queen Mab",
+      "image": "Sprites/Demons/Night/Status/Queen%20Mab.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-sandman",
+      "type": "Night",
+      "name": "Sandman",
+      "image": "Sprites/Demons/Night/Status/Sandman.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-succubus",
+      "type": "Night",
+      "name": "Succubus",
+      "image": "Sprites/Demons/Night/Status/Succubus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "night-wild-hunt",
+      "type": "Night",
+      "name": "Wild Hunt",
+      "image": "Sprites/Demons/Night/Status/Wild%20Hunt.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "nymph-apsaras",
+      "type": "Nymph",
+      "name": "Apsaras",
+      "image": "Sprites/Demons/Nymph/Status/Apsaras.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "nymph-kikuri-hime",
+      "type": "Nymph",
+      "name": "Kikuri-Hime",
+      "image": "Sprites/Demons/Nymph/Status/Kikuri-Hime.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "nymph-peri",
+      "type": "Nymph",
+      "name": "Peri",
+      "image": "Sprites/Demons/Nymph/Status/Peri.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "nymph-sarasvati",
+      "type": "Nymph",
+      "name": "Sarasvati",
+      "image": "Sprites/Demons/Nymph/Status/Sarasvati.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "nymph-senri",
+      "type": "Nymph",
+      "name": "Senri",
+      "image": "Sprites/Demons/Nymph/Status/Senri.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-anzu",
+      "type": "Raptor",
+      "name": "Anzu",
+      "image": "Sprites/Demons/Raptor/Status/Anzu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-camazotz",
+      "type": "Raptor",
+      "name": "Camazotz",
+      "image": "Sprites/Demons/Raptor/Status/Camazotz.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-fuxi",
+      "type": "Raptor",
+      "name": "Fuxi",
+      "image": "Sprites/Demons/Raptor/Status/Fuxi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-gurr",
+      "type": "Raptor",
+      "name": "Gurr",
+      "image": "Sprites/Demons/Raptor/Status/Gurr.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-hresvelgr",
+      "type": "Raptor",
+      "name": "Hresvelgr",
+      "image": "Sprites/Demons/Raptor/Status/Hresvelgr.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-huoniao",
+      "type": "Raptor",
+      "name": "Huoniao",
+      "image": "Sprites/Demons/Raptor/Status/Huoniao.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-itsumade",
+      "type": "Raptor",
+      "name": "Itsumade",
+      "image": "Sprites/Demons/Raptor/Status/Itsumade.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-moh-shuvuu",
+      "type": "Raptor",
+      "name": "Moh Shuvuu",
+      "image": "Sprites/Demons/Raptor/Status/Moh%20Shuvuu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "raptor-zhen",
+      "type": "Raptor",
+      "name": "Zhen",
+      "image": "Sprites/Demons/Raptor/Status/Zhen.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-cernunnos",
+      "type": "Reaper",
+      "name": "Cernunnos",
+      "image": "Sprites/Demons/Reaper/Status/Cernunnos.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-guedhe",
+      "type": "Reaper",
+      "name": "Guedhe",
+      "image": "Sprites/Demons/Reaper/Status/Guedhe.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-hel",
+      "type": "Reaper",
+      "name": "Hel",
+      "image": "Sprites/Demons/Reaper/Status/Hel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-ixtab",
+      "type": "Reaper",
+      "name": "Ixtab",
+      "image": "Sprites/Demons/Reaper/Status/Ixtab.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-mot",
+      "type": "Reaper",
+      "name": "Mot",
+      "image": "Sprites/Demons/Reaper/Status/Mot.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-nergal",
+      "type": "Reaper",
+      "name": "Nergal",
+      "image": "Sprites/Demons/Reaper/Status/Nergal.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-orcus",
+      "type": "Reaper",
+      "name": "Orcus",
+      "image": "Sprites/Demons/Reaper/Status/Orcus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "reaper-persephone",
+      "type": "Reaper",
+      "name": "Persephone",
+      "image": "Sprites/Demons/Reaper/Status/Persephone.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-ananta",
+      "type": "Snake",
+      "name": "Ananta",
+      "image": "Sprites/Demons/Snake/Status/Ananta.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-gui-xian",
+      "type": "Snake",
+      "name": "Gui Xian",
+      "image": "Sprites/Demons/Snake/Status/Gui%20Xian.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-naga",
+      "type": "Snake",
+      "name": "Naga",
+      "image": "Sprites/Demons/Snake/Status/Naga.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-nozuchi",
+      "type": "Snake",
+      "name": "Nozuchi",
+      "image": "Sprites/Demons/Snake/Status/Nozuchi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-orochi",
+      "type": "Snake",
+      "name": "Orochi",
+      "image": "Sprites/Demons/Snake/Status/Orochi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-ouroboros",
+      "type": "Snake",
+      "name": "Ouroboros",
+      "image": "Sprites/Demons/Snake/Status/Ouroboros.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-pendragon",
+      "type": "Snake",
+      "name": "Pendragon",
+      "image": "Sprites/Demons/Snake/Status/Pendragon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-vouivre",
+      "type": "Snake",
+      "name": "Vouivre",
+      "image": "Sprites/Demons/Snake/Status/Vouivre.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "snake-yurlungur",
+      "type": "Snake",
+      "name": "Yurlungur",
+      "image": "Sprites/Demons/Snake/Status/Yurlungur.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-dybbuk",
+      "type": "Spirit",
+      "name": "Dybbuk",
+      "image": "Sprites/Demons/Spirit/Status/Dybbuk.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-garrote",
+      "type": "Spirit",
+      "name": "Garrote",
+      "image": "Sprites/Demons/Spirit/Status/Garrote.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-inferno",
+      "type": "Spirit",
+      "name": "Inferno",
+      "image": "Sprites/Demons/Spirit/Status/Inferno.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-legion",
+      "type": "Spirit",
+      "name": "Legion",
+      "image": "Sprites/Demons/Spirit/Status/Legion.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-macabre",
+      "type": "Spirit",
+      "name": "Macabre",
+      "image": "Sprites/Demons/Spirit/Status/Macabre.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-pisaca",
+      "type": "Spirit",
+      "name": "Pisaca",
+      "image": "Sprites/Demons/Spirit/Status/Pisaca.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-poltergeist",
+      "type": "Spirit",
+      "name": "Poltergeist",
+      "image": "Sprites/Demons/Spirit/Status/Poltergeist.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-quicksilver",
+      "type": "Spirit",
+      "name": "Quicksilver",
+      "image": "Sprites/Demons/Spirit/Status/Quicksilver.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spirit-wicker-man",
+      "type": "Spirit",
+      "name": "Wicker Man",
+      "image": "Sprites/Demons/Spirit/Status/Wicker%20Man.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-daphne",
+      "type": "Tree",
+      "name": "Daphne",
+      "image": "Sprites/Demons/Tree/Status/Daphne.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-haoma",
+      "type": "Tree",
+      "name": "Haoma",
+      "image": "Sprites/Demons/Tree/Status/Haoma.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-kukunochi",
+      "type": "Tree",
+      "name": "Kukunochi",
+      "image": "Sprites/Demons/Tree/Status/Kukunochi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-mayahuel",
+      "type": "Tree",
+      "name": "Mayahuel",
+      "image": "Sprites/Demons/Tree/Status/Mayahuel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-narcissus",
+      "type": "Tree",
+      "name": "Narcissus",
+      "image": "Sprites/Demons/Tree/Status/Narcissus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tree-yggdrasil",
+      "type": "Tree",
+      "name": "Yggdrasil",
+      "image": "Sprites/Demons/Tree/Status/Yggdrasil.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-abaddon",
+      "type": "Tyrant",
+      "name": "Abaddon",
+      "image": "Sprites/Demons/Tyrant/Status/Abaddon.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-aeshma",
+      "type": "Tyrant",
+      "name": "Aeshma",
+      "image": "Sprites/Demons/Tyrant/Status/Aeshma.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-asmodeus",
+      "type": "Tyrant",
+      "name": "Asmodeus",
+      "image": "Sprites/Demons/Tyrant/Status/Asmodeus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-astaroth",
+      "type": "Tyrant",
+      "name": "Astaroth",
+      "image": "Sprites/Demons/Tyrant/Status/Astaroth.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-azazel",
+      "type": "Tyrant",
+      "name": "Azazel",
+      "image": "Sprites/Demons/Tyrant/Status/Azazel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-balor",
+      "type": "Tyrant",
+      "name": "Balor",
+      "image": "Sprites/Demons/Tyrant/Status/Balor.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-beelzebub",
+      "type": "Tyrant",
+      "name": "Beelzebub",
+      "image": "Sprites/Demons/Tyrant/Status/Beelzebub.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-belial",
+      "type": "Tyrant",
+      "name": "Belial",
+      "image": "Sprites/Demons/Tyrant/Status/Belial.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-chi-you",
+      "type": "Tyrant",
+      "name": "Chi You",
+      "image": "Sprites/Demons/Tyrant/Status/Chi%20You.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-horkos",
+      "type": "Tyrant",
+      "name": "Horkos",
+      "image": "Sprites/Demons/Tyrant/Status/Horkos.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-king-frost",
+      "type": "Tyrant",
+      "name": "King Frost",
+      "image": "Sprites/Demons/Tyrant/Status/King%20Frost.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-loki",
+      "type": "Tyrant",
+      "name": "Loki",
+      "image": "Sprites/Demons/Tyrant/Status/Loki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-lucifuge",
+      "type": "Tyrant",
+      "name": "Lucifuge",
+      "image": "Sprites/Demons/Tyrant/Status/Lucifuge.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-mara",
+      "type": "Tyrant",
+      "name": "Mara",
+      "image": "Sprites/Demons/Tyrant/Status/Mara.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-mithras",
+      "type": "Tyrant",
+      "name": "Mithras",
+      "image": "Sprites/Demons/Tyrant/Status/Mithras.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-morax",
+      "type": "Tyrant",
+      "name": "Morax",
+      "image": "Sprites/Demons/Tyrant/Status/Morax.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-samyaza",
+      "type": "Tyrant",
+      "name": "Samyaza",
+      "image": "Sprites/Demons/Tyrant/Status/Samyaza.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-surt",
+      "type": "Tyrant",
+      "name": "Surt",
+      "image": "Sprites/Demons/Tyrant/Status/Surt.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "tyrant-tzitzimitl",
+      "type": "Tyrant",
+      "name": "Tzitzimitl",
+      "image": "Sprites/Demons/Tyrant/Status/Tzitzimitl.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "undead-alice",
+      "type": "Undead",
+      "name": "Alice",
+      "image": "Sprites/Demons/Undead/Status/Alice.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "undead-corpse",
+      "type": "Undead",
+      "name": "Corpse",
+      "image": "Sprites/Demons/Undead/Status/Corpse.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "undead-patriot",
+      "type": "Undead",
+      "name": "Patriot",
+      "image": "Sprites/Demons/Undead/Status/Patriot.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "undead-zombie-cop",
+      "type": "Undead",
+      "name": "Zombie Cop",
+      "image": "Sprites/Demons/Undead/Status/Zombie%20Cop.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vermin-arachne",
+      "type": "Vermin",
+      "name": "Arachne",
+      "image": "Sprites/Demons/Vermin/Status/Arachne.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vermin-mothman",
+      "type": "Vermin",
+      "name": "Mothman",
+      "image": "Sprites/Demons/Vermin/Status/Mothman.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vermin-myrmecolion",
+      "type": "Vermin",
+      "name": "Myrmecolion",
+      "image": "Sprites/Demons/Vermin/Status/Myrmecolion.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vermin-okiku-mushi",
+      "type": "Vermin",
+      "name": "Okiku-Mushi",
+      "image": "Sprites/Demons/Vermin/Status/Okiku-Mushi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vermin-ubu",
+      "type": "Vermin",
+      "name": "Ubu",
+      "image": "Sprites/Demons/Vermin/Status/Ubu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-alciel",
+      "type": "Vile",
+      "name": "Alciel",
+      "image": "Sprites/Demons/Vile/Status/Alciel.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-baphomet",
+      "type": "Vile",
+      "name": "Baphomet",
+      "image": "Sprites/Demons/Vile/Status/Baphomet.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-demiurge",
+      "type": "Vile",
+      "name": "Demiurge",
+      "image": "Sprites/Demons/Vile/Status/Demiurge.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-mishaguji",
+      "type": "Vile",
+      "name": "Mishaguji",
+      "image": "Sprites/Demons/Vile/Status/Mishaguji.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-pachacamac",
+      "type": "Vile",
+      "name": "Pachacamac",
+      "image": "Sprites/Demons/Vile/Status/Pachacamac.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-pales",
+      "type": "Vile",
+      "name": "Pales",
+      "image": "Sprites/Demons/Vile/Status/Pales.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-seth",
+      "type": "Vile",
+      "name": "Seth",
+      "image": "Sprites/Demons/Vile/Status/Seth.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-taotie",
+      "type": "Vile",
+      "name": "Taotie",
+      "image": "Sprites/Demons/Vile/Status/Taotie.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "vile-yaso-magatsuhi",
+      "type": "Vile",
+      "name": "Yaso Magatsuhi",
+      "image": "Sprites/Demons/Vile/Status/Yaso%20Magatsuhi.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-cabracan",
+      "type": "Wilder",
+      "name": "Cabracan",
+      "image": "Sprites/Demons/Wilder/Status/Cabracan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-catoblepas",
+      "type": "Wilder",
+      "name": "Catoblepas",
+      "image": "Sprites/Demons/Wilder/Status/Catoblepas.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-chagrin",
+      "type": "Wilder",
+      "name": "Chagrin",
+      "image": "Sprites/Demons/Wilder/Status/Chagrin.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-fenrir",
+      "type": "Wilder",
+      "name": "Fenrir",
+      "image": "Sprites/Demons/Wilder/Status/Fenrir.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-jueyuan",
+      "type": "Wilder",
+      "name": "Jueyuan",
+      "image": "Sprites/Demons/Wilder/Status/Jueyuan.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-manticore",
+      "type": "Wilder",
+      "name": "Manticore",
+      "image": "Sprites/Demons/Wilder/Status/Manticore.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-nue",
+      "type": "Wilder",
+      "name": "Nue",
+      "image": "Sprites/Demons/Wilder/Status/Nue.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-peallaidh",
+      "type": "Wilder",
+      "name": "Peallaidh",
+      "image": "Sprites/Demons/Wilder/Status/Peallaidh.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-porewit",
+      "type": "Wilder",
+      "name": "Porewit",
+      "image": "Sprites/Demons/Wilder/Status/Porewit.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-raiju",
+      "type": "Wilder",
+      "name": "Raiju",
+      "image": "Sprites/Demons/Wilder/Status/Raiju.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wilder-taowu",
+      "type": "Wilder",
+      "name": "Taowu",
+      "image": "Sprites/Demons/Wilder/Status/Taowu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-alraune",
+      "type": "Wood",
+      "name": "Alraune",
+      "image": "Sprites/Demons/Wood/Status/Alraune.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-erlkonig",
+      "type": "Wood",
+      "name": "Erlkonig",
+      "image": "Sprites/Demons/Wood/Status/Erlkonig.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-mandrake",
+      "type": "Wood",
+      "name": "Mandrake",
+      "image": "Sprites/Demons/Wood/Status/Mandrake.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-shan-xiao",
+      "type": "Wood",
+      "name": "Shan Xiao",
+      "image": "Sprites/Demons/Wood/Status/Shan%20Xiao.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-skogsra",
+      "type": "Wood",
+      "name": "Skogsra",
+      "image": "Sprites/Demons/Wood/Status/Skogsra.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "wood-zaccoum",
+      "type": "Wood",
+      "name": "Zaccoum",
+      "image": "Sprites/Demons/Wood/Status/Zaccoum.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-agation",
+      "type": "Yoma",
+      "name": "Agation",
+      "image": "Sprites/Demons/Yoma/Dialogue/Agation.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-centaur",
+      "type": "Yoma",
+      "name": "Centaur",
+      "image": "Sprites/Demons/Yoma/Status/Centaur.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-dis",
+      "type": "Yoma",
+      "name": "Dis",
+      "image": "Sprites/Demons/Yoma/Status/Dis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-ganesha",
+      "type": "Yoma",
+      "name": "Ganesha",
+      "image": "Sprites/Demons/Yoma/Status/Ganesha.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-karasu-tengu",
+      "type": "Yoma",
+      "name": "Karasu Tengu",
+      "image": "Sprites/Demons/Yoma/Status/Karasu%20Tengu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-koppa-tengu",
+      "type": "Yoma",
+      "name": "Koppa Tengu",
+      "image": "Sprites/Demons/Yoma/Status/Koppa%20Tengu.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-master-therion",
+      "type": "Yoma",
+      "name": "Master Therion",
+      "image": "Sprites/Demons/Yoma/Status/Master%20Therion.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-shiwanna",
+      "type": "Yoma",
+      "name": "Shiwanna",
+      "image": "Sprites/Demons/Yoma/Status/Shiwanna.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-valkyrie",
+      "type": "Yoma",
+      "name": "Valkyrie",
+      "image": "Sprites/Demons/Yoma/Status/Valkyrie.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-vodyanik",
+      "type": "Yoma",
+      "name": "Vodyanik",
+      "image": "Sprites/Demons/Yoma/Status/Vodyanik.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-xiuhtecuhtli",
+      "type": "Yoma",
+      "name": "Xiuhtecuhtli",
+      "image": "Sprites/Demons/Yoma/Status/Xiuhtecuhtli.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "yoma-agathion",
+      "type": "Yoma",
+      "name": "Agathion",
+      "image": "Sprites/Demons/Yoma/Status/Agathion.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zealot-aramisaki",
+      "type": "Zealot",
+      "name": "Aramisaki",
+      "image": "Sprites/Demons/Zealot/Status/Aramisaki.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zealot-attis",
+      "type": "Zealot",
+      "name": "Attis",
+      "image": "Sprites/Demons/Zealot/Status/Attis.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zealot-dionysus",
+      "type": "Zealot",
+      "name": "Dionysus",
+      "image": "Sprites/Demons/Zealot/Status/Dionysus.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zealot-ogun",
+      "type": "Zealot",
+      "name": "Ogun",
+      "image": "Sprites/Demons/Zealot/Status/Ogun.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "zealot-tezcatlipoca",
+      "type": "Zealot",
+      "name": "Tezcatlipoca",
+      "image": "Sprites/Demons/Zealot/Status/Tezcatlipoca.png",
+      "hp": null,
+      "mp": null,
+      "magnetite": null,
+      "skills": [
+        null,
+        null
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMT Card Game</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <main class="arena">
+    <header class="masthead">
+      <h1>SMT Card Game</h1>
+      <button id="reset" class="quiet" type="button" disabled>Reset duel</button>
+    </header>
+    <section id="board" class="board" aria-label="Duel board">
+      <section class="opponent-side" aria-labelledby="opponent-title">
+        <h2 id="opponent-title" class="side-label">Opponent’s hand</h2>
+        <div id="enemy-hand" class="enemy-hand"></div>
+        <div id="opponent" class="enemy-active" aria-label="Active opponent demon"></div>
+      </section>
+      <div class="player-side">
+        <div class="player-tools">
+          <div class="turn-bar">
+            <span id="turn"></span>
+            <span id="budget" role="status"></span>
+            <button id="end-turn" class="quiet" type="button" disabled>End turn</button>
+            <button id="graveyard-toggle" class="quiet" type="button" aria-haspopup="dialog" disabled>
+              Graveyard <span id="graveyard-count">0</span>
+            </button>
+          </div>
+          <section class="controls" aria-labelledby="action-title">
+            <h2 id="action-title">Loading duel</h2>
+            <p id="status" role="status">Preparing the cards…</p>
+            <div id="actions" class="actions"></div>
+          </section>
+        </div>
+        <section aria-labelledby="field-title">
+          <h2 id="field-title" class="side-label">Your active field</h2>
+          <div id="field" class="field"></div>
+        </section>
+        <section aria-labelledby="hand-title">
+          <h2 id="hand-title" class="side-label">Your hand</h2>
+          <div id="hand" class="hand"></div>
+        </section>
+      </div>
+    </section>
+    <dialog id="graveyard" aria-labelledby="graveyard-title">
+      <div class="graveyard-heading">
+        <h2 id="graveyard-title">Graveyard</h2>
+        <form method="dialog"><button class="quiet" type="submit" autofocus>Close</button></form>
+      </div>
+      <p id="graveyard-empty">No demons have been destroyed.</p>
+      <ul id="graveyard-list"></ul>
+    </dialog>
+    <dialog id="card-inspector" aria-labelledby="inspector-title">
+      <article class="inspector-card">
+        <header class="inspector-heading">
+          <div>
+            <p id="inspector-type"></p>
+            <h2 id="inspector-title"></h2>
+          </div>
+          <form method="dialog"><button class="quiet" type="submit" autofocus>Close</button></form>
+        </header>
+        <div class="inspector-body">
+          <div class="inspector-portrait"><img id="inspector-art" alt=""></div>
+          <div class="inspector-details">
+            <p id="inspector-state"></p>
+            <div id="inspector-stats"></div>
+            <section aria-labelledby="inspector-skills-title">
+              <h3 id="inspector-skills-title">Skills</h3>
+              <div id="inspector-skills"></div>
+            </section>
+          </div>
+        </div>
+      </article>
+    </dialog>
+  </main>
+</body>
+</html>
