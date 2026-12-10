@@ -5,11 +5,15 @@ function integer(value, minimum) {
   return Number.isSafeInteger(value) && value >= minimum;
 }
 
+export function isPlayableCard({ hp, mp, magnetite, skills }) {
+  return integer(hp, 1) && integer(mp, 0) && integer(magnetite, 0) &&
+    Array.isArray(skills) && skills.length === 2 && skills.every(validSkill);
+}
+
 export function createCard(definition, side) {
-  const { name, hp, mp, magnetite, skills } = definition;
-  if (!integer(hp, 1) || !integer(mp, 0) || !integer(magnetite, 0) ||
-      !Array.isArray(skills) || skills.length !== 2 || !skills.every(validSkill)) {
-    throw new Error(`${name} needs valid card stats and two skills.`);
+  const { hp, mp, magnetite } = definition;
+  if (!isPlayableCard(definition)) {
+    throw new Error(`${definition.name} needs valid card stats and two skills.`);
   }
   return { definition, side, hp, mp, magnetite, skillUsed: false };
 }
