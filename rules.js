@@ -6,6 +6,18 @@ function integer(value, minimum) {
   return Number.isSafeInteger(value) && value >= minimum;
 }
 
+export function resolveCardSkills(card, templates) {
+  if (!Array.isArray(card.skills)) return card;
+  const skills = card.skills.map(skill => {
+    if (typeof skill !== "string") return skill;
+    if (!Object.hasOwn(templates, skill) || !validSkill(templates[skill])) {
+      throw new Error(`${card.name} references an unknown or invalid skill template: ${skill}.`);
+    }
+    return templates[skill];
+  });
+  return { ...card, skills };
+}
+
 export function isPlayableCard({ hp, mp, magnetite, skills }) {
   return integer(hp, 1) && integer(mp, 0) && integer(magnetite, 0) &&
     Array.isArray(skills) && skills.length === 2 && skills.every(validSkill);
@@ -38,13 +50,13 @@ function validSkill(skill) {
 
 function validModifier({ stat, multiplier, amount, duration }) {
   if (!modifierDurations.has(duration)) return false;
-  if (stat === "actions") return duration === "turn" && integer(amount, 1);
+  if (stat === "actions") return duration !== "nextAttack" && Number.isSafeInteger(amount) && amount !== 0;
   return (stat === "damageDealt" || (stat === "damageTaken" && duration !== "nextAttack")) &&
     Number.isFinite(multiplier) && multiplier > 0;
 }
 
 export function actionsRemaining(card) {
-  const extra = card.modifiers.filter(modifier => modifier.stat === "actions")
+  const extra = card.modifiers.filter(modifier => modifier.stat === "actions" && !modifier.pending)
     .reduce((sum, modifier) => sum + modifier.amount, 0);
   return Math.max(0, 1 + extra - card.actionsUsed);
 }

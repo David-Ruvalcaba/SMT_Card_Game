@@ -1,4 +1,4 @@
-import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, skillAvailable, useSkill } from "./rules.js";
+import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, resolveCardSkills, skillAvailable, useSkill } from "./rules.js";
 import { setupDeckBuilder } from "./deck-builder.js";
 
 const board = document.querySelector("#board");
@@ -277,18 +277,7 @@ function cardView(card, canTarget, onClick, showCost = false) {
   }
   button.append(portrait, face);
   if (!showCost) {
-    const protection = card.modifiers.filter(modifier => modifier.stat === "damageTaken" && modifier.multiplier < 1);
-    if (protection.length) {
-      const shield = element("span", "defense-shield");
-      shield.title = protection.map(modifierText).join(" · ");
-      shield.setAttribute("role", "img");
-      shield.setAttribute("aria-label", shield.title);
-      button.append(shield);
-    } else if (card.modifiers.length) {
-      const badge = element("span", "modifier-label", "Effects");
-      badge.title = card.modifiers.map(modifierText).join(" · ");
-      button.append(badge);
-    }
+    if (card.modifiers.length) button.append(effectIcons(card.modifiers));
     if (remaining > 0) {
       const pips = element("span", "action-pips");
       pips.setAttribute("role", "img");
@@ -299,6 +288,26 @@ function cardView(card, canTarget, onClick, showCost = false) {
   }
   slot.append(button);
   return slot;
+}
+
+function effectIcons(modifiers) {
+  const icons = element("span", "effect-icons");
+  for (const modifier of modifiers) {
+    const { stat, multiplier, amount } = modifier;
+    let icon;
+    if (stat === "actions") {
+      icon = element("span", `effect-icon effect-action${amount < 0 ? " detrimental" : ""}`, amount < 0 ? "−" : "+");
+    } else {
+      const sword = stat === "damageDealt";
+      const broken = sword ? multiplier < 1 : multiplier > 1;
+      icon = element("span", `effect-icon ${sword ? "attack-sword" : "defense-shield"}${broken ? " broken" : ""}`);
+    }
+    icon.title = modifierText(modifier);
+    icon.setAttribute("role", "img");
+    icon.setAttribute("aria-label", icon.title);
+    icons.append(icon);
+  }
+  return icons;
 }
 
 function actionButton(text, handler, className = "quiet") {
@@ -323,9 +332,11 @@ function effectText(skill) {
 }
 
 function modifierText({ stat, multiplier, amount, duration, pending }) {
-  if (stat === "actions") return `+${amount} action${amount === 1 ? "" : "s"} this turn`;
   const timing = duration === "nextAttack" ? "on next attack" :
     duration === "nextTurn" && pending !== false ? "next turn" : "this turn";
+  if (stat === "actions") {
+    return `${amount > 0 ? "+" : "−"}${Math.abs(amount)} action${Math.abs(amount) === 1 ? "" : "s"} ${timing}`;
+  }
   const direction = stat === "damageDealt" ? "dealt" : "taken";
   return `${multiplier}× damage ${direction} ${timing}`;
 }
@@ -334,8 +345,8 @@ function skillSummary(skill, card) {
   const effect = element("span", "skill-effect", effectText(skill));
   if (card && skill.kind === "attack") {
     const damage = Math.round(outgoingDamage(card, skill));
-    if (damage > skill.damage) {
-      effect.replaceChildren(`(${skill.damage}) `, element("strong", "buffed-damage", String(damage)),
+    if (damage !== skill.damage) {
+      effect.replaceChildren(`(${skill.damage}) `, element("strong", damage > skill.damage ? "buffed-damage" : "", String(damage)),
         ` HP damage · ${targetText(skill.target)}`);
     }
   }
@@ -647,6 +658,7 @@ try {
   const response = await fetch("./cards.json");
   if (!response.ok) throw new Error(`Card database returned HTTP ${response.status}.`);
   database = await response.json();
+  database.cards = database.cards.map(card => resolveCardSkills(card, database.skillTemplates ?? {}));
   if (!Number.isSafeInteger(database.demo.magnetitePerTurn) || database.demo.magnetitePerTurn < 0) {
     throw new Error("Turn Magnetite must be a nonnegative integer.");
   }

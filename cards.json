@@ -9,7 +9,9 @@
       "genma-cu-chulainn",
       "divine-angel",
       "jirae-hua-po",
-      "beast-nekomata"
+      "beast-nekomata",
+      "ghost-dullahan",
+      "undead-alice"
     ],
     "opponentActive": "beast-cerberus",
     "opponentDeck": [
@@ -21,6 +23,86 @@
       "fairy-high-pixie",
       "fairy-pixie"
     ]
+  },
+  "skillTemplates": {
+    "Debilitate": {
+      "name": "Debilitate",
+      "kind": "support",
+      "mpCost": 4,
+      "target": {
+        "side": "enemy",
+        "count": 1
+      },
+      "modifiers": [
+        {
+          "stat": "damageDealt",
+          "duration": "turn",
+          "multiplier": 0.5
+        },
+        {
+          "stat": "damageTaken",
+          "duration": "turn",
+          "multiplier": 2
+        },
+        {
+          "stat": "actions",
+          "duration": "nextTurn",
+          "amount": -1
+        }
+      ]
+    },
+    "Heat Riser": {
+      "name": "Heat Riser",
+      "kind": "support",
+      "mpCost": 4,
+      "target": {
+        "side": "ally",
+        "count": 1
+      },
+      "modifiers": [
+        {
+          "stat": "damageDealt",
+          "duration": "turn",
+          "multiplier": 1.5
+        },
+        {
+          "stat": "damageTaken",
+          "duration": "nextTurn",
+          "multiplier": 0.5
+        },
+        {
+          "stat": "actions",
+          "duration": "turn",
+          "amount": 1
+        }
+      ]
+    },
+    "Luster Candy": {
+      "name": "Luster Candy",
+      "kind": "support",
+      "mpCost": 50,
+      "target": {
+        "side": "ally",
+        "count": "all"
+      },
+      "modifiers": [
+        {
+          "stat": "damageDealt",
+          "duration": "turn",
+          "multiplier": 1.5
+        },
+        {
+          "stat": "damageTaken",
+          "duration": "nextTurn",
+          "multiplier": 0.5
+        },
+        {
+          "stat": "actions",
+          "duration": "turn",
+          "amount": 1
+        }
+      ]
+    }
   },
   "typeColors": {
     "Amatsu": "#99cdec",
@@ -4399,12 +4481,18 @@
       "type": "Ghost",
       "name": "Dullahan",
       "image": "Sprites/Demons/Ghost/Status/Dullahan.png",
-      "hp": null,
-      "mp": null,
-      "magnetite": null,
+      "hp": 100,
+      "mp": 60,
+      "magnetite": 4,
       "skills": [
-        null,
-        null
+        {
+          "name": "Mudoon",
+          "kind": "attack",
+          "mpCost": 5,
+          "target": {"side":"enemy","count":1},
+          "damage": 20
+        },
+        "Luster Candy"
       ],
       "description": "An Irish headless rider carries its own head and foretells a death.",
       "smt4Skills": [
@@ -7847,12 +7935,18 @@
       "type": "Undead",
       "name": "Alice",
       "image": "Sprites/Demons/Undead/Status/Alice.png",
-      "hp": null,
-      "mp": null,
-      "magnetite": null,
+      "hp": 50,
+      "mp": 100,
+      "magnetite": 3,
       "skills": [
-        null,
-        null
+        {
+          "name": "Die For Me!",
+          "kind": "attack",
+          "mpCost": 20,
+          "target": {"side": "enemy", "count":"all"},
+          "damage": 40
+        },
+        "Debilitate"
       ],
       "description": "A Megami Tensei character whose appearance draws on the young heroine of Lewis Carroll?s Alice?s Adventures in Wonderland.",
       "smt4Skills": [
