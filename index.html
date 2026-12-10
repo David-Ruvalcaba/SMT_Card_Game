@@ -101,6 +101,7 @@
       </div>
       <p id="deck-status" role="status"></p>
       <ul id="deck-list"></ul>
+      <button id="use-custom-deck" class="quiet" type="button" disabled>Use Custom Deck</button>
     </dialog>
     <dialog id="card-inspector" aria-labelledby="inspector-title">
       <article class="inspector-card">
@@ -115,10 +116,19 @@
           <div class="inspector-portrait"><img id="inspector-art" alt=""></div>
           <div class="inspector-details">
             <p id="inspector-state"></p>
+            <section id="inspector-description-section" class="inspector-reference" aria-labelledby="inspector-description-title" hidden>
+              <h3 id="inspector-description-title">Description</h3>
+              <p id="inspector-description"></p>
+              <a id="inspector-lore-source" href="#" target="_blank" rel="noopener noreferrer" hidden>Lore source</a>
+            </section>
             <div id="inspector-stats"></div>
             <section aria-labelledby="inspector-skills-title">
               <h3 id="inspector-skills-title">Skills</h3>
               <div id="inspector-skills"></div>
+            </section>
+            <section id="inspector-compendium" class="inspector-reference" aria-labelledby="inspector-compendium-title" hidden>
+              <h3 id="inspector-compendium-title">Original SMT IV Skills</h3>
+              <p id="inspector-compendium-skills"></p>
             </section>
             <div id="inspector-deck-controls" hidden>
               <button id="add-to-deck" class="quiet" type="button">Add to Deck</button>

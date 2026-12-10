@@ -84,6 +84,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Shinto sun goddess once hid in a cave, plunging the world into darkness.",
+      "smt4Skills": [
+        "Trisagion",
+        "Debilitate",
+        "Agidyne",
+        "Mana Surge",
+        "Mediarahan"
       ]
     },
     {
@@ -97,6 +105,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "This Shinto goddess of dawn danced outside Amaterasu?s cave.",
+      "smt4Skills": [
+        "Sabbatma",
+        "Light Mana Aid",
+        "Dekunda",
+        "Spring of Life"
       ]
     },
     {
@@ -110,6 +125,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Shinto deity of wisdom and deliberation.",
+      "smt4Skills": [
+        "Bufudyne",
+        "Ziodyne",
+        "Workaholic",
+        "Awakening",
+        "Mana Surge"
       ]
     },
     {
@@ -123,6 +146,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A thunder deity in Japanese myth, born from the blood on Izanagi?s sword.",
+      "smt4Skills": [
+        "Estoma Sword",
+        "Ziodyne",
+        "Retaliate",
+        "Berserker God"
       ]
     },
     {
@@ -136,6 +166,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The jackal-headed Egyptian god oversees embalming and burial rites.",
+      "smt4Skills": [
+        "Judgement Light",
+        "Mamudoon",
+        "Samarecarm"
       ]
     },
     {
@@ -149,6 +185,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Balinese guardian whose dance dramatizes the struggle against the witch Rangda.",
+      "smt4Skills": [
+        "Endure",
+        "Tetrakarn",
+        "Ziodyne",
+        "Nihil Claw"
       ]
     },
     {
@@ -162,6 +205,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The fire-breathing monster of Lycia brings a lion, a goat, and a serpent together in one body.",
+      "smt4Skills": [
+        "Ziodyne",
+        "Elec Pleroma",
+        "Madness Nails"
       ]
     },
     {
@@ -175,6 +224,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A nine-headed, tiger-bodied beast watches the gates of Mount Kunlun.",
+      "smt4Skills": [
+        "Dekaja",
+        "Mortal Jihad",
+        "Null Phys"
       ]
     },
     {
@@ -188,6 +243,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hawaiian trickster takes a hog's shape and clashes with Pele, goddess of volcanoes.",
+      "smt4Skills": [
+        "Dekaja",
+        "Patra",
+        "Tarunda",
+        "Posumudi"
       ]
     },
     {
@@ -201,6 +263,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese wolf spirit revered as a guardian against theft, fire, and other dangers.",
+      "smt4Skills": [
+        "Tetrakarn",
+        "Null Mind",
+        "Posumudi",
+        "Workaholic"
       ]
     },
     {
@@ -214,6 +283,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Okinawan lion dogs watch over rooftops and gateways to ward off harm.",
+      "smt4Skills": [
+        "Mazan",
+        "Counter",
+        "Force Pleroma"
       ]
     },
     {
@@ -227,6 +302,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Shinto kami of grain and food, closely associated with Inari worship.",
+      "smt4Skills": [
+        "Mediarama",
+        "Healing Knowhow",
+        "High Heal Pleroma"
       ]
     },
     {
@@ -240,6 +321,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Hawaiian demigod and trickster who can take the form of a pig.",
+      "smt4Skills": [
+        "Dekaja",
+        "Patra",
+        "Tarunda",
+        "Posumudi"
       ]
     },
     {
@@ -253,6 +341,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "China's auspicious sovereign of birds appears as an omen of peace and good rule.",
+      "smt4Skills": [
+        "Fire Breath",
+        "High Fire Pleroma",
+        "Agidyne"
       ]
     },
     {
@@ -266,6 +360,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mighty bird figure in Hindu and Buddhist traditions.",
+      "smt4Skills": [
+        "Zandyne",
+        "Amrita",
+        "Madness Nails",
+        "High Force Pleroma"
       ]
     },
     {
@@ -279,6 +380,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "This sacred waterbird carries Brahma and symbolizes the ability to distinguish truth from falsehood.",
+      "smt4Skills": [
+        "Zio",
+        "Attack Knowhow",
+        "Dia"
       ]
     },
     {
@@ -292,6 +399,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A long-lived mythical bird known for rebirth.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Recarm",
+        "Fire Pleroma"
       ]
     },
     {
@@ -305,6 +418,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A great winged being of Indian myth, often associated with Garuda and the enemies of serpents.",
+      "smt4Skills": [
+        "Rakukaja",
+        "Media",
+        "Spirit Drain"
       ]
     },
     {
@@ -318,6 +437,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In many Indigenous North American traditions, a mighty bird makes thunder with its wings.",
+      "smt4Skills": [
+        "Mazionga",
+        "High Elec Pleroma",
+        "Ziodyne",
+        "Haste Lesson"
       ]
     },
     {
@@ -331,6 +457,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A golden rooster stands atop the tree Mimameidr in an Old Norse poem.",
+      "smt4Skills": [
+        "Damascus Claw",
+        "Ally Counter",
+        "Mazionga",
+        "Elec Pleroma"
       ]
     },
     {
@@ -344,6 +477,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The three-legged crow guides Emperor Jimmu on his journey through Japan.",
+      "smt4Skills": [
+        "Maragion",
+        "Gun Pleroma",
+        "Attack Knowhow",
+        "Grand Tack"
       ]
     },
     {
@@ -357,6 +497,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A golden rooster stands atop the tree Mimameidr in an Old Norse poem.",
+      "smt4Skills": [
+        "Damascus Claw",
+        "Ally Counter",
+        "Mazionga",
+        "Elec Pleroma"
       ]
     },
     {
@@ -370,6 +517,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Egypt's Devourer waits beside the scales to consume hearts found unworthy.",
+      "smt4Skills": [
+        "Megaton Press",
+        "War Cry",
+        "Nihil Claw",
+        "Energy Drain"
       ]
     },
     {
@@ -383,6 +537,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Asterius is a name given to the bull-headed Minotaur imprisoned in the Cretan Labyrinth.",
+      "smt4Skills": [
+        "Megaton Press",
+        "Phys Pleroma",
+        "Charge",
+        "Life Gain",
+        "Resist Phys"
       ]
     },
     {
@@ -419,6 +581,12 @@
             }
           ]
         }
+      ],
+      "description": "The hound of Hades guards the Greek underworld so the dead cannot leave.",
+      "smt4Skills": [
+        "Agidyne",
+        "Madness Nails",
+        "Retaliate"
       ]
     },
     {
@@ -432,6 +600,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hound said to stand guard at the doorway to the realm of the dead.",
+      "smt4Skills": [
+        "Bind Voice",
+        "Trafuri",
+        "Tetraja"
       ]
     },
     {
@@ -445,6 +619,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eagle-headed lion guards treasures and sacred places in ancient stories and art.",
+      "smt4Skills": [
+        "Bouncing Claw",
+        "Lunge"
       ]
     },
     {
@@ -458,6 +637,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A shaggy black dog of English folklore said to haunt roads and lonely tracks.",
+      "smt4Skills": [
+        "Damascus Claw",
+        "War Cry",
+        "Retaliate"
       ]
     },
     {
@@ -471,6 +656,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A red-haired sea spirit fond of drink, remembered in a tale about sake with healing powers.",
+      "smt4Skills": [
+        "Binding Claw",
+        "Attack Knowhow",
+        "Sukukaja",
+        "Life Aid"
       ]
     },
     {
@@ -484,6 +676,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese dog spirit that can serve as a family's familiar or possess those it torments.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Rakunda",
+        "Panic Voice"
       ]
     },
     {
@@ -497,6 +695,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An otter shapeshifter from Japanese folklore with a taste for tricking people.",
+      "smt4Skills": [
+        "Binding Claw",
+        "Sukukaja",
+        "Media"
       ]
     },
     {
@@ -510,6 +714,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fire rat whose fur was said to withstand flames, making its robe a coveted prize in Princess Kaguya's tale.",
+      "smt4Skills": [
+        "Agi",
+        "Beastly Reaction",
+        "Sukukaja"
       ]
     },
     {
@@ -523,6 +733,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A creature with a bull?s head and a human body, imprisoned in the Cretan Labyrinth.",
+      "smt4Skills": [
+        "Oni-Kagura",
+        "Phys Pleroma",
+        "Charge",
+        "Ally Counter"
       ]
     },
     {
@@ -559,6 +776,13 @@
             }
           ]
         }
+      ],
+      "description": "A supernatural cat from Japanese folklore, often pictured with a split tail.",
+      "smt4Skills": [
+        "Scratch Dance",
+        "Pulinpa",
+        "Beastly Reaction",
+        "Haste Lesson"
       ]
     },
     {
@@ -572,6 +796,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The two-headed hound keeps watch over the cattle of Geryon until Heracles arrives.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Axel Claw",
+        "Fire Pleroma"
       ]
     },
     {
@@ -585,6 +815,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A bronze-skinned bull from Bulgarian folklore whose stomping sounds like thunder.",
+      "smt4Skills": [
+        "Lunge",
+        "Critical Wave",
+        "Counter"
       ]
     },
     {
@@ -598,6 +834,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Water deities of an ancient Japanese seafaring people famed for their fishing and navigation.",
+      "smt4Skills": [
+        "Ice Breath",
+        "Posumudi"
       ]
     },
     {
@@ -611,6 +852,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Norse warrior whose battle frenzy was said to give him terrifying strength.",
+      "smt4Skills": [
+        "Charge",
+        "Hades Blast",
+        "Tarukaja"
       ]
     },
     {
@@ -624,6 +871,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit of German-speaking folklore that went from household trickster to feared crop spoiler.",
+      "smt4Skills": [
+        "Poison Claw",
+        "Dia",
+        "Lunge"
       ]
     },
     {
@@ -637,6 +890,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of the oni bound to serve the sorcerer Fujiwara no Chikata, said to command the wind.",
+      "smt4Skills": [
+        "Zanma",
+        "Javelin Rain",
+        "Fog Breath",
+        "Force Pleroma",
+        "Life Surge"
       ]
     },
     {
@@ -650,6 +911,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of Fujiwara no Chikata's four oni, famous for a body too hard for ordinary weapons.",
+      "smt4Skills": [
+        "Zionga",
+        "Fang Breaker",
+        "Charge",
+        "Life Gain",
+        "Mana Gain",
+        "Retaliate"
       ]
     },
     {
@@ -663,6 +933,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A warrior demon whose name recalls a Japanese word for the armed retainers of old.",
+      "smt4Skills": [
+        "Charge",
+        "Fatal Sword",
+        "Light Life Aid"
       ]
     },
     {
@@ -676,6 +952,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The stealthy oni of Fujiwara no Chikata's retinue could conceal himself from view.",
+      "smt4Skills": [
+        "Sabbatma",
+        "Berserker God",
+        "Death's Door",
+        "Repel Gun"
       ]
     },
     {
@@ -689,6 +972,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fearsome figure in Japanese folklore, often portrayed with horns and an iron club.",
+      "smt4Skills": [
+        "Critical Wave",
+        "Taunt",
+        "Fang Breaker"
       ]
     },
     {
@@ -702,6 +991,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of Fujiwara no Chikata's four oni, said to raise floods against his enemies.",
+      "smt4Skills": [
+        "Bufula",
+        "Fatal Sword",
+        "Rakukaja",
+        "Life Aid",
+        "Mana Surge"
       ]
     },
     {
@@ -715,6 +1012,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A nature spirit in Indian traditions, often found guarding hidden wealth or sacred places.",
+      "smt4Skills": [
+        "Me Patra",
+        "Tarukaja",
+        "Berserker God",
+        "High Gun Pleroma"
       ]
     },
     {
@@ -728,6 +1032,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mountain-dwelling yōkai sometimes said to be what a kappa becomes when it leaves the water.",
+      "smt4Skills": [
+        "Megaton Press",
+        "Tarukaja",
+        "Life Gain",
+        "Attack Knowhow"
       ]
     },
     {
@@ -741,6 +1052,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Warriors of Yomi sent after Izanagi as he fled the Japanese underworld.",
+      "smt4Skills": [
+        "Rapid Needle",
+        "Fang Breaker",
+        "Tathlum Shot",
+        "Bloody Glee"
       ]
     },
     {
@@ -754,6 +1072,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The freshwater deep of Babylonian myth, whose waters mingled with Tiamat's salt sea.",
+      "smt4Skills": [
+        "Titanomachia",
+        "Life Aid",
+        "Mabufudyne"
       ]
     },
     {
@@ -767,6 +1091,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The storm god of Ugarit contends with the sea god Yamm and with Death itself.",
+      "smt4Skills": [
+        "Mazandyne",
+        "Bufudyne",
+        "Ally Retaliate",
+        "Maziodyne"
       ]
     },
     {
@@ -780,6 +1111,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese deity of archery and war, honored as a protector of the country.",
+      "smt4Skills": [
+        "Maziodyne",
+        "Tetrakarn",
+        "Berserker God"
       ]
     },
     {
@@ -793,6 +1130,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Inca sun god was revered as the source of warmth and as an ancestor of the royal line.",
+      "smt4Skills": [
+        "Maragion",
+        "Fire Pleroma",
+        "Mabufula",
+        "Ice Pleroma"
       ]
     },
     {
@@ -806,6 +1150,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Taoist lord of the Southern Dipper is invoked in prayers for a longer life.",
+      "smt4Skills": [
+        "Maragidyne",
+        "Berserker God",
+        "Samarecarm"
       ]
     },
     {
@@ -819,6 +1169,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Peacock Wisdom Queen carries a peacock feather and is invoked for protection against poison.",
+      "smt4Skills": [
+        "Zandyne",
+        "Salvation",
+        "Drain Force",
+        "Null Nerve"
       ]
     },
     {
@@ -832,6 +1189,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Norse All-Father is associated with wisdom, poetry, war, and the dead.",
+      "smt4Skills": [
+        "Thunder Reign",
+        "Dekaja",
+        "Concentrate"
       ]
     },
     {
@@ -845,6 +1208,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A paired or dual divine principle associated with creation in interpretations of Nahua religion.",
+      "smt4Skills": [
+        "Agidyne",
+        "Recarmdra",
+        "Bufudyne"
       ]
     },
     {
@@ -858,6 +1227,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Egyptian ruler of the dead was killed by Set and restored through the efforts of Isis.",
+      "smt4Skills": [
+        "Mudoon",
+        "Dekaja",
+        "Endure"
       ]
     },
     {
@@ -871,6 +1246,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Titan steals fire for humanity and suffers Zeus's punishment for the theft.",
+      "smt4Skills": [
+        "Maragion",
+        "Recarmdra",
+        "High Fire Pleroma",
+        "Workaholic"
       ]
     },
     {
@@ -884,6 +1266,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Egyptian god of writing and reckoning is often shown as an ibis or an ibis-headed man.",
+      "smt4Skills": [
+        "Megido",
+        "Mana Bonus",
+        "Doping"
       ]
     },
     {
@@ -897,6 +1285,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The preserver in Hindu tradition.",
+      "smt4Skills": [
+        "Salvation",
+        "Riot Gun",
+        "Drain Phys"
       ]
     },
     {
@@ -919,20 +1313,27 @@
           "damage": 17
         },
         {
-          "name": "Blessing",
+          "name": "Rakukaja",
           "kind": "support",
           "mpCost": 4,
           "target": {
             "side": "ally",
             "count": 1
           },
-          "effects": [
+          "modifiers": [
             {
-              "stat": "magnetite",
-              "amount": -1
+              "stat": "damageTaken",
+              "duration": "nextTurn",
+              "multiplier": 0.5
             }
           ]
         }
+      ],
+      "description": "This figure draws on the angelic messengers of Christian tradition.",
+      "smt4Skills": [
+        "Dia",
+        "Patra",
+        "Rakukaja"
       ]
     },
     {
@@ -946,6 +1347,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An order of heavenly messengers entrusted with announcements of particular importance.",
+      "smt4Skills": [
+        "Hama",
+        "Heat Wave",
+        "Tarukaja",
+        "Estoma Sword"
       ]
     },
     {
@@ -959,6 +1367,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Winged heavenly beings guard sacred thresholds, including the approach to Eden.",
+      "smt4Skills": [
+        "Tarukaja",
+        "Megidola",
+        "Heaven's Bow",
+        "High Gun Pleroma"
       ]
     },
     {
@@ -972,6 +1387,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In Christian angelology, Dominions oversee the duties of the lower orders of angels.",
+      "smt4Skills": [
+        "Mazionga",
+        "Megido",
+        "Recarmdra"
       ]
     },
     {
@@ -985,6 +1406,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of the Christian angelic orders, associated with restraining hostile spiritual powers.",
+      "smt4Skills": [
+        "Tathlum Shot",
+        "Diarama",
+        "Megido"
       ]
     },
     {
@@ -998,6 +1425,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An angelic order traditionally charged with watching over communities and nations.",
+      "smt4Skills": [
+        "Dekunda",
+        "Posumudi",
+        "Estoma Sword",
+        "Media"
       ]
     },
     {
@@ -1011,6 +1445,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Christian angelic order associated with divine justice and the bearing of God's throne.",
+      "smt4Skills": [
+        "Agidyne",
+        "Mahamaon",
+        "Mediarahan"
       ]
     },
     {
@@ -1024,6 +1464,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An angelic order traditionally associated with miracles and the workings of nature.",
+      "smt4Skills": [
+        "Sabbatma",
+        "Tetraja",
+        "Hamaon"
       ]
     },
     {
@@ -1037,6 +1483,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The K'iche' Feathered Serpent helps shape the world in the Popol Vuh.",
+      "smt4Skills": [
+        "Rakunda",
+        "Megido",
+        "Draconic Reaction",
+        "Resist Fire"
       ]
     },
     {
@@ -1050,6 +1503,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Yellow Dragon occupies the center among China's celestial beasts.",
+      "smt4Skills": [
+        "Victory Cry",
+        "Samarecarm",
+        "Megidolaon",
+        "Drain Phys"
       ]
     },
     {
@@ -1063,6 +1523,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A serpent of Hittite myth that battles the storm god, who needs help to defeat it.",
+      "smt4Skills": [
+        "Bufudyne",
+        "Draconic Reaction",
+        "Megaton Press"
       ]
     },
     {
@@ -1076,6 +1542,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese legend tells of Koga Saburo emerging from the underworld in serpent form.",
+      "smt4Skills": [
+        "Life Gain",
+        "Zandyne",
+        "Berserker God",
+        "Ziodyne",
+        "High Force Pleroma"
       ]
     },
     {
@@ -1089,6 +1563,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Azure Dragon of the Four Symbols guards the east and represents the arrival of spring.",
+      "smt4Skills": [
+        "Wind Breath",
+        "Draconic Reaction",
+        "Bufula",
+        "Zandyne",
+        "High Force Pleroma"
       ]
     },
     {
@@ -1102,6 +1584,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A composite water creature in Indian art, ridden by river and sea deities.",
+      "smt4Skills": [
+        "Bufu",
+        "Zio",
+        "Tarunda",
+        "Attack Knowhow"
       ]
     },
     {
@@ -1115,6 +1604,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An old Prussian deity associated with flowing water, grain, and snakes.",
+      "smt4Skills": [
+        "Zanma",
+        "Mazan",
+        "Recarm",
+        "Tetraja"
       ]
     },
     {
@@ -1128,6 +1624,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Feathered Serpent of Mesoamerican tradition, associated among the Aztecs with wind, learning, and creation.",
+      "smt4Skills": [
+        "Trisagion",
+        "Sukukaja",
+        "Mazandyne"
       ]
     },
     {
@@ -1141,6 +1643,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A dragon whose opening and closing eye brings daylight and darkness in Chinese myth.",
+      "smt4Skills": [
+        "Silent Prayer",
+        "Fog Breath",
+        "Null Mind"
       ]
     },
     {
@@ -1154,6 +1662,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The White Snake takes human form and falls in love with the mortal Xu Xian.",
+      "smt4Skills": [
+        "Zionga",
+        "Binding Claw",
+        "Me Patra"
       ]
     },
     {
@@ -1167,6 +1681,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The little king of serpents was said to kill with its breath or its gaze.",
+      "smt4Skills": [
+        "Bind Voice",
+        "Poison Breath",
+        "Megaton Press",
+        "Null Ice"
       ]
     },
     {
@@ -1180,6 +1701,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A dwarf becomes a dragon to guard his cursed hoard, until Sigurd slays him.",
+      "smt4Skills": [
+        "Retaliate",
+        "Titanomachia",
+        "Makarakarn",
+        "Draconic Reaction"
       ]
     },
     {
@@ -1193,6 +1721,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Tiamat entrusts Kingu with the Tablet of Destinies in the Babylonian creation epic.",
+      "smt4Skills": [
+        "Zanma",
+        "Recarmdra",
+        "Shock"
       ]
     },
     {
@@ -1206,6 +1740,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "This scaly dragon with feline and birdlike features stands on Babylon's Ishtar Gate.",
+      "smt4Skills": [
+        "Ziodyne",
+        "Posumudi",
+        "Axel Claw"
       ]
     },
     {
@@ -1219,6 +1759,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A dragon gnaws the roots of Yggdrasil beneath the worlds of Norse myth.",
+      "smt4Skills": [
+        "Grand Tack",
+        "Life Drain",
+        "Madness Nails"
       ]
     },
     {
@@ -1232,6 +1778,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The serpent of Delphi guards the site until Apollo slays it and claims the oracle.",
+      "smt4Skills": [
+        "Fog Breath",
+        "Bufudyne",
+        "Ziodyne"
       ]
     },
     {
@@ -1245,6 +1797,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The primordial salt sea of Babylonian myth raises monsters against the younger gods.",
+      "smt4Skills": [
+        "Ice Breath",
+        "Sea of Chaos",
+        "Silent Prayer"
       ]
     },
     {
@@ -1258,6 +1816,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese serpent familiar that can bring prosperity or torment a household through possession.",
+      "smt4Skills": [
+        "Zanma",
+        "Attack Knowhow",
+        "Pandemic Bomb"
       ]
     },
     {
@@ -1271,6 +1835,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The serpent king serves as the rope when gods and asuras churn the Ocean of Milk.",
+      "smt4Skills": [
+        "Shivering Taboo",
+        "Glacial Blast",
+        "Life Surge",
+        "Draconic Reaction"
       ]
     },
     {
@@ -1284,6 +1855,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The sea god Yamm contends with Baal for sovereignty in Ugaritic myth.",
+      "smt4Skills": [
+        "Glacial Blast",
+        "Spring of Life",
+        "High Ice Pleroma"
       ]
     },
     {
@@ -1297,6 +1874,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A short, furry snake of Chinese tales that charges on four legs and squeals like a pig.",
+      "smt4Skills": [
+        "Lunge",
+        "Rakunda",
+        "Light Mana Aid"
       ]
     },
     {
@@ -1310,6 +1893,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen elemental that personifies air and the movement of wind.",
+      "smt4Skills": [
+        "Force Pleroma",
+        "Shibaboo",
+        "Mana Bonus"
       ]
     },
     {
@@ -1323,6 +1912,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen elemental that embodies water and its flowing nature.",
+      "smt4Skills": [
+        "Ice Pleroma",
+        "Poisma",
+        "Life Bonus"
       ]
     },
     {
@@ -1336,6 +1931,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen elemental that embodies earth and the solidity of stone.",
+      "smt4Skills": [
+        "Elec Pleroma",
+        "Dormina",
+        "Life Bonus"
       ]
     },
     {
@@ -1349,6 +1950,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen elemental that embodies fire and the heat of flame.",
+      "smt4Skills": [
+        "Fire Pleroma",
+        "Pulinpa",
+        "Mana Bonus"
       ]
     },
     {
@@ -1362,6 +1969,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In Renaissance elemental lore, gnomes are spirits of the earth.",
+      "smt4Skills": [
+        "High Elec Pleroma",
+        "Lullaby",
+        "Life Gain"
       ]
     },
     {
@@ -1375,6 +1988,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In European elemental lore, the salamander dwells within fire.",
+      "smt4Skills": [
+        "High Fire Pleroma",
+        "Panic Voice",
+        "Life Gain"
       ]
     },
     {
@@ -1388,6 +2007,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An airy spirit associated with wind in the elemental traditions of Renaissance Europe.",
+      "smt4Skills": [
+        "High Force Pleroma",
+        "Bind Voice",
+        "Mana Gain"
       ]
     },
     {
@@ -1401,6 +2026,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A water spirit in European elemental lore, said to dwell in streams and pools.",
+      "smt4Skills": [
+        "High Ice Pleroma",
+        "Poison Breath",
+        "Mana Gain"
       ]
     },
     {
@@ -1414,6 +2045,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Shinto deity prepares ritual offerings to help coax Amaterasu from her cave.",
+      "smt4Skills": [
+        "Healing Knowhow",
+        "Sabbatma",
+        "Makarakarn",
+        "Hard Worker",
+        "Mana Gain"
       ]
     },
     {
@@ -1427,6 +2066,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hindu god of desire shoots flower-tipped arrows to awaken love.",
+      "smt4Skills": [
+        "Tetraja",
+        "Madness Needle",
+        "Diarahan",
+        "Heaven's Bow"
       ]
     },
     {
@@ -1440,6 +2086,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese privy spirit whose name was recited on New Year's Eve to ward off misfortune.",
+      "smt4Skills": [
+        "Hama",
+        "Rapid Needle",
+        "Tetrakarn"
       ]
     },
     {
@@ -1453,6 +2105,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An elephant-headed deity of Japanese esoteric Buddhism associated with marital harmony.",
+      "smt4Skills": [
+        "Invitation",
+        "Samarecarm",
+        "Myriad Arrows",
+        "Drain Fire"
       ]
     },
     {
@@ -1466,6 +2125,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mysterious Ryukyuan deity said to come from beyond the sea.",
+      "smt4Skills": [
+        "Mediarama",
+        "Null Mind",
+        "Megidola"
       ]
     },
     {
@@ -1479,6 +2144,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Jack Frost in a custom Demonica suit, first seen in the Schwartzwelt expedition of Strange Journey.",
+      "smt4Skills": [
+        "Iron Judgement",
+        "Desperate Hit",
+        "Breath"
       ]
     },
     {
@@ -1492,6 +2163,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mischievous creature of European folklore, often blamed for tricks played on households and travelers.",
+      "smt4Skills": [
+        "Oni-Kagura",
+        "Tarukaja",
+        "Bad Company",
+        "Charge"
       ]
     },
     {
@@ -1514,20 +2192,28 @@
           "damage": 21
         },
         {
-          "name": "Mana Gift",
+          "name": "Sukukaja",
           "kind": "support",
           "mpCost": 4,
           "target": {
             "side": "ally",
             "count": 1
           },
-          "effects": [
+          "modifiers": [
             {
-              "stat": "mp",
-              "amount": 6
+              "stat": "actions",
+              "duration": "turn",
+              "amount": 1
             }
           ]
         }
+      ],
+      "description": "In Megami Tensei lore, a High Pixie leads and protects younger pixies and shares their fondness for mischief.",
+      "smt4Skills": [
+        "Mazanma",
+        "Trafuri",
+        "Healing Knowhow",
+        "Force Pleroma"
       ]
     },
     {
@@ -1550,20 +2236,27 @@
           "damage": 18
         },
         {
-          "name": "Chill",
+          "name": "Focus",
           "kind": "support",
           "mpCost": 4,
           "target": {
-            "side": "enemy",
+            "side": "ally",
             "count": 1
           },
-          "effects": [
+          "modifiers": [
             {
-              "stat": "mp",
-              "amount": -6
+              "stat": "damageDealt",
+              "duration": "nextAttack",
+              "multiplier": 2
             }
           ]
         }
+      ],
+      "description": "An English winter figure who personifies the cold that paints frost on windows and leaves.",
+      "smt4Skills": [
+        "Bufula",
+        "Hama",
+        "Ice Pleroma"
       ]
     },
     {
@@ -1577,6 +2270,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Scottish water horse lures riders onto its back before plunging into the water.",
+      "smt4Skills": [
+        "Diarama",
+        "Tarunda",
+        "Trafuri"
       ]
     },
     {
@@ -1590,6 +2289,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A maiden of Rhine legend whose song distracts boatmen near a dangerous rock.",
+      "smt4Skills": [
+        "Mediarama",
+        "Mabufula",
+        "Panic Voice",
+        "Makarakarn"
       ]
     },
     {
@@ -1603,6 +2309,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Her name recalls André Breton's novel about an enigmatic woman encountered on the streets of Paris.",
+      "smt4Skills": [
+        "Pulinpa",
+        "Concentrate",
+        "Samarecarm"
       ]
     },
     {
@@ -1616,6 +2328,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Greek nymph who dwells in a wooded glen or mountain valley.",
+      "smt4Skills": [
+        "Dia",
+        "Zan",
+        "Resist Ice"
       ]
     },
     {
@@ -1629,6 +2347,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fairy king in European literature, best known from Shakespeare?s A Midsummer Night?s Dream.",
+      "smt4Skills": [
+        "Zandyne",
+        "Makarakarn",
+        "Diarahan",
+        "Drain Elec"
       ]
     },
     {
@@ -1642,6 +2367,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Greek mountain nymph who makes her home among rocks and high slopes.",
+      "smt4Skills": [
+        "Zanma",
+        "Rakukaja",
+        "Patra",
+        "Force Pleroma",
+        "Trafuri"
       ]
     },
     {
@@ -1678,6 +2411,13 @@
             }
           ]
         }
+      ],
+      "description": "A fairy of southwestern English folklore with a reputation for pranks.",
+      "smt4Skills": [
+        "Dia",
+        "Zan",
+        "Healing Knowhow",
+        "Mazan"
       ]
     },
     {
@@ -1691,6 +2431,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "MegaTen's fiery lantern bearer draws on the Irish tale of Stingy Jack and his wandering light.",
+      "smt4Skills": [
+        "Agilao",
+        "Fire Pleroma",
+        "Mana Bonus"
       ]
     },
     {
@@ -1704,6 +2450,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The childhood name of Cú Chulainn, before he took the place of Culann's hound.",
+      "smt4Skills": [
+        "Charge",
+        "Javelin Rain",
+        "Resist Phys"
       ]
     },
     {
@@ -1717,6 +2469,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A household fairy of British folklore said to announce her presence with the rustle of silk.",
+      "smt4Skills": [
+        "Panic Voice",
+        "Mediarama",
+        "Mana Gain",
+        "Null Force"
       ]
     },
     {
@@ -1730,6 +2489,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Cornish fairy that guards ruins and buried treasure and can swell to a giant size.",
+      "smt4Skills": [
+        "Dormina",
+        "Agi",
+        "Maragi"
       ]
     },
     {
@@ -1743,6 +2508,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The fairy queen in Shakespeare?s A Midsummer Night?s Dream.",
+      "smt4Skills": [
+        "Maziodyne",
+        "Mediarahan",
+        "Mana Surge"
       ]
     },
     {
@@ -1756,6 +2527,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Lady of the Lake gives Arthur his sword and, in some retellings, takes Merlin captive.",
+      "smt4Skills": [
+        "Spring of Life",
+        "Lullaby",
+        "Mabufula",
+        "Estoma Sword"
       ]
     },
     {
@@ -1769,6 +2547,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit of the Ars Goetia said to understand animal speech and reveal hidden treasures.",
+      "smt4Skills": [
+        "Pandemic Bomb",
+        "Mazandyne",
+        "Life Surge"
       ]
     },
     {
@@ -1782,6 +2566,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit associated with astronomy, graves, and lights seen among the dead.",
+      "smt4Skills": [
+        "Agi",
+        "Attack Knowhow",
+        "Healing Knowhow"
       ]
     },
     {
@@ -1795,6 +2585,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit said to reconcile enemies, appearing first as a viper.",
+      "smt4Skills": [
+        "Maziodyne",
+        "Tarukaja",
+        "Null Force",
+        "High Elec Pleroma"
       ]
     },
     {
@@ -1808,6 +2605,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic duke who shows many faces and is said to read and change people's thoughts.",
+      "smt4Skills": [
+        "Mazanma",
+        "Tetrakarn",
+        "Makarakarn"
       ]
     },
     {
@@ -1821,6 +2624,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit of the Ars Goetia that appears as a star and is said to know the properties of herbs and stones.",
+      "smt4Skills": [
+        "Sukukaja",
+        "Megido",
+        "Sabbatma",
+        "Tetrakarn",
+        "Healing Knowhow",
+        "Attack Knowhow"
       ]
     },
     {
@@ -1834,6 +2646,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic duke depicted as a crowned woman on a camel, credited with finding hidden treasure.",
+      "smt4Skills": [
+        "Lullaby",
+        "Maragidyne",
+        "Mana Surge",
+        "Mediarama"
       ]
     },
     {
@@ -1847,6 +2666,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit appearing as a bird and said to build towers and stock them with weapons.",
+      "smt4Skills": [
+        "Tarukaja",
+        "Heat Wave",
+        "Rakukaja"
       ]
     },
     {
@@ -1860,6 +2685,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An infernal treasurer in European demonological lore.",
+      "smt4Skills": [
+        "Agi",
+        "Dia"
       ]
     },
     {
@@ -1873,6 +2703,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Vedic Mitra and Iranian Mithra are kindred gods associated with agreements and the keeping of promises.",
+      "smt4Skills": [
+        "Hamaon",
+        "Mortal Jihad",
+        "Life Aid"
       ]
     },
     {
@@ -1886,6 +2722,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic duke said to teach philosophy and compel the souls of the dead to answer questions.",
+      "smt4Skills": [
+        "Madness Nails",
+        "Mudoon",
+        "Maziodyne"
       ]
     },
     {
@@ -1899,6 +2741,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An officer of the infernal hierarchy in the Grand Grimoire, associated with necromancy.",
+      "smt4Skills": [
+        "Mudoon",
+        "Sabbatma",
+        "Pulinpa",
+        "Megidola"
       ]
     },
     {
@@ -1912,6 +2761,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic marquis credited with teaching the properties of stars and changing a person's form.",
+      "smt4Skills": [
+        "Pandemic Bomb",
+        "Me Patra",
+        "Maragion"
       ]
     },
     {
@@ -1925,6 +2780,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit said to appear as a leopard and make people believe they have taken other shapes.",
+      "smt4Skills": [
+        "Blight",
+        "Dekunda",
+        "Javelin Rain"
       ]
     },
     {
@@ -1938,6 +2799,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A figure of Jewish angelology variously cast as accuser, adversary, or angel of death.",
+      "smt4Skills": [
+        "Diarahan",
+        "Sea of Chaos",
+        "Pandemic Bomb",
+        "Poison Breath",
+        "Doping"
       ]
     },
     {
@@ -1951,6 +2820,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit said to steal senses and reveal hidden things when compelled to tell the truth.",
+      "smt4Skills": [
+        "Deadly Wind",
+        "Poison Breath",
+        "Grand Tack"
       ]
     },
     {
@@ -1964,6 +2839,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In the Nibelungenlied, Hagen discovers Siegfried's vulnerable spot and strikes him there.",
+      "smt4Skills": [
+        "Berserker God",
+        "Hellish Mask",
+        "Bloody Glee"
       ]
     },
     {
@@ -1977,6 +2858,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Yellow Emperor is a legendary Chinese ruler credited with founding institutions and arts.",
+      "smt4Skills": [
+        "Judgement",
+        "Mediarahan",
+        "Amrita",
+        "Victory Cry"
       ]
     },
     {
@@ -1990,6 +2878,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Joan of Arc led French forces after reporting visions that called her to aid the kingdom.",
+      "smt4Skills": [
+        "High Heal Pleroma",
+        "Mediarama",
+        "Samarecarm",
+        "Luster Candy"
       ]
     },
     {
@@ -2003,6 +2898,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The general Guan Yu was deified and honored as an emblem of loyalty and righteousness.",
+      "smt4Skills": [
+        "Berserker God",
+        "Estoma Sword",
+        "Ally Retaliate",
+        "High Phys Pleroma"
       ]
     },
     {
@@ -2016,6 +2918,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Chinese general reputed to wear a fearsome mask into battle despite his handsome face.",
+      "smt4Skills": [
+        "Javelin Rain",
+        "Ally Counter",
+        "Resist Phys",
+        "Berserker God"
       ]
     },
     {
@@ -2029,6 +2938,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The exiled scholar Sugawara no Michizane was later revered as Tenjin, patron of learning.",
+      "smt4Skills": [
+        "Thunder Reign",
+        "Heaven's Bow",
+        "Mudoon",
+        "Workaholic",
+        "Concentrate"
       ]
     },
     {
@@ -2042,6 +2959,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The prince of the Ramayana journeys to rescue Sita from Ravana with Hanuman's help.",
+      "smt4Skills": [
+        "Judgement",
+        "Hades Blast",
+        "Luster Candy",
+        "Repel Fire"
       ]
     },
     {
@@ -2055,6 +2979,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Germanic hero slays a dragon and becomes nearly invulnerable by bathing in its blood.",
+      "smt4Skills": [
+        "Hades Blast",
+        "Retaliate",
+        "Blood Ritual",
+        "Enduring Soul"
       ]
     },
     {
@@ -2068,6 +2999,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A powerful Buddhist monk who advised the early Tokugawa shoguns.",
+      "smt4Skills": [
+        "Hamaon",
+        "Megidola",
+        "Blood Ritual",
+        "Titanomachia"
       ]
     },
     {
@@ -2081,6 +3019,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Amakusa Shirō Tokisada became the youthful figurehead of the Shimabara Rebellion.",
+      "smt4Skills": [
+        "Holy Wrath",
+        "Recarmdra",
+        "Mana Surge",
+        "Drain Gun"
       ]
     },
     {
@@ -2094,6 +3039,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A legendary Japanese prince whose exploits include escaping a burning field with the sword Kusanagi.",
+      "smt4Skills": [
+        "Berserker God",
+        "Repel Fire",
+        "Awakening",
+        "Ally Retaliate",
+        "Floral Gust"
       ]
     },
     {
@@ -2107,6 +3060,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Minamoto commander is remembered as a brilliant warrior and, in legend, a pupil of tengu.",
+      "smt4Skills": [
+        "Javelin Rain",
+        "Bad Company",
+        "Haste Lesson",
+        "Light Mana Aid",
+        "Life Surge",
+        "Endure"
       ]
     },
     {
@@ -2120,6 +3082,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Fate who cuts the thread of life when a person's allotted time is over.",
+      "smt4Skills": [
+        "Hamaon",
+        "Tathlum Shot",
+        "Ziodyne",
+        "Zandyne"
       ]
     },
     {
@@ -2133,6 +3102,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Fate who spins the thread of a mortal life.",
+      "smt4Skills": [
+        "Mediarama",
+        "Recarm",
+        "Lullaby",
+        "Workaholic"
       ]
     },
     {
@@ -2146,6 +3122,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A female spirit of Indian religious traditions, often portrayed as a sky-going figure in Tantric Buddhism.",
+      "smt4Skills": [
+        "Maragidyne",
+        "Javelin Rain",
+        "Chakra Walk"
       ]
     },
     {
@@ -2159,6 +3141,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fierce Hindu goddess associated with time, death, and destruction.",
+      "smt4Skills": [
+        "Mudoon",
+        "Dream Fist",
+        "Life Surge"
       ]
     },
     {
@@ -2172,6 +3160,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Fate who measures or allots the thread of a mortal life.",
+      "smt4Skills": [
+        "Tarunda",
+        "Sukunda",
+        "Awakening"
       ]
     },
     {
@@ -2185,6 +3179,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An Irish fairy muse who grants inspiration to an artist, often at a terrible personal cost.",
+      "smt4Skills": [
+        "Media",
+        "Heal Pleroma",
+        "Life Bonus"
       ]
     },
     {
@@ -2198,6 +3198,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The mortal Gorgon turns onlookers to stone until Perseus approaches using a reflection.",
+      "smt4Skills": [
+        "Stun Needles",
+        "Mazionga",
+        "Tathlum Shot",
+        "Gun Pleroma"
       ]
     },
     {
@@ -2211,6 +3218,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The fearsome witch of Balinese dance drama who faces the guardian Barong.",
+      "smt4Skills": [
+        "Binding Claw",
+        "Debilitate",
+        "Mazandyne",
+        "Endure"
       ]
     },
     {
@@ -2224,6 +3238,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hag of the Japanese underworld sent to pursue Izanagi as he fled Yomi.",
+      "smt4Skills": [
+        "Stun Needles",
+        "Tarunda",
+        "Gun Pleroma"
       ]
     },
     {
@@ -2237,6 +3257,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A nocturnal bird of Roman folklore said to prey on infants.",
+      "smt4Skills": [
+        "Spirit Drain",
+        "Bouncing Claw",
+        "Tarunda",
+        "Mabufu"
       ]
     },
     {
@@ -2250,6 +3277,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A demoness of the Ramayana whose forest Rama must cross to protect a sage's rites.",
+      "smt4Skills": [
+        "Shibaboo",
+        "Tetrakarn",
+        "Rakukaja",
+        "Hades Blast"
       ]
     },
     {
@@ -2263,6 +3297,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A snow woman of Japanese folklore who appears to travelers during winter storms.",
+      "smt4Skills": [
+        "Bufula",
+        "Ice Pleroma",
+        "Mamudo",
+        "Mabufula"
       ]
     },
     {
@@ -2276,6 +3317,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The rider of famine in Revelation carries a pair of scales.",
+      "smt4Skills": [
+        "Glacial Blast",
+        "Energy Drain",
+        "Silent Prayer"
       ]
     },
     {
@@ -2289,6 +3336,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen demon inspired by the modern conspiracy legend about aircraft condensation trails.",
+      "smt4Skills": [
+        "Shivering Taboo",
+        "Fog Breath",
+        "Acid Breath",
+        "Riot Gun"
       ]
     },
     {
@@ -2302,6 +3356,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A skeletal Fiend who plays the violin, recalling the European image of Death as a fiddler.",
+      "smt4Skills": [
+        "Mamudo",
+        "Pulinpa",
+        "Blight",
+        "Mana Aid"
       ]
     },
     {
@@ -2315,6 +3376,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A skeletal bullfighter whose costume and cape evoke the spectacle of a Spanish bullring.",
+      "smt4Skills": [
+        "Taunt",
+        "Hades Blast",
+        "Sukukaja",
+        "Dekunda",
+        "Doping"
       ]
     },
     {
@@ -2328,6 +3397,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The woman riding a seven-headed beast in Revelation personifies Babylon.",
+      "smt4Skills": [
+        "Babylon Goblet",
+        "Maziodyne",
+        "Invitation",
+        "Spring of Life",
+        "Chakra Walk"
       ]
     },
     {
@@ -2341,6 +3418,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Death rides the pale horse in Revelation, with Hades following behind.",
+      "smt4Skills": [
+        "Pandemic Bomb",
+        "Death's Door",
+        "Deadly Wind",
+        "Debilitate"
       ]
     },
     {
@@ -2354,6 +3438,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen demon inspired by glowing ionized matter and modern tales of mysterious lights.",
+      "smt4Skills": [
+        "Plasma Discharge",
+        "Fog Breath",
+        "Megidoplasma"
       ]
     },
     {
@@ -2367,6 +3457,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The rider on Revelation's red horse takes peace from the earth and carries a sword.",
+      "smt4Skills": [
+        "Antichthon",
+        "War Cry",
+        "Purple Smoke",
+        "Trisagion"
       ]
     },
     {
@@ -2380,6 +3477,16 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Its trumpet evokes the angels whose blasts announce disasters in Revelation.",
+      "smt4Skills": [
+        "Maragidyne",
+        "Mamudoon",
+        "Poison Breath",
+        "Lullaby",
+        "Mahamaon",
+        "Pulinpa",
+        "Judgement"
       ]
     },
     {
@@ -2393,6 +3500,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The crowned rider of Revelation's white horse carries a bow and goes forth to conquer.",
+      "smt4Skills": [
+        "Thunder Reign",
+        "Victory Cry",
+        "Dekaja",
+        "Luster Candy"
       ]
     },
     {
@@ -2406,6 +3520,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A white bird in medieval bestiaries that can take on a sick person's illness and fly away with it.",
+      "smt4Skills": [
+        "Me Patra",
+        "Media",
+        "Posumudi"
       ]
     },
     {
@@ -2419,6 +3539,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The enormous Peng of Chinese philosophy begins as a fish and transforms into a bird.",
+      "smt4Skills": [
+        "Zandyne",
+        "Panic Voice",
+        "Mabufula"
       ]
     },
     {
@@ -2432,6 +3558,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A bird of Chinese folklore that steals children and can shed its feathers to appear human.",
+      "smt4Skills": [
+        "Agilao",
+        "Patra",
+        "Lullaby"
       ]
     },
     {
@@ -2445,6 +3577,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A winged figure of Greek myth that snatches food and carries away its victims.",
+      "smt4Skills": [
+        "Mazan",
+        "Sukukaja",
+        "Stun Needle"
       ]
     },
     {
@@ -2458,6 +3596,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The giant bird of medieval travel tales is said to lift an elephant in its talons.",
+      "smt4Skills": [
+        "Wind Breath",
+        "Poison Claw",
+        "Mana Gain"
       ]
     },
     {
@@ -2471,6 +3615,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The birdman title of Rapa Nui was won through a competition to obtain a seabird's egg.",
+      "smt4Skills": [
+        "Dream Needle",
+        "Sukukaja"
       ]
     },
     {
@@ -2484,6 +3633,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A one-footed owl with a human face from China's Classic of Mountains and Seas, said to ward off lightning.",
+      "smt4Skills": [
+        "Bouncing Claw",
+        "Ice Breath",
+        "Media"
       ]
     },
     {
@@ -2497,6 +3652,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A one-footed owl with a human face from China's Classic of Mountains and Seas, said to ward off lightning.",
+      "smt4Skills": [
+        "Bouncing Claw",
+        "Ice Breath",
+        "Media"
       ]
     },
     {
@@ -2510,6 +3671,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A modern cryptid first widely reported in Puerto Rico, blamed for attacks on livestock.",
+      "smt4Skills": [
+        "Spirit Drain",
+        "Life Drain",
+        "Energy Drain"
       ]
     },
     {
@@ -2523,6 +3690,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hare tricks a line of sea creatures into carrying it across the water and later receives aid from Ōkuninushi.",
+      "smt4Skills": [
+        "Mediarama",
+        "Sukukaja",
+        "Trafuri",
+        "Null Fire",
+        "Null Gun"
       ]
     },
     {
@@ -2536,6 +3711,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A one-eared pig spirit said to steal a person's soul if it passes between their legs.",
+      "smt4Skills": [
+        "Bouncing Claw",
+        "Resist Elec",
+        "Resist Ice",
+        "Resist Light"
       ]
     },
     {
@@ -2549,6 +3731,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A tiny fox familiar of Japanese folklore traditionally kept in a bamboo tube.",
+      "smt4Skills": [
+        "Mabufula",
+        "Tetanus Cut",
+        "Speed Lesson"
       ]
     },
     {
@@ -2562,6 +3750,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A shapeshifting tanuki from Japanese folklore, known for comic disguises.",
+      "smt4Skills": [
+        "Pulinpa",
+        "Madness Needle",
+        "Hard Worker"
       ]
     },
     {
@@ -2575,6 +3769,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A birdlike spirit rising from a fresh corpse, said to scold monks who doze during prayers.",
+      "smt4Skills": [
+        "Rakukaja",
+        "Agi",
+        "Resist Force"
       ]
     },
     {
@@ -2588,6 +3788,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen demon originally depicted as a member of the Tendou-gumi transformed into a monster.",
+      "smt4Skills": [
+        "Madness Needle",
+        "Attack Knowhow"
       ]
     },
     {
@@ -2601,6 +3806,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The unidentified killer behind the 1888 Whitechapel murders became an enduring figure in urban legend.",
+      "smt4Skills": [
+        "Tetanus Cut",
+        "Resist Dark",
+        "Light Life Aid"
       ]
     },
     {
@@ -2614,6 +3825,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The phantom of a 1940s Illinois scare was said to spray a mysterious gas at residents.",
+      "smt4Skills": [
+        "Pandemic Bomb",
+        "Shibaboo",
+        "Poison Breath",
+        "Hellish Mask"
       ]
     },
     {
@@ -2627,6 +3845,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A figure from MegaTen lore who hides in the shadows and serves a demon through secret offerings.",
+      "smt4Skills": [
+        "Damascus Claw",
+        "Dormina",
+        "Life Bonus",
+        "Attack Knowhow"
       ]
     },
     {
@@ -2640,6 +3865,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In MegaTen lore, a demon that fails to take shape can be left as a shapeless mass.",
+      "smt4Skills": [
+        "Life Drain",
+        "Lunge",
+        "Life Bonus"
       ]
     },
     {
@@ -2653,6 +3884,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In MegaTen lore, the figure represents a tattooed yakuza transformed into a demon.",
+      "smt4Skills": [
+        "Taunt",
+        "Fatal Sword",
+        "Heat Wave",
+        "Counter"
       ]
     },
     {
@@ -2666,6 +3904,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Greek god who embodies the fury and violence of battle.",
+      "smt4Skills": [
+        "Fatal Sword",
+        "Counter",
+        "Tetrakarn"
       ]
     },
     {
@@ -2679,6 +3923,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A powerful class of beings in Indian traditions, often depicted in rivalry with the devas.",
+      "smt4Skills": [
+        "Titanomachia",
+        "Maragion",
+        "Null Gun",
+        "Phys Pleroma"
       ]
     },
     {
@@ -2692,6 +3943,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Old Man of the Northern Dipper is associated with the span of human life in Taoist tradition.",
+      "smt4Skills": [
+        "Glacial Blast",
+        "Samarecarm",
+        "Bufudyne",
+        "Workaholic"
       ]
     },
     {
@@ -2705,6 +3963,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A deity described by a medieval chronicler as a Slavic figure associated with ill fortune.",
+      "smt4Skills": [
+        "Sea of Chaos",
+        "Blight",
+        "Null Light"
       ]
     },
     {
@@ -2718,6 +3982,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hindu warrior god rides a peacock and leads the divine armies.",
+      "smt4Skills": [
+        "Heaven's Bow",
+        "Luster Candy",
+        "Repel Gun",
+        "Haste Lesson"
       ]
     },
     {
@@ -2731,6 +4002,16 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In SMT IV, a young summoner merges with Masakado to shield Tokyo beneath a protective dome.",
+      "smt4Skills": [
+        "Curse Thy Enemy",
+        "Gun Pierce",
+        "Drain Fire",
+        "Drain Ice",
+        "Drain Elec",
+        "Drain Force",
+        "Guardian's Eye"
       ]
     },
     {
@@ -2744,6 +4025,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The rebel Taira no Masakado was executed, but legends say his severed head flew east in search of his body.",
+      "smt4Skills": [
+        "Enduring Soul",
+        "Myriad Arrows",
+        "Judgement",
+        "Occult Flash"
       ]
     },
     {
@@ -2757,6 +4045,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A major Hindu deity and the central figure of Shaivism.",
+      "smt4Skills": [
+        "Antichthon",
+        "Enduring Soul",
+        "Repel Phys",
+        "Victory Cry"
       ]
     },
     {
@@ -2770,6 +4065,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The storm god of Japanese myth and brother of Amaterasu.",
+      "smt4Skills": [
+        "Estoma Sword",
+        "Hades Blast",
+        "Deadly Wind",
+        "Sea of Chaos"
       ]
     },
     {
@@ -2783,6 +4085,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Aztec sun god rules the present age, often called the Fifth Sun.",
+      "smt4Skills": [
+        "Megido",
+        "Fatal Sword",
+        "Null Fire",
+        "Charge"
       ]
     },
     {
@@ -2796,6 +4105,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Monkey King wreaks havoc in heaven before escorting a monk on the Journey to the West.",
+      "smt4Skills": [
+        "Mortal Jihad",
+        "Taunt",
+        "Null Phys",
+        "Resist Elec"
       ]
     },
     {
@@ -2809,6 +4125,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The beloved Norse god falls to a mistletoe weapon after Loki exploits the one thing that can harm him.",
+      "smt4Skills": [
+        "Hamaon",
+        "Dream Fist",
+        "Resist Light",
+        "Ally Counter"
       ]
     },
     {
@@ -2845,6 +4168,13 @@
             }
           ]
         }
+      ],
+      "description": "The Irish hero of the Ulster Cycle earned the name Hound of Culann after taking the place of a guard dog he had killed.",
+      "smt4Skills": [
+        "Floral Gust",
+        "Mana Aid",
+        "Gun Pleroma",
+        "Grand Tack"
       ]
     },
     {
@@ -2858,6 +4188,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen hero who recasts Jack Frost as a masked champion.",
+      "smt4Skills": [
+        "Mabufula",
+        "Ice Pleroma",
+        "Purple Smoke"
       ]
     },
     {
@@ -2871,6 +4207,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A devoted ally of Rama in the Ramayana.",
+      "smt4Skills": [
+        "Berserker God",
+        "Ally Retaliate",
+        "Endure"
       ]
     },
     {
@@ -2884,6 +4226,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The watchman of the Norse gods guards Bifröst and will sound his horn at Ragnarök.",
+      "smt4Skills": [
+        "Charge",
+        "Judgement",
+        "Hades Blast"
       ]
     },
     {
@@ -2897,6 +4245,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A trickster figure of Indigenous North American traditions who is associated in the game with the spider trickster Iktomi.",
+      "smt4Skills": [
+        "Agi",
+        "Damascus Claw",
+        "Agilao",
+        "Speed Lesson"
       ]
     },
     {
@@ -2910,6 +4265,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Slavic figure associated with spring growth and fertility.",
+      "smt4Skills": [
+        "Diarahan",
+        "Madness Needle",
+        "Trafuri",
+        "Bloody Glee"
       ]
     },
     {
@@ -2923,6 +4285,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A protector of Croatian and Slovenian folklore who changes shape to fight the vampire Kudlak.",
+      "smt4Skills": [
+        "Hamaon",
+        "Mana Aid",
+        "Agilao",
+        "Sukukaja",
+        "Heaven's Bow"
       ]
     },
     {
@@ -2936,6 +4306,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The great tengu of Mount Kurama is said to have taught the young Yoshitsune swordsmanship.",
+      "smt4Skills": [
+        "Mazanma",
+        "Mahama",
+        "Blood Ritual",
+        "Resist Dark",
+        "Zandyne"
       ]
     },
     {
@@ -2949,6 +4327,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The youthful hero Nezha is reborn with a lotus body in the Chinese novel Investiture of the Gods.",
+      "smt4Skills": [
+        "Oni-Kagura",
+        "Resist Phys",
+        "Dia",
+        "Charge"
       ]
     },
     {
@@ -2962,6 +4347,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The fairy queen claims Tam Lin, but Janet wins him back by holding on as he changes shape.",
+      "smt4Skills": [
+        "Hama",
+        "Gram Slice",
+        "Maragi",
+        "Estoma Sword"
       ]
     },
     {
@@ -2975,6 +4367,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Aztec rain god brings the waters that sustain crops and the storms that can destroy them.",
+      "smt4Skills": [
+        "Bufula",
+        "Zionga",
+        "Mana Gain"
       ]
     },
     {
@@ -2988,6 +4386,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A restless female spirit in South Asian folklore, sometimes recognized by her backward-facing feet.",
+      "smt4Skills": [
+        "Energy Drain",
+        "Shibaboo",
+        "Mudoon"
       ]
     },
     {
@@ -3001,6 +4405,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An Irish headless rider carries its own head and foretells a death.",
+      "smt4Skills": [
+        "Mudoon",
+        "Blight",
+        "Luster Candy",
+        "Awakening",
+        "Bloody Glee"
       ]
     },
     {
@@ -3014,6 +4426,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hungry ghost of Buddhist tradition whose fiery mouth and unending hunger reflect past greed.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Damascus Claw",
+        "Energy Drain"
       ]
     },
     {
@@ -3027,6 +4445,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A grave-haunting creature in Arabic folklore, often said to feed on the dead or waylay travelers.",
+      "smt4Skills": [
+        "Energy Drain",
+        "Tetanus Cut",
+        "Damascus Claw"
       ]
     },
     {
@@ -3040,6 +4464,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A vampire-like figure of Croatian and Slovenian folklore, opposed by the shapeshifting Kresnik.",
+      "smt4Skills": [
+        "Energy Drain",
+        "Mudoon",
+        "Chakra Walk",
+        "Endure"
       ]
     },
     {
@@ -3053,6 +4484,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese name for spirits of wild places and graveyards, related to China's wangliang.",
+      "smt4Skills": [
+        "Mudo",
+        "Spirit Drain",
+        "Pulinpa"
       ]
     },
     {
@@ -3066,6 +4503,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese yōkai that leaps onto a traveler's back and becomes heavier as they walk.",
+      "smt4Skills": [
+        "Binding Claw",
+        "Patra",
+        "Sukunda"
       ]
     },
     {
@@ -3079,6 +4522,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hungry ghost whose enormous appetite can never be satisfied.",
+      "smt4Skills": [
+        "Life Drain",
+        "Bad Company",
+        "Resist Fire"
       ]
     },
     {
@@ -3092,6 +4541,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A restless dead figure of Romanian folklore that may leave its grave to trouble the living.",
+      "smt4Skills": [
+        "Life Drain",
+        "Mudo",
+        "Resist Light"
       ]
     },
     {
@@ -3105,6 +4560,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit that inhabits a corpse and poses riddles to a king in a cycle of Indian stories.",
+      "smt4Skills": [
+        "Nihil Claw",
+        "Fog Breath",
+        "Acid Breath"
       ]
     },
     {
@@ -3118,6 +4579,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese name for spirits of wild places and graveyards, related to China's wangliang.",
+      "smt4Skills": [
+        "Mudo",
+        "Spirit Drain",
+        "Pulinpa"
       ]
     },
     {
@@ -3131,6 +4598,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An angel often identified with Haniel and associated with grace, joy, and love.",
+      "smt4Skills": [
+        "Ziodyne",
+        "Diarama",
+        "Pulinpa",
+        "Hamaon"
       ]
     },
     {
@@ -3144,6 +4618,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The angel of death in Islamic tradition, charged with taking souls at the end of life.",
+      "smt4Skills": [
+        "Agidyne",
+        "Samarecarm",
+        "Mamudoon"
       ]
     },
     {
@@ -3157,6 +4637,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A heavenly messenger known in Christian tradition for announcing the birth of Jesus.",
+      "smt4Skills": [
+        "Lamentation",
+        "Hailstorm of God",
+        "Makaracoerce"
       ]
     },
     {
@@ -3170,6 +4656,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The angel who will sound the trumpet announcing the end of the world in Islamic tradition.",
+      "smt4Skills": [
+        "Mabufula",
+        "Hamaon",
+        "Panic Voice",
+        "Diarahan"
       ]
     },
     {
@@ -3183,6 +4676,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An angel linked to a powerful oath in the Book of Enoch.",
+      "smt4Skills": [
+        "Javelin Rain",
+        "Charge",
+        "Zandyne"
       ]
     },
     {
@@ -3196,6 +4695,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In rabbinic tradition, an angel associated with conception and the souls of unborn children.",
+      "smt4Skills": [
+        "Recarm",
+        "Mahama",
+        "Hamaon"
       ]
     },
     {
@@ -3209,6 +4714,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An adversarial angel in the Book of Jubilees who asks to retain command over some spirits.",
+      "smt4Skills": [
+        "Megidolaon",
+        "Pandemic Bomb",
+        "Panic Voice",
+        "Mahamaon",
+        "Deadly Wind"
       ]
     },
     {
@@ -3222,6 +4735,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mighty angel of Jewish mystical literature, sometimes identified with the transformed Enoch.",
+      "smt4Skills": [
+        "Holy Wrath",
+        "Megidolaon",
+        "Tarukaja",
+        "Judgement Light"
       ]
     },
     {
@@ -3235,6 +4755,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The archangel who leads the heavenly army against the dragon in Revelation.",
+      "smt4Skills": [
+        "Inferno of God",
+        "Fallen Grace",
+        "Archangel's Law"
       ]
     },
     {
@@ -3248,6 +4774,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The angel who travels with Tobias and brings healing in the Book of Tobit.",
+      "smt4Skills": [
+        "Tornado of God",
+        "Diarahan",
+        "Stigmata Strike",
+        "Serpent of Sheol"
       ]
     },
     {
@@ -3261,6 +4794,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fiery heavenly being with six wings, described around the throne in Isaiah's vision.",
+      "smt4Skills": [
+        "Great Logos",
+        "Holy Wrath",
+        "Null Elec",
+        "Salvation"
       ]
     },
     {
@@ -3274,6 +4814,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Zoroastrian figure associated with attentive obedience, prayer, and protection against demons.",
+      "smt4Skills": [
+        "Holy Wrath",
+        "Chakra Walk",
+        "Diarahan"
       ]
     },
     {
@@ -3287,6 +4833,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An angel associated with divine light who interprets mysteries in Jewish apocryphal literature.",
+      "smt4Skills": [
+        "Lightning of God",
+        "Tetracoerce",
+        "Retaliate",
+        "Kannuki-Throw"
       ]
     },
     {
@@ -3300,6 +4853,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A figure named Victoricus brings a letter in the vision that called Saint Patrick back to Ireland.",
+      "smt4Skills": [
+        "Hamaon",
+        "Blast Arrow",
+        "Null Dark"
       ]
     },
     {
@@ -3313,6 +4872,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The white elephant that carries Indra in Hindu mythology.",
+      "smt4Skills": [
+        "Trafuri",
+        "Chakra Walk",
+        "Life Surge"
       ]
     },
     {
@@ -3326,6 +4891,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A sacred bull worshiped in Memphis as a living manifestation of the Egyptian god Ptah.",
+      "smt4Skills": [
+        "Tetraja",
+        "Media",
+        "Mazio"
       ]
     },
     {
@@ -3339,6 +4910,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The White Tiger of Chinese cosmology guards the west and is associated with autumn.",
+      "smt4Skills": [
+        "Ziodyne",
+        "High Elec Pleroma",
+        "War Cry",
+        "Madness Nails"
       ]
     },
     {
@@ -3352,6 +4930,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An Egyptian goddess of childbirth and new life, often shown as a frog.",
+      "smt4Skills": [
+        "Healing Knowhow",
+        "Zio",
+        "Posumudi"
       ]
     },
     {
@@ -3365,6 +4949,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Mesopotamian deity associated with Larak and with the archer figure in the zodiac.",
+      "smt4Skills": [
+        "Toxic Sting",
+        "Posumudi",
+        "Blast Arrow"
       ]
     },
     {
@@ -3378,6 +4968,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The blue ox of Laozi takes demonic form in Journey to the West and steals weapons with a magic ring.",
+      "smt4Skills": [
+        "Rakukaja",
+        "Megaton Press",
+        "Silent Prayer"
       ]
     },
     {
@@ -3391,6 +4987,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Odin's eight-legged horse can carry a rider between the worlds of Norse myth.",
+      "smt4Skills": [
+        "Me Patra",
+        "Luster Candy",
+        "Dekunda"
       ]
     },
     {
@@ -3404,6 +5006,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Greek Sphinx bars the road to Thebes with a riddle only Oedipus can answer.",
+      "smt4Skills": [
+        "Mediarahan",
+        "Mahamaon",
+        "Grand Tack"
       ]
     },
     {
@@ -3417,6 +5025,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Odin rides this eight-legged horse through the worlds of Norse myth.",
+      "smt4Skills": [
+        "Me Patra",
+        "Luster Candy",
+        "Dekunda"
       ]
     },
     {
@@ -3453,6 +5067,13 @@
             }
           ]
         }
+      ],
+      "description": "Atlus?s sinister counterpart to Jack Frost.",
+      "smt4Skills": [
+        "Ice Breath",
+        "Taunt",
+        "Mamudo",
+        "Endure"
       ]
     },
     {
@@ -3466,6 +5087,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In Buddhist tradition, Māra rides this immense elephant when he challenges the Buddha.",
+      "smt4Skills": [
+        "Poison Breath",
+        "Titanomachia",
+        "Mabufudyne"
       ]
     },
     {
@@ -3479,6 +5106,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A creature of aviation folklore blamed for baffling mechanical failures.",
+      "smt4Skills": [
+        "Mabufu",
+        "Dream Fist",
+        "Sukukaja"
       ]
     },
     {
@@ -3492,6 +5125,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The night-stalking monster attacks Heorot until Beowulf tears off his arm.",
+      "smt4Skills": [
+        "Mortal Jihad",
+        "Charge",
+        "Life Surge"
       ]
     },
     {
@@ -3505,6 +5144,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Three giants of Greek myth, each with a hundred hands and fifty heads.",
+      "smt4Skills": [
+        "Rakukaja",
+        "Hades Blast",
+        "War Cry"
       ]
     },
     {
@@ -3518,6 +5163,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A one-eyed, one-legged yōkai sometimes associated with smiths and remote mountain paths.",
+      "smt4Skills": [
+        "Fang Breaker",
+        "Tarukaja",
+        "Maragi",
+        "Hard Worker"
       ]
     },
     {
@@ -3531,6 +5183,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Highland ghost known for its red hand and its habit of challenging travelers to fight.",
+      "smt4Skills": [
+        "Gram Slice",
+        "Critical Wave"
       ]
     },
     {
@@ -3544,6 +5201,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A giant man-eater of European fairy tales, often outwitted by someone smaller than itself.",
+      "smt4Skills": [
+        "Mortal Jihad",
+        "Life Gain"
       ]
     },
     {
@@ -3557,6 +5219,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A powerful, often shape-changing being of Indian epic and folklore.",
+      "smt4Skills": [
+        "Fatal Sword",
+        "Counter",
+        "Charge",
+        "Endure"
       ]
     },
     {
@@ -3570,6 +5239,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An ominous figure in Algonquian traditions, associated with destructive hunger and cannibalism.",
+      "smt4Skills": [
+        "Mabufu",
+        "Poison Breath"
       ]
     },
     {
@@ -3583,6 +5257,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The dwarfs of Norse tales forge extraordinary treasures, including Thor's hammer.",
+      "smt4Skills": [
+        "Tarukaja",
+        "Lunge",
+        "Life Bonus"
       ]
     },
     {
@@ -3596,6 +5276,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A giant of British legend said to have been hurled from a cliff by Corineus.",
+      "smt4Skills": [
+        "Shock",
+        "Megaton Press",
+        "Ally Counter"
       ]
     },
     {
@@ -3618,20 +5304,27 @@
           "damage": 16
         },
         {
-          "name": "Ember Seal",
+          "name": "Tarukaja",
           "kind": "support",
           "mpCost": 4,
           "target": {
-            "side": "enemy",
-            "count": 1
+            "side": "any",
+            "count": "all"
           },
-          "effects": [
+          "modifiers": [
             {
-              "stat": "magnetite",
-              "amount": 1
+              "stat": "damageDealt",
+              "duration": "turn",
+              "multiplier": 1.5
             }
           ]
         }
+      ],
+      "description": "A diminutive flower spirit from Chinese folklore.",
+      "smt4Skills": [
+        "Maragi",
+        "Patra",
+        "Posumudi"
       ]
     },
     {
@@ -3645,6 +5338,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit of Cornish mines whose tapping could warn miners of danger or lead them to ore.",
+      "smt4Skills": [
+        "Bufu",
+        "Rakukaja",
+        "Taunt"
       ]
     },
     {
@@ -3658,6 +5357,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A scarecrow deity who cannot walk but knows the things of the world.",
+      "smt4Skills": [
+        "Wind Breath",
+        "Light Life Aid",
+        "War Cry",
+        "Resist Fire",
+        "Berserker God"
       ]
     },
     {
@@ -3671,6 +5378,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit of Nepali lore said to bring illness at crossroads and relent when given an offering.",
+      "smt4Skills": [
+        "Tetanus Cut",
+        "Posumudi",
+        "Pandemic Bomb",
+        "Mahama"
       ]
     },
     {
@@ -3684,6 +5398,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese spirit of mountains and woods, associated with places far from human settlement.",
+      "smt4Skills": [
+        "Shock",
+        "Pulinpa",
+        "Resist Force"
       ]
     },
     {
@@ -3697,6 +5417,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The elder generation of Greek gods rules before Zeus and the Olympians overthrow them.",
+      "smt4Skills": [
+        "Charge",
+        "Megaton Press",
+        "Retaliate"
       ]
     },
     {
@@ -3710,6 +5436,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A monstrous earth deity whose body forms the land in a Mexica creation story.",
+      "smt4Skills": [
+        "Megido",
+        "Mazionga",
+        "Agidyne",
+        "Null Ice"
       ]
     },
     {
@@ -3723,6 +5456,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The earth spider of Japanese legend traps its victims in webs and is hunted by Minamoto no Raikō.",
+      "smt4Skills": [
+        "Poison Claw",
+        "Zionga",
+        "Me Patra"
       ]
     },
     {
@@ -3736,6 +5475,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The northern Heavenly King, worshiped in Japan as a protector and giver of fortune.",
+      "smt4Skills": [
+        "War Cry",
+        "Hades Blast",
+        "Megidola",
+        "Luster Candy"
       ]
     },
     {
@@ -3749,6 +5495,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eastern Heavenly King protects the land and is often shown with a stringed instrument.",
+      "smt4Skills": [
+        "Fog Breath",
+        "Javelin Rain",
+        "Zandyne",
+        "Endure"
       ]
     },
     {
@@ -3762,6 +5515,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The western Heavenly King watches the world and is traditionally associated with nāgas.",
+      "smt4Skills": [
+        "Sukukaja",
+        "Megaton Press",
+        "Ziodyne",
+        "Mortal Jihad"
       ]
     },
     {
@@ -3775,6 +5535,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Buddhist deity of light and dawn sometimes shown riding a chariot drawn by boars.",
+      "smt4Skills": [
+        "Agidyne",
+        "Myriad Arrows",
+        "Repel Fire"
       ]
     },
     {
@@ -3788,6 +5554,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Norse thunder god wields the hammer Mj?lnir and protects both gods and humans.",
+      "smt4Skills": [
+        "Ziodyne",
+        "High Elec Pleroma",
+        "Mortal Jihad",
+        "Retaliate"
       ]
     },
     {
@@ -3801,6 +5574,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Chinese demon-queller is often painted on doors to guard against evil spirits.",
+      "smt4Skills": [
+        "Berserker God",
+        "Rakunda",
+        "Null Nerve"
       ]
     },
     {
@@ -3814,6 +5593,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The southern Heavenly King guards the world and is associated with growth and increase.",
+      "smt4Skills": [
+        "Agidyne",
+        "Dream Fist",
+        "Sukunda",
+        "Myriad Arrows"
       ]
     },
     {
@@ -3827,6 +5613,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An enigmatic Japanese deity worshiped at several shrines, whose origins remain disputed.",
+      "smt4Skills": [
+        "Sea of Chaos",
+        "Resist Elec",
+        "Resist Fire",
+        "Drain Ice"
       ]
     },
     {
@@ -3840,6 +5633,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese deity of Mount Katsuragi whose name is associated with pronouncing a single word.",
+      "smt4Skills": [
+        "Mahamaon",
+        "Dekunda",
+        "Purple Smoke",
+        "Tetraja"
       ]
     },
     {
@@ -3853,6 +5653,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Susano-o saves this maiden from the serpent Yamata-no-Orochi by hiding her as a comb.",
+      "smt4Skills": [
+        "Me Patra",
+        "Heal Pleroma",
+        "Silent Prayer"
       ]
     },
     {
@@ -3866,6 +5672,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A deity of Izumo who helps the Hare of Inaba and later yields the lands to the heavenly gods.",
+      "smt4Skills": [
+        "Dream Fist",
+        "Healing Knowhow",
+        "Diarama",
+        "Estoma Sword"
       ]
     },
     {
@@ -3879,6 +5692,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mighty figure of Izumo who is said to have hauled pieces of land across the sea with ropes.",
+      "smt4Skills": [
+        "Berserker God",
+        "Life Surge",
+        "Doping"
       ]
     },
     {
@@ -3892,6 +5711,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A deity associated with Suwa, where he fled after losing a contest of strength to Take-Mikazuchi.",
+      "smt4Skills": [
+        "Counter",
+        "Zionga",
+        "War Cry",
+        "Elec Pleroma"
       ]
     },
     {
@@ -3905,6 +5731,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Susano-o saves this maiden from the serpent Yamata-no-Orochi by hiding her as a comb.",
+      "smt4Skills": [
+        "Me Patra",
+        "Heal Pleroma",
+        "Silent Prayer"
       ]
     },
     {
@@ -3918,6 +5750,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mother goddess in ancient West Semitic traditions, known from Ugaritic texts as Athirat.",
+      "smt4Skills": [
+        "Maragion",
+        "Grand Tack",
+        "Diarama",
+        "Samarecarm"
       ]
     },
     {
@@ -3931,6 +5770,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The demon draws on Black Madonna images, which depict Mary with a dark complexion.",
+      "smt4Skills": [
+        "Mediarahan",
+        "Lullaby",
+        "Ziodyne"
       ]
     },
     {
@@ -3944,6 +5789,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Roman goddess of the hunt and wild places, closely identified with Artemis.",
+      "smt4Skills": [
+        "Madness Needle",
+        "Blast Arrow",
+        "Gun Pleroma",
+        "Myriad Arrows"
       ]
     },
     {
@@ -3957,6 +5809,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A frog princess and ancestor figure in Haida tradition, sometimes called Volcano Woman.",
+      "smt4Skills": [
+        "Agilao",
+        "Hard Worker",
+        "Mana Bonus"
       ]
     },
     {
@@ -3970,6 +5828,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A child-stealing figure who becomes a protector of children after the Buddha teaches her compassion.",
+      "smt4Skills": [
+        "Mediarama",
+        "Lullaby",
+        "Energy Drain",
+        "Null Light"
       ]
     },
     {
@@ -3983,6 +5848,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Egyptian goddess restores Osiris and protects their son Horus.",
+      "smt4Skills": [
+        "Mazanma",
+        "Samarecarm",
+        "Mana Surge"
       ]
     },
     {
@@ -3996,6 +5867,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hawaiian volcano goddess shapes the islands with fire and lava.",
+      "smt4Skills": [
+        "Agi",
+        "Posumudi",
+        "Healing Knowhow"
       ]
     },
     {
@@ -4009,6 +5886,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A sea figure of Inuit tradition whose severed fingers become marine animals in a well-known version of her story.",
+      "smt4Skills": [
+        "Mabufula",
+        "Mamudo",
+        "Posumudi",
+        "Diarama"
       ]
     },
     {
@@ -4022,6 +5906,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Norse mountain giantess associated with skiing and hunting, who chooses a husband by his feet.",
+      "smt4Skills": [
+        "Mabufudyne",
+        "High Ice Pleroma",
+        "Mortal Jihad",
+        "Mamudoon"
       ]
     },
     {
@@ -4035,6 +5926,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Queen Mother of the West presides over a divine realm associated with peaches of immortality.",
+      "smt4Skills": [
+        "Makarakarn",
+        "Myriad Arrows",
+        "Invitation",
+        "Megaton Press",
+        "Doping"
       ]
     },
     {
@@ -4048,6 +5947,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A warrior goddess of Ugarit and an ally of the storm god Baal.",
+      "smt4Skills": [
+        "Mortal Jihad",
+        "Tarukaja",
+        "Ally Retaliate"
       ]
     },
     {
@@ -4061,6 +5966,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An Irish goddess associated with poetry, healing, and smithcraft.",
+      "smt4Skills": [
+        "Mediarama",
+        "Agilao",
+        "Mana Gain"
       ]
     },
     {
@@ -4074,6 +5985,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Roman personification of fortune, often shown with the wheel that turns human luck.",
+      "smt4Skills": [
+        "Zan",
+        "Sukukaja",
+        "Media"
       ]
     },
     {
@@ -4087,6 +6004,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Egyptian goddess of music, joy, and love is often shown with cow horns around a solar disk.",
+      "smt4Skills": [
+        "Spring of Life",
+        "Patra",
+        "Posumudi",
+        "Rakunda"
       ]
     },
     {
@@ -4100,6 +6024,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Mesopotamian goddess of love and war descends to the underworld in a famous myth.",
+      "smt4Skills": [
+        "Megidola",
+        "Doping",
+        "Samarecarm"
       ]
     },
     {
@@ -4113,6 +6043,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A creator deity in Japanese myth who helped form the islands with Izanagi.",
+      "smt4Skills": [
+        "Shivering Taboo",
+        "Spring of Life",
+        "Drain Ice"
       ]
     },
     {
@@ -4126,6 +6062,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hindu goddess of prosperity emerged from the churning of the Ocean of Milk in one tradition.",
+      "smt4Skills": [
+        "Diarahan",
+        "Mana Aid",
+        "Pulinpa",
+        "Mana Surge"
       ]
     },
     {
@@ -4139,6 +6082,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Norns shape destinies in Norse myth and tend the well beneath Yggdrasil.",
+      "smt4Skills": [
+        "Amrita",
+        "Mana Aid",
+        "Chakra Walk",
+        "Mana Surge"
       ]
     },
     {
@@ -4152,6 +6102,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Greek goddess of wisdom and strategy sprang armed from Zeus's head.",
+      "smt4Skills": [
+        "Makarakarn",
+        "Mortal Jihad",
+        "Chakra Walk"
       ]
     },
     {
@@ -4165,6 +6121,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Hindu goddess of the mountains and wife of Shiva, often portrayed as the mother of Ganesha.",
+      "smt4Skills": [
+        "Media",
+        "Rakukaja",
+        "Chakra Walk"
       ]
     },
     {
@@ -4178,6 +6140,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The warrior teacher of the Ulster Cycle trains Cú Chulainn and gives him the spear Gáe Bolg.",
+      "smt4Skills": [
+        "Mazanma",
+        "Oni-Kagura",
+        "Grand Tack"
       ]
     },
     {
@@ -4191,6 +6159,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Mexica goddess associated with both impurity and the cleansing of wrongdoing.",
+      "smt4Skills": [
+        "Mabufula",
+        "Posumudi",
+        "Recarmdra"
       ]
     },
     {
@@ -4204,6 +6178,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eternally youthful figure Sanat Kumara is associated with the guardian worshiped at Kyoto?s Kurama-dera.",
+      "smt4Skills": [
+        "Gaea Rage",
+        "Deadly Fury",
+        "Dark Energy",
+        "Phys Pierce"
       ]
     },
     {
@@ -4217,6 +6198,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eternally youthful figure Sanat Kumara is associated with the guardian worshiped at Kyoto?s Kurama-dera.",
+      "smt4Skills": [
+        "Gaea Rage",
+        "Deadly Fury",
+        "Dark Energy",
+        "Phys Pierce"
       ]
     },
     {
@@ -4230,6 +6218,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eternally youthful figure Sanat Kumara is associated with the guardian worshiped at Kyoto?s Kurama-dera.",
+      "smt4Skills": [
+        "Gaea Rage",
+        "Deadly Fury",
+        "Dark Energy",
+        "Phys Pierce"
       ]
     },
     {
@@ -4243,6 +6238,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Al-Lat was a goddess worshiped in pre-Islamic Arabia and parts of ancient Syria, including among the Nabataeans.",
+      "smt4Skills": [
+        "Diarahan",
+        "Megidolaon",
+        "Concentrate"
       ]
     },
     {
@@ -4256,6 +6257,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Al-Lat was a goddess worshiped in pre-Islamic Arabia and parts of ancient Syria, including among the Nabataeans.",
+      "smt4Skills": [
+        "Diarahan",
+        "Megidolaon",
+        "Concentrate"
       ]
     },
     {
@@ -4269,6 +6276,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Al-Lat was a goddess worshiped in pre-Islamic Arabia and parts of ancient Syria, including among the Nabataeans.",
+      "smt4Skills": [
+        "Diarahan",
+        "Megidolaon",
+        "Concentrate"
       ]
     },
     {
@@ -4282,6 +6295,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A title for God in the Book of Daniel, where an older figure takes a seat on a fiery throne to pronounce judgment.",
+      "smt4Skills": [
+        "Damnation",
+        "Stigmatic Gleam",
+        "Spirit Focus"
       ]
     },
     {
@@ -4295,6 +6314,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A title for God in the Book of Daniel, where an older figure takes a seat on a fiery throne to pronounce judgment.",
+      "smt4Skills": [
+        "Damnation",
+        "Stigmatic Gleam",
+        "Spirit Focus"
       ]
     },
     {
@@ -4308,6 +6333,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A title for God in the Book of Daniel, where an older figure takes a seat on a fiery throne to pronounce judgment.",
+      "smt4Skills": [
+        "Damnation",
+        "Stigmatic Gleam",
+        "Spirit Focus"
       ]
     },
     {
@@ -4321,6 +6352,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of the supernatural foes of the Tuatha Dé Danann in Irish myth.",
+      "smt4Skills": [
+        "Critical Wave",
+        "Needle Shot",
+        "Resist Fire"
       ]
     },
     {
@@ -4334,6 +6371,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A male night spirit of European folklore said to visit sleepers and trouble their dreams.",
+      "smt4Skills": [
+        "Zanma",
+        "Dream Needle",
+        "Force Pleroma"
       ]
     },
     {
@@ -4347,6 +6390,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A name linked to Saturn and to the star deity mentioned in the Book of Amos.",
+      "smt4Skills": [
+        "Megido",
+        "Sukukaja",
+        "Null Elec",
+        "Null Force"
       ]
     },
     {
@@ -4360,6 +6410,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A house spirit of Slavic folklore, sometimes heard spinning or making mischief at night.",
+      "smt4Skills": [
+        "Scratch Dance",
+        "Dia",
+        "Heal Pleroma"
       ]
     },
     {
@@ -4373,6 +6429,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Night spirits associated with Lilith in later Jewish and demonological traditions.",
+      "smt4Skills": [
+        "Dream Needle",
+        "Mana Gain",
+        "Mazan",
+        "Null Gun"
       ]
     },
     {
@@ -4386,6 +6449,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In later Jewish folklore, Lilith appears as Adam?s first wife, who leaves after refusing to submit to him.",
+      "smt4Skills": [
+        "Lullaby",
+        "Spirit Drain",
+        "Charming Bolt",
+        "Samarecarm",
+        "Invitation"
       ]
     },
     {
@@ -4399,6 +6470,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A demon named for māyā, a concept used in Indian traditions to describe illusion or the power of appearance.",
+      "smt4Skills": [
+        "Megidola",
+        "Concentrate",
+        "Null Mind",
+        "Mana Surge"
       ]
     },
     {
@@ -4412,6 +6490,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit in northern Australian tradition said to roam at night and punish users of harmful magic.",
+      "smt4Skills": [
+        "Zio",
+        "Dream Fist"
       ]
     },
     {
@@ -4425,6 +6508,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Shakespeare's fairy midwife rides through the night and brings dreams to sleepers.",
+      "smt4Skills": [
+        "Diarahan",
+        "Makarakarn",
+        "Null Force"
       ]
     },
     {
@@ -4438,6 +6527,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A figure of European folklore who sprinkles sand into children's eyes to bring sleep.",
+      "smt4Skills": [
+        "Dream Needle",
+        "Zan",
+        "Patra"
       ]
     },
     {
@@ -4451,6 +6546,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A female night spirit in medieval European lore said to visit people in their sleep.",
+      "smt4Skills": [
+        "Energy Drain",
+        "Sukunda",
+        "Lullaby",
+        "Me Patra"
       ]
     },
     {
@@ -4464,6 +6566,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spectral host races across the night sky, often led by a god, ghost, or legendary hunter.",
+      "smt4Skills": [
+        "Blast Arrow",
+        "Dream Fist",
+        "Mana Surge"
       ]
     },
     {
@@ -4477,6 +6585,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Celestial dancers in Hindu and Buddhist traditions.",
+      "smt4Skills": [
+        "Media",
+        "Dormina",
+        "Posumudi"
       ]
     },
     {
@@ -4490,6 +6604,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Shinto deity who intervenes during a confrontation between Izanagi and Izanami at the border of Yomi.",
+      "smt4Skills": [
+        "Tetraja",
+        "Me Patra",
+        "Diarama",
+        "Recarm"
       ]
     },
     {
@@ -4503,6 +6624,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A winged spirit of Persian stories, often portrayed as beautiful and striving to regain a place in paradise.",
+      "smt4Skills": [
+        "Diarahan",
+        "Me Patra",
+        "Panic Voice",
+        "Maragidyne"
       ]
     },
     {
@@ -4516,6 +6644,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Hindu goddess of speech, learning, and music is commonly shown holding a vīṇā.",
+      "smt4Skills": [
+        "Bufudyne",
+        "Rakunda",
+        "Mabufudyne"
       ]
     },
     {
@@ -4529,6 +6663,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A long-lived cat spirit said to gain the power to take human form.",
+      "smt4Skills": [
+        "Recarm",
+        "Zanma",
+        "Mazanma"
       ]
     },
     {
@@ -4542,6 +6682,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Mesopotamian storm bird steals the Tablet of Destinies and is pursued by a warrior god.",
+      "smt4Skills": [
+        "Zionga",
+        "Nihil Claw",
+        "Me Patra"
       ]
     },
     {
@@ -4555,6 +6701,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The bat of the K'iche' Popol Vuh attacks the Hero Twins in the House of Bats.",
+      "smt4Skills": [
+        "Tetanus Cut",
+        "Life Drain"
       ]
     },
     {
@@ -4568,6 +6719,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A legendary Chinese culture hero credited with teaching people practical arts and devising the trigrams.",
+      "smt4Skills": [
+        "Zan",
+        "Patra"
       ]
     },
     {
@@ -4581,6 +6737,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A flesh-eating giant bird of Sri Lankan Buddhist lore, sometimes linked with Garuda.",
+      "smt4Skills": [
+        "Mazanma",
+        "Axel Claw",
+        "Nihil Claw"
       ]
     },
     {
@@ -4594,6 +6756,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A giant in eagle form sits at the world's edge and makes wind by beating his wings.",
+      "smt4Skills": [
+        "Ice Breath",
+        "Nihil Claw",
+        "Repel Ice"
       ]
     },
     {
@@ -4607,6 +6775,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of the sun crows of Chinese mythology, creatures carried across the sky by the mother of the suns.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Haste Lesson",
+        "Agidyne",
+        "Drain Fire"
       ]
     },
     {
@@ -4620,6 +6795,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A strange bird of Japanese legend whose repeated cry asks how long the dead will lie untended.",
+      "smt4Skills": [
+        "Sukunda",
+        "Rapid Needle",
+        "Mazan"
       ]
     },
     {
@@ -4633,6 +6814,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A birdlike spirit in Buryat folklore associated with a young woman who died before marriage.",
+      "smt4Skills": [
+        "Mazan",
+        "Dia",
+        "Tarukaja",
+        "Resist Gun"
       ]
     },
     {
@@ -4646,6 +6834,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A poisonous bird of Chinese legend, whose feathers were said to taint wine.",
+      "smt4Skills": [
+        "Poison Breath",
+        "Pandemic Bomb",
+        "Fog Breath"
       ]
     },
     {
@@ -4659,6 +6853,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An antlered deity known from ancient Celtic art, often shown with a torc and animals.",
+      "smt4Skills": [
+        "Megidola",
+        "Death's Door",
+        "Repel Elec"
       ]
     },
     {
@@ -4672,6 +6872,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Gede are spirits of death and fertility in Haitian Vodou, known for humor and irreverence.",
+      "smt4Skills": [
+        "Mudoon",
+        "Recarm",
+        "Megidola"
       ]
     },
     {
@@ -4685,6 +6891,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The daughter of Loki rules a realm of the dead in Norse mythology.",
+      "smt4Skills": [
+        "Mamudo",
+        "Sabbatma",
+        "Mabufula"
       ]
     },
     {
@@ -4698,6 +6910,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A figure linked in a colonial account to the fate of people who died by hanging, though the identification is debated.",
+      "smt4Skills": [
+        "Lullaby",
+        "Mamudoon",
+        "Null Light",
+        "Bufudyne"
       ]
     },
     {
@@ -4711,6 +6930,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The personification of death in Ugaritic myth, who clashes with the storm god Baal.",
+      "smt4Skills": [
+        "Trisagion",
+        "Megidolaon",
+        "Drain Force",
+        "Mamudoon"
       ]
     },
     {
@@ -4724,6 +6950,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Mesopotamian god of plague, war, and the underworld, which he rules with Ereshkigal.",
+      "smt4Skills": [
+        "Hamaon",
+        "Heaven's Bow",
+        "Mudoon"
       ]
     },
     {
@@ -4737,6 +6969,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Roman underworld deity associated with punishing those who break oaths.",
+      "smt4Skills": [
+        "Mamudoon",
+        "Energy Drain",
+        "Tetrakarn"
       ]
     },
     {
@@ -4750,6 +6988,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The queen of the Greek underworld returns to her mother Demeter for part of the year.",
+      "smt4Skills": [
+        "Bufudyne",
+        "Death's Door",
+        "Mamudoon"
       ]
     },
     {
@@ -4763,6 +7007,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The endless serpent supports Vishnu as he rests on the cosmic ocean.",
+      "smt4Skills": [
+        "Mabufudyne",
+        "Amrita",
+        "Drain Ice",
+        "Makarakarn"
       ]
     },
     {
@@ -4776,6 +7027,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Dark Warrior of the North is symbolized by a tortoise entwined with a snake.",
+      "smt4Skills": [
+        "Fang Breaker",
+        "Ice Breath",
+        "Rakukaja",
+        "Bufudyne",
+        "High Ice Pleroma"
       ]
     },
     {
@@ -4789,6 +7048,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A serpent being in South and Southeast Asian traditions, often connected with water and hidden treasures.",
+      "smt4Skills": [
+        "Lunge",
+        "Bufu",
+        "Tarukaja"
       ]
     },
     {
@@ -4802,6 +7067,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A snake-like spirit said to inhabit fields and grasslands in Japanese folklore.",
+      "smt4Skills": [
+        "Critical Wave",
+        "Mazio",
+        "Rakukaja"
       ]
     },
     {
@@ -4815,6 +7086,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The eight-headed serpent of Japanese myth is slain by Susano-o, who finds a sword in its tail.",
+      "smt4Skills": [
+        "Bufudyne",
+        "Megaton Press",
+        "Recarmdra",
+        "Estoma Sword"
       ]
     },
     {
@@ -4828,6 +7106,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A serpent biting its own tail, an image of cycles and renewal.",
+      "smt4Skills": [
+        "Megidola",
+        "Spring of Life",
+        "Null Mind",
+        "Null Nerve"
       ]
     },
     {
@@ -4841,6 +7126,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An Arthurian title borne by Uther, whose name is associated with a dragon omen.",
+      "smt4Skills": [
+        "Ice Breath",
+        "Spring of Life",
+        "Titanomachia",
+        "Draconic Reaction"
       ]
     },
     {
@@ -4854,6 +7146,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A winged serpent of French folklore, sometimes said to carry a precious jewel.",
+      "smt4Skills": [
+        "Blight",
+        "Zionga",
+        "Shibaboo",
+        "Null Fire"
       ]
     },
     {
@@ -4867,6 +7166,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Rainbow Serpent of Yolngu tradition, associated with water and the formation of the land.",
+      "smt4Skills": [
+        "Blast Arrow",
+        "Ice Breath",
+        "Dekaja"
       ]
     },
     {
@@ -4880,6 +7185,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A restless soul in Jewish folklore that attaches itself to a living person.",
+      "smt4Skills": [
+        "Mudo",
+        "Patra"
       ]
     },
     {
@@ -4893,6 +7203,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen spirit whose design recalls the garrote, an instrument of execution.",
+      "smt4Skills": [
+        "Bind Voice",
+        "Panic Voice",
+        "Lullaby"
       ]
     },
     {
@@ -4906,6 +7222,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A resentful ghost whose anger radiates from the flames that surround it.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Life Bonus",
+        "Fire Pleroma"
       ]
     },
     {
@@ -4919,6 +7241,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A multitude of spirits that answers with a single name in the Gospel story of the possessed man.",
+      "smt4Skills": [
+        "Purple Smoke",
+        "Spirit Drain",
+        "Wind Breath"
       ]
     },
     {
@@ -4932,6 +7260,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Its name evokes the Dance of Death, a medieval motif in which the dead summon people of every rank.",
+      "smt4Skills": [
+        "Blight",
+        "Pandemic Bomb",
+        "Poisma",
+        "Speed Lesson"
       ]
     },
     {
@@ -4945,6 +7280,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A flesh-eating spirit of Indian traditions, often associated with darkness and places of the dead.",
+      "smt4Skills": [
+        "Bind Voice",
+        "Life Drain",
+        "Mudoon"
       ]
     },
     {
@@ -4958,6 +7299,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A noisy spirit said to knock, throw objects, and create disturbances in a household.",
+      "smt4Skills": [
+        "Sukunda",
+        "Needle Shot",
+        "Healing Knowhow"
       ]
     },
     {
@@ -4971,6 +7318,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit presented in MegaTen as a mischievous poltergeist that leaves the letter Q behind.",
+      "smt4Skills": [
+        "Mazio",
+        "Panic Caster"
       ]
     },
     {
@@ -4984,6 +7336,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Its form recalls accounts of enormous wicker figures used for sacrifice in ancient Gaul.",
+      "smt4Skills": [
+        "Zan",
+        "Pandemic Bomb",
+        "Attack Knowhow"
       ]
     },
     {
@@ -4997,6 +7355,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A nymph who escapes Apollo by becoming a laurel tree.",
+      "smt4Skills": [
+        "Attack Knowhow",
+        "Rakukaja",
+        "Resist Phys"
       ]
     },
     {
@@ -5010,6 +7374,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A sacred plant and divine figure of Zoroastrian tradition, used in ritual offerings.",
+      "smt4Skills": [
+        "Amrita",
+        "Blast Arrow",
+        "Tetraja"
       ]
     },
     {
@@ -5023,6 +7393,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The kami of trees, born after the Japanese creator gods brought the land into being.",
+      "smt4Skills": [
+        "Tetrakarn",
+        "Makarakarn",
+        "Energy Drain"
       ]
     },
     {
@@ -5036,6 +7412,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Mexica goddess of the maguey, the plant from which pulque is made.",
+      "smt4Skills": [
+        "Media",
+        "Me Patra",
+        "Heal Pleroma",
+        "High Heal Pleroma"
       ]
     },
     {
@@ -5049,6 +7432,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The beautiful youth becomes captivated by his own reflection and gives his name to a flower.",
+      "smt4Skills": [
+        "Panic Caster",
+        "Axel Claw",
+        "Null Mind",
+        "Bufula"
       ]
     },
     {
@@ -5062,6 +7452,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The great ash tree links the worlds of Norse mythology and shelters beings among its roots and branches.",
+      "smt4Skills": [
+        "Grand Tack",
+        "Dekaja",
+        "Healing Knowhow",
+        "Drain Gun"
       ]
     },
     {
@@ -5075,6 +7472,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In the Book of Revelation, Abaddon rules the swarm that rises from the abyss.",
+      "smt4Skills": [
+        "Hades Blast",
+        "Retaliate",
+        "Repel Ice"
       ]
     },
     {
@@ -5088,6 +7491,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Zoroastrian demon of wrath and violence, opposed by Sraosha.",
+      "smt4Skills": [
+        "Refrigerate",
+        "Ice Pierce",
+        "Fire Pierce",
+        "Elec Pierce",
+        "Force Pierce",
+        "Star Tarantella"
       ]
     },
     {
@@ -5101,6 +7513,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The demon who afflicts Sarah in the Book of Tobit is driven away with Raphael's help.",
+      "smt4Skills": [
+        "Fire Breath",
+        "Blight",
+        "Life Aid",
+        "Doping"
       ]
     },
     {
@@ -5114,6 +7533,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A spirit in later European demonology whose name derives from that of the ancient goddess Astarte.",
+      "smt4Skills": [
+        "Hades Blast",
+        "Mabufudyne",
+        "High Ice Pleroma",
+        "Bloody Glee"
       ]
     },
     {
@@ -5127,6 +7553,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In the Book of Enoch, a fallen angel who teaches humankind forbidden arts.",
+      "smt4Skills": [
+        "Agidyne",
+        "High Fire Pleroma",
+        "Recarmdra",
+        "Zandyne"
       ]
     },
     {
@@ -5140,6 +7573,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Fomorian king's destructive eye is turned against him by his grandson Lugh.",
+      "smt4Skills": [
+        "Agidyne",
+        "Titanomachia",
+        "Mamudo",
+        "Zandyne"
       ]
     },
     {
@@ -5153,6 +7593,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A name linked to the biblical Baal-zebub and later used for a powerful prince of demons.",
+      "smt4Skills": [
+        "Mamudoon",
+        "Doping",
+        "Heaven's Bow",
+        "Maziodyne",
+        "High Gun Pleroma",
+        "Bloody Glee"
       ]
     },
     {
@@ -5166,6 +7615,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A name for wickedness in biblical sources that later became the name of a demonic figure.",
+      "smt4Skills": [
+        "Maragion",
+        "Myriad Arrows",
+        "Mana Gain",
+        "High Fire Pleroma"
       ]
     },
     {
@@ -5179,6 +7635,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A warrior leader of Chinese legend defeated by the Yellow Emperor after a battle shrouded in fog.",
+      "smt4Skills": [
+        "Mabufudyne",
+        "Hades Blast",
+        "High Phys Pleroma"
       ]
     },
     {
@@ -5192,6 +7654,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Greek personification of the oath punishes those who swear falsely.",
+      "smt4Skills": [
+        "Megaton Press",
+        "Counter",
+        "Endure"
       ]
     },
     {
@@ -5205,6 +7673,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen snow king based on the idea of a monarch ruling over frost and winter.",
+      "smt4Skills": [
+        "Cold World",
+        "Concentrate",
+        "High Ice Pleroma"
       ]
     },
     {
@@ -5218,6 +7692,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The shape-shifting trickster of Norse myth.",
+      "smt4Skills": [
+        "Pulinpa",
+        "Mabufudyne",
+        "Taunt",
+        "Dekunda"
       ]
     },
     {
@@ -5231,6 +7712,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An infernal official in the Grand Grimoire whose name suggests flight from the light.",
+      "smt4Skills": [
+        "Makarakarn",
+        "Workaholic",
+        "Luster Candy",
+        "Hellish Mask",
+        "Concentrate",
+        "Mana Surge"
       ]
     },
     {
@@ -5244,6 +7734,15 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The tempter of Buddhist tradition who tries to distract Siddhartha from awakening.",
+      "smt4Skills": [
+        "Charge",
+        "Hades Blast",
+        "Taunt",
+        "Repel Phys",
+        "Doping",
+        "Null Nerve"
       ]
     },
     {
@@ -5257,6 +7756,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The central figure of a Roman mystery cult, depicted killing a bull in its most familiar image.",
+      "smt4Skills": [
+        "Mahama",
+        "Heat Wave",
+        "Rakunda",
+        "Fatal Sword"
       ]
     },
     {
@@ -5270,6 +7776,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Goetic spirit described as a bull with a human face, said to teach astronomy and the properties of herbs.",
+      "smt4Skills": [
+        "Oni-Kagura",
+        "Counter",
+        "Life Bonus"
       ]
     },
     {
@@ -5283,6 +7795,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A leader of the Watchers who descend to earth in the Book of Enoch.",
+      "smt4Skills": [
+        "Mazionga",
+        "Bufula",
+        "Light Mana Aid",
+        "Null Force"
       ]
     },
     {
@@ -5296,6 +7815,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The fire giant who comes from Muspelheim and sets the world aflame at Ragnarök.",
+      "smt4Skills": [
+        "Maragidyne",
+        "High Fire Pleroma",
+        "Ragnarok"
       ]
     },
     {
@@ -5309,6 +7834,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A star-associated figure of Mexica tradition, feared when the sun darkens.",
+      "smt4Skills": [
+        "Megidola",
+        "Energy Drain",
+        "Repel Elec"
       ]
     },
     {
@@ -5322,6 +7853,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Megami Tensei character whose appearance draws on the young heroine of Lewis Carroll?s Alice?s Adventures in Wonderland.",
+      "smt4Skills": [
+        "Die For Me!",
+        "Dream Needle",
+        "Energy Drain",
+        "Dekunda",
+        "Debilitate"
       ]
     },
     {
@@ -5335,6 +7874,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A reanimated dead body, one of the undead figures that roam MegaTen's world.",
+      "smt4Skills": [
+        "Life Drain",
+        "Binding Claw"
       ]
     },
     {
@@ -5348,6 +7892,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A MegaTen undead figure dressed as a soldier, continuing its vigil beyond death.",
+      "smt4Skills": [
+        "Taunt",
+        "Mudoon",
+        "Blast Arrow"
       ]
     },
     {
@@ -5361,6 +7911,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A reanimated police officer whose uniform survives even after its original purpose is lost.",
+      "smt4Skills": [
+        "Shibaboo",
+        "Healing Knowhow"
       ]
     },
     {
@@ -5374,6 +7929,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A gifted mortal weaver in Greek mythology challenges Athena to a contest.",
+      "smt4Skills": [
+        "Stun Needles",
+        "Damascus Claw",
+        "Blast Arrow"
       ]
     },
     {
@@ -5387,6 +7948,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A winged figure with glowing red eyes reported near Point Pleasant, West Virginia, in the 1960s.",
+      "smt4Skills": [
+        "Shibaboo",
+        "Tarukaja",
+        "Life Bonus",
+        "Mana Bonus"
       ]
     },
     {
@@ -5400,6 +7968,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The ant-lion of medieval bestiaries combines incompatible creatures and is said to starve because of it.",
+      "smt4Skills": [
+        "Patra",
+        "Life Drain"
       ]
     },
     {
@@ -5413,6 +7986,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A caterpillar said to resemble a bound woman, named for Okiku of the haunted well.",
+      "smt4Skills": [
+        "Poisma",
+        "Tathlum Shot",
+        "Mudoon"
       ]
     },
     {
@@ -5426,6 +8005,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A creature of Japanese lore said to latch onto passersby and drain their vitality.",
+      "smt4Skills": [
+        "Toxic Sting",
+        "Tetanus Cut",
+        "Stun Needle"
       ]
     },
     {
@@ -5439,6 +8024,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "MegaTen?s Black Sun draws on Arsiel, a prince of Gehenna in Jewish mystical literature.",
+      "smt4Skills": [
+        "Poison Breath",
+        "Tetrakarn",
+        "Acid Breath"
       ]
     },
     {
@@ -5452,6 +8043,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A name that appears in accusations against the Knights Templar.",
+      "smt4Skills": [
+        "Mamudo",
+        "Spirit Drain",
+        "Sabbatma",
+        "Null Elec"
       ]
     },
     {
@@ -5465,6 +8063,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "In some Gnostic traditions, the maker of the material world is a lesser being distinct from the highest divine source.",
+      "smt4Skills": [
+        "Antichthon",
+        "Thunder Reign",
+        "Debilitate",
+        "Judgement Light",
+        "Null Mind"
       ]
     },
     {
@@ -5478,6 +8084,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mysterious deity of the Suwa region, associated with local rites and sacred places.",
+      "smt4Skills": [
+        "Acid Breath",
+        "Mazionga",
+        "Pulinpa",
+        "Madness Needle",
+        "Elec Pleroma"
       ]
     },
     {
@@ -5491,6 +8105,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A creator deity worshiped on the coast of Peru, whose sanctuary was renowned as an oracle.",
+      "smt4Skills": [
+        "Mazanma",
+        "Concentrate",
+        "Bind Voice"
       ]
     },
     {
@@ -5504,6 +8124,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Roman guardian of shepherds and livestock honored at the festival of Parilia.",
+      "smt4Skills": [
+        "Mamudoon",
+        "Pandemic Bomb",
+        "Dekaja"
       ]
     },
     {
@@ -5517,6 +8143,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Egyptian god of storms and disorder kills Osiris and contests Horus for the throne.",
+      "smt4Skills": [
+        "Madness Nails",
+        "Panic Voice",
+        "War Cry",
+        "Maziodyne"
       ]
     },
     {
@@ -5530,6 +8163,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A ravenous figure in Chinese tradition whose fierce, symmetrical face decorates ancient bronze vessels.",
+      "smt4Skills": [
+        "Spirit Drain",
+        "Purple Smoke",
+        "Null Nerve",
+        "Energy Drain"
       ]
     },
     {
@@ -5543,6 +8183,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A deity of calamity born when Izanagi washed away the pollution of the underworld.",
+      "smt4Skills": [
+        "Acid Breath",
+        "Shivering Taboo",
+        "Poison Breath",
+        "Bufudyne",
+        "Death's Door"
       ]
     },
     {
@@ -5556,6 +8204,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The mountain-shaking son of Seven Macaw is outwitted by the Hero Twins in the Popol Vuh.",
+      "smt4Skills": [
+        "Mediarama",
+        "Fog Breath",
+        "Megaton Press"
       ]
     },
     {
@@ -5569,6 +8223,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A beast with a head so heavy it droops toward the ground, said to kill with its gaze.",
+      "smt4Skills": [
+        "Titanomachia",
+        "Ziodyne",
+        "Bind Voice",
+        "Life Gain"
       ]
     },
     {
@@ -5582,6 +8243,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A hedgehog-like spirit from Romani folklore, said to torment horses.",
+      "smt4Skills": [
+        "Needle Shot",
+        "Zio",
+        "Rakunda"
       ]
     },
     {
@@ -5595,6 +8262,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A gigantic wolf and child of Loki in Norse myth.",
+      "smt4Skills": [
+        "Titanomachia",
+        "Beastly Reaction",
+        "Energy Drain",
+        "High Phys Pleroma"
       ]
     },
     {
@@ -5608,6 +8282,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "An ape-like shapeshifter of Chinese folklore, feared by travelers in the mountains.",
+      "smt4Skills": [
+        "Poison Claw",
+        "Agi",
+        "Posumudi"
       ]
     },
     {
@@ -5621,6 +8301,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A human-faced, lion-bodied monster with a dangerous tail, described in ancient accounts of Persia and India.",
+      "smt4Skills": [
+        "Toxic Sting",
+        "Damascus Claw",
+        "Posumudi"
       ]
     },
     {
@@ -5634,6 +8320,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A composite yōkai whose eerie cry and appearance are blamed for an emperor's illness in the Tale of the Heike.",
+      "smt4Skills": [
+        "Scratch Dance",
+        "Zionga",
+        "Shock"
       ]
     },
     {
@@ -5647,6 +8339,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A shaggy spirit of Scottish folklore said to haunt watersides.",
+      "smt4Skills": [
+        "Axel Claw",
+        "Poison Breath",
+        "Pulinpa",
+        "Panic Voice",
+        "Beastly Reaction"
       ]
     },
     {
@@ -5660,6 +8360,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A West Slavic deity once worshiped on Rügen and depicted with five heads.",
+      "smt4Skills": [
+        "Maragion",
+        "Fire Pleroma",
+        "Agidyne"
       ]
     },
     {
@@ -5673,6 +8379,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Japanese thunder beast associated with Raijin.",
+      "smt4Skills": [
+        "Shock",
+        "Endure"
       ]
     },
     {
@@ -5686,6 +8397,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A fierce beast counted among the Four Perils in Chinese tradition.",
+      "smt4Skills": [
+        "Ziodyne",
+        "Madness Needle",
+        "Nihil Claw",
+        "Mediarama"
       ]
     },
     {
@@ -5699,6 +8417,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "German mandrake legends inspired this plant spirit.",
+      "smt4Skills": [
+        "Madness Needle",
+        "Life Drain",
+        "Stun Needles"
       ]
     },
     {
@@ -5712,6 +8436,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The mysterious Erlking lures a child in Goethe's ballad as the child's father rides through the night.",
+      "smt4Skills": [
+        "Maziodyne",
+        "Stun Needles",
+        "Myriad Arrows"
       ]
     },
     {
@@ -5725,6 +8455,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A root with a humanlike shape, said in European folklore to scream when pulled from the ground.",
+      "smt4Skills": [
+        "Shibaboo",
+        "Patra",
+        "Bind Voice"
       ]
     },
     {
@@ -5738,6 +8474,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A mountain spirit of Chinese folklore, often described as a strange creature of remote forests.",
+      "smt4Skills": [
+        "Lunge",
+        "Tarukaja",
+        "Resist Elec"
       ]
     },
     {
@@ -5751,6 +8493,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Swedish forest mistress appears beautiful from the front but may have a hollow back or a tail.",
+      "smt4Skills": [
+        "Wind Breath",
+        "Scratch Dance"
       ]
     },
     {
@@ -5764,6 +8511,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A tree of hell in the Qur'an whose bitter fruit is food for the condemned.",
+      "smt4Skills": [
+        "Poison Breath",
+        "Acid Breath",
+        "Awakening",
+        "Bloody Glee"
       ]
     },
     {
@@ -5777,6 +8531,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A familiar spirit in occult traditions, sometimes associated with a ring, bottle, or talisman.",
+      "smt4Skills": [
+        "Pulinpa",
+        "Lunge",
+        "Resist Gun"
       ]
     },
     {
@@ -5790,6 +8550,11 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A half-human, half-horse being of Greek myth, associated with both wild revelry and the wisdom of Chiron.",
+      "smt4Skills": [
+        "Bufu",
+        "Needle Shot"
       ]
     },
     {
@@ -5803,6 +8568,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A female guardian spirit of Norse tradition, sometimes associated with fate or a family's fortunes.",
+      "smt4Skills": [
+        "Lullaby",
+        "Chakra Walk",
+        "Mediarama"
       ]
     },
     {
@@ -5816,6 +8587,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The elephant-headed Hindu deity associated with wisdom, beginnings, and obstacles.",
+      "smt4Skills": [
+        "Deadly Wind",
+        "Hades Blast",
+        "Repel Force"
       ]
     },
     {
@@ -5829,6 +8606,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A crowlike tengu of Japanese folklore, known as a mountain spirit and martial figure.",
+      "smt4Skills": [
+        "Gram Slice",
+        "Sukukaja",
+        "Rapid Needle",
+        "Mahama"
       ]
     },
     {
@@ -5842,6 +8626,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A minor tengu of Japanese folklore, often shown with birdlike features.",
+      "smt4Skills": [
+        "Zanma",
+        "Sukukaja",
+        "Bad Company"
       ]
     },
     {
@@ -5855,6 +8645,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A title Aleister Crowley used for himself, invoking the Great Beast of Revelation.",
+      "smt4Skills": [
+        "Pandemic Bomb",
+        "Agidyne",
+        "Concentrate"
       ]
     },
     {
@@ -5868,6 +8664,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "Rain-bringing cloud spirits in Pueblo tradition, said to travel on rainbows.",
+      "smt4Skills": [
+        "Purple Smoke",
+        "Fog Breath",
+        "Spring of Life"
       ]
     },
     {
@@ -5881,6 +8683,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "One of Odin's choosers of the slain, who brings selected warriors to Valhalla.",
+      "smt4Skills": [
+        "Tetrakarn",
+        "Javelin Rain",
+        "Mortal Jihad",
+        "Blood Ritual"
       ]
     },
     {
@@ -5894,6 +8703,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Slavic water spirit said to inhabit rivers and pools and drag people beneath the surface.",
+      "smt4Skills": [
+        "Mazio",
+        "Bouncing Claw",
+        "Mana Bonus"
       ]
     },
     {
@@ -5907,6 +8722,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Mexica god of fire and the hearth, associated with warmth, time, and renewal.",
+      "smt4Skills": [
+        "Maragidyne",
+        "Grand Tack",
+        "High Fire Pleroma"
       ]
     },
     {
@@ -5920,6 +8741,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A familiar spirit in occult traditions, sometimes associated with a chamber, ring, or talisman.",
+      "smt4Skills": [
+        "Pulinpa",
+        "Lunge",
+        "Resist Gun"
       ]
     },
     {
@@ -5933,6 +8760,12 @@
       "skills": [
         null,
         null
+      ],
+      "description": "A Shinto deity said to have been sent by Amaterasu to protect Empress Jingū's ship.",
+      "smt4Skills": [
+        "Madness Needle",
+        "Blood Ritual",
+        "Null Dark"
       ]
     },
     {
@@ -5946,6 +8779,14 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The beloved of Cybele in Phrygian tradition, associated with death and the return of vegetation.",
+      "smt4Skills": [
+        "Blood Ritual",
+        "Endure",
+        "Recarmdra",
+        "Mabufudyne",
+        "Null Phys"
       ]
     },
     {
@@ -5959,6 +8800,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Greek god of wine, theater, and ecstasy, whose followers celebrate outside ordinary social rules.",
+      "smt4Skills": [
+        "Purple Smoke",
+        "Doping",
+        "Null Mind",
+        "Awakening"
       ]
     },
     {
@@ -5972,6 +8820,13 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Yoruba deity of iron, smithing, and the tools that open a path.",
+      "smt4Skills": [
+        "Blight",
+        "Tathlum Shot",
+        "Posumudi",
+        "Null Nerve"
       ]
     },
     {
@@ -5985,7 +8840,458 @@
       "skills": [
         null,
         null
+      ],
+      "description": "The Mexica deity known as Smoking Mirror, associated with night, rulership, and sorcery.",
+      "smt4Skills": [
+        "Maragidyne",
+        "Mazandyne",
+        "Nihil Claw",
+        "Repel Force"
       ]
     }
-  ]
+  ],
+  "referenceSources": {
+    "smt4Compendium": "https://github.com/aqiu384/megaten-fusion-tool/tree/master/src/app/smt4/data",
+    "demonLore": {
+      "amatsu-amaterasu": "https://megatenwiki.com/wiki/Amaterasu",
+      "amatsu-ame-no-uzume": "https://megamitensei.fandom.com/wiki/Ame-no-Uzume",
+      "amatsu-omoikane": "https://megamitensei.fandom.com/wiki/Omoikane",
+      "amatsu-take-mikazuchi": "https://megamitensei.fandom.com/wiki/Take-Mikazuchi",
+      "avatar-anubis": "https://megamitensei.fandom.com/wiki/Anubis",
+      "avatar-kampua-a": "https://megamitensei.fandom.com/wiki/Kamapua%27a",
+      "avian-garuda": "https://megamitensei.fandom.com/wiki/Garuda",
+      "avian-phoenix": "https://megamitensei.fandom.com/wiki/Phoenix",
+      "beast-cerberus": "https://megatenwiki.com/wiki/Cerberus",
+      "beast-minotaur": "https://megamitensei.fandom.com/wiki/Minotaur",
+      "beast-nekomata": "https://megamitensei.fandom.com/wiki/Nekomata",
+      "deity-odin": "https://megamitensei.fandom.com/wiki/Odin",
+      "deity-vishnu": "https://megamitensei.fandom.com/wiki/Vishnu",
+      "divine-angel": "https://megatenwiki.com/wiki/Angel",
+      "dragon-quetzalcoatl": "https://megamitensei.fandom.com/wiki/Quetzalcoatl",
+      "fairy-high-pixie": "https://megamitensei.fandom.com/wiki/High_Pixie",
+      "fairy-jack-frost": "https://megatenwiki.com/wiki/Jack_Frost",
+      "fairy-oberon": "https://megamitensei.fandom.com/wiki/Oberon",
+      "fairy-pixie": "https://megamitensei.fandom.com/wiki/Pixie",
+      "fairy-titania": "https://megamitensei.fandom.com/wiki/Titania",
+      "femme-kali": "https://megamitensei.fandom.com/wiki/Kali",
+      "fury-shiva": "https://megamitensei.fandom.com/wiki/Shiva",
+      "fury-susano-o": "https://megamitensei.fandom.com/wiki/Susano-o",
+      "genma-cu-chulainn": "https://megatenwiki.com/wiki/Cu_Chulainn",
+      "genma-hanuman": "https://megamitensei.fandom.com/wiki/Hanuman",
+      "holy-airavata": "https://megamitensei.fandom.com/wiki/Airavata",
+      "holy-slepnir": "https://megamitensei.fandom.com/wiki/Sleipnir_%28demon%29",
+      "jaki-black-frost": "https://megamitensei.fandom.com/wiki/Black_Frost",
+      "jirae-hua-po": "https://megatenwiki.com/wiki/Hua_Po",
+      "kishin-thor": "https://megamitensei.fandom.com/wiki/Thor",
+      "megami-izanami": "https://megamitensei.fandom.com/wiki/Izanami",
+      "chaos-sanat-dialogue": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L27",
+      "chaos-sanat-icon": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L27",
+      "chaos-sanat-status": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L27",
+      "entity-alilat-dialogue": "https://megamitensei.fandom.com/wiki/Alilat",
+      "entity-alilat-icon": "https://megamitensei.fandom.com/wiki/Alilat",
+      "entity-alilat-status": "https://megamitensei.fandom.com/wiki/Alilat",
+      "godly-ancient-of-days-dialogue": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L13",
+      "godly-ancient-of-days-icon": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L13",
+      "godly-ancient-of-days-status": "https://github.com/GilderBairn/SMTIV-script-decode/blob/main/SMTIV/status/profile.txt#L13",
+      "night-lilith": "https://megamitensei.fandom.com/wiki/Lilith",
+      "nymph-apsaras": "https://megamitensei.fandom.com/wiki/Apsaras",
+      "tyrant-abaddon": "https://megamitensei.fandom.com/wiki/Abaddon",
+      "tyrant-loki": "https://megamitensei.fandom.com/wiki/Loki",
+      "tyrant-mara": "https://megamitensei.fandom.com/wiki/Mara",
+      "undead-alice": "https://megamitensei.fandom.com/wiki/Alice",
+      "vermin-arachne": "https://megamitensei.fandom.com/wiki/Arachne",
+      "vermin-mothman": "https://megamitensei.fandom.com/wiki/Mothman",
+      "vile-baphomet": "https://megamitensei.fandom.com/wiki/Baphomet",
+      "wilder-fenrir": "https://megamitensei.fandom.com/wiki/Fenrir",
+      "wilder-raiju": "https://megamitensei.fandom.com/wiki/Raijuu",
+      "wood-alraune": "https://megatenwiki.com/wiki/Alraune",
+      "yoma-agation": "https://megamitensei.fandom.com/wiki/Agathion",
+      "yoma-ganesha": "https://megamitensei.fandom.com/wiki/Ganesha",
+      "jaki-hekatoncheires": "https://megatenwiki.com/wiki/Hecatoncheires",
+      "avatar-barong": "https://megamitensei.fandom.com/wiki/Barong",
+      "avatar-chimera": "https://megamitensei.fandom.com/wiki/Chimera",
+      "avatar-kaiming-shou": "https://megamitensei.fandom.com/wiki/Kaiming_Shou",
+      "avatar-kamapua-a": "https://megamitensei.fandom.com/wiki/Kamapua%27a",
+      "avatar-makami": "https://megamitensei.fandom.com/wiki/Makami",
+      "avatar-shiisaa": "https://megamitensei.fandom.com/wiki/Shiisaa",
+      "avatar-ukano-mitama": "https://megamitensei.fandom.com/wiki/Ukano_Mitama",
+      "avian-feng-huang": "https://megamitensei.fandom.com/wiki/Feng_Huang",
+      "avian-hamsa": "https://megamitensei.fandom.com/wiki/Hamsa",
+      "avian-suparna": "https://megamitensei.fandom.com/wiki/Suparna",
+      "avian-thunderbird": "https://megamitensei.fandom.com/wiki/Thunderbird",
+      "avian-vidolfnir": "https://megamitensei.fandom.com/wiki/Vidofnir",
+      "avian-yatagarasu": "https://megamitensei.fandom.com/wiki/Yatagarasu",
+      "avian-vidofnir": "https://megamitensei.fandom.com/wiki/Vidofnir",
+      "beast-ammut": "https://megamitensei.fandom.com/wiki/Ammut",
+      "beast-asterius": "https://megamitensei.fandom.com/wiki/Asterius",
+      "beast-dormarth": "https://megamitensei.fandom.com/wiki/Dormarth",
+      "beast-gryphon": "https://megamitensei.fandom.com/wiki/Gryphon",
+      "beast-hairy-jack": "https://megamitensei.fandom.com/wiki/Hairy_Jack",
+      "beast-hsing-hsing": "https://megamitensei.fandom.com/wiki/Hsing-Hsing",
+      "beast-inugami": "https://megamitensei.fandom.com/wiki/Inugami",
+      "beast-kabuso": "https://megamitensei.fandom.com/wiki/Kabuso",
+      "beast-kaso": "https://megamitensei.fandom.com/wiki/Kaso",
+      "beast-orthrus": "https://megatenwiki.com/wiki/Orthrus",
+      "beast-stonka": "https://megamitensei.fandom.com/wiki/Stonka",
+      "brute-azumi": "https://megamitensei.fandom.com/wiki/Azumi",
+      "brute-berserker": "https://megamitensei.fandom.com/wiki/Berserker",
+      "brute-bilwis": "https://megamitensei.fandom.com/wiki/Bilwis",
+      "brute-fuu-ki": "https://megamitensei.fandom.com/wiki/Fuu-Ki",
+      "brute-kin-ki": "https://megamitensei.fandom.com/wiki/Kin-Ki",
+      "brute-momunofu": "https://megamitensei.fandom.com/wiki/Momunofu",
+      "brute-ongyo-ki": "https://megamitensei.fandom.com/wiki/Ongyo-Ki",
+      "brute-oni": "https://megamitensei.fandom.com/wiki/Oni",
+      "brute-sui-ki": "https://megamitensei.fandom.com/wiki/Sui-Ki",
+      "brute-yaksha": "https://megamitensei.fandom.com/wiki/Yaksa",
+      "brute-yamawaro": "https://megamitensei.fandom.com/wiki/Yamawaro",
+      "brute-yomotsu-ikusa": "https://megamitensei.fandom.com/wiki/Yomotsu-Ikusa",
+      "deity-apsu": "https://megamitensei.fandom.com/wiki/Apsu",
+      "deity-baal": "https://megamitensei.fandom.com/wiki/Baal",
+      "deity-hachiman": "https://megamitensei.fandom.com/wiki/Hachiman",
+      "deity-inti": "https://megamitensei.fandom.com/wiki/Inti",
+      "deity-lord-nandou": "https://megamitensei.fandom.com/wiki/Lord_Nan_Dou",
+      "deity-mahamayuri": "https://megamitensei.fandom.com/wiki/Mahamayuri",
+      "deity-ometeotl": "https://megamitensei.fandom.com/wiki/Ometeotl",
+      "deity-osiris": "https://megamitensei.fandom.com/wiki/Osiris",
+      "deity-prometheus": "https://megamitensei.fandom.com/wiki/Prometheus",
+      "deity-thoth": "https://megamitensei.fandom.com/wiki/Thoth",
+      "divine-archangel": "https://megamitensei.fandom.com/wiki/Archangel",
+      "divine-cherub": "https://megamitensei.fandom.com/wiki/Cherub",
+      "divine-dominion": "https://megamitensei.fandom.com/wiki/Dominion",
+      "divine-power": "https://megamitensei.fandom.com/wiki/Power",
+      "divine-principality": "https://megamitensei.fandom.com/wiki/Principality",
+      "divine-throne": "https://megamitensei.fandom.com/wiki/Throne",
+      "divine-virtue": "https://megamitensei.fandom.com/wiki/Virtue",
+      "dragon-gucumatz": "https://megamitensei.fandom.com/wiki/Gucumatz",
+      "dragon-huang-long": "https://megamitensei.fandom.com/wiki/Kohryu",
+      "dragon-illuyanka": "https://megamitensei.fandom.com/wiki/Illuyanka",
+      "dragon-koga-saburo": "https://megamitensei.fandom.com/wiki/Koga_Saburo",
+      "dragon-long": "https://megatenwiki.com/wiki/Long",
+      "dragon-makara": "https://megamitensei.fandom.com/wiki/Makara",
+      "dragon-patrimpas": "https://megamitensei.fandom.com/wiki/Patrimpas",
+      "dragon-zhu-yin": "https://megamitensei.fandom.com/wiki/Zhu_Yin",
+      "drake-bai-suzhen": "https://megamitensei.fandom.com/wiki/Bai_Suzhen",
+      "drake-basilisk": "https://megamitensei.fandom.com/wiki/Basilisk",
+      "drake-fafnir": "https://megamitensei.fandom.com/wiki/Fafnir",
+      "drake-kingu": "https://megamitensei.fandom.com/wiki/Kingu",
+      "drake-mushussu": "https://megamitensei.fandom.com/wiki/Mushussu",
+      "drake-niddhoggr": "https://megamitensei.fandom.com/wiki/Nidhoggr",
+      "drake-python": "https://megamitensei.fandom.com/wiki/Python",
+      "drake-tiamat": "https://megamitensei.fandom.com/wiki/Tiamat",
+      "drake-toubyou": "https://megamitensei.fandom.com/wiki/Toubyou",
+      "drake-vasuki": "https://megamitensei.fandom.com/wiki/Vasuki",
+      "drake-ym": "https://megamitensei.fandom.com/wiki/Ym",
+      "drake-zhu-tun-she": "https://megamitensei.fandom.com/wiki/Zhu_Tun_She",
+      "element-aeros": "https://megamitensei.fandom.com/wiki/Aeros",
+      "element-aquans": "https://megamitensei.fandom.com/wiki/Aquans",
+      "element-erthys": "https://megamitensei.fandom.com/wiki/Erthys",
+      "element-flaemis": "https://megamitensei.fandom.com/wiki/Flaemis",
+      "element-gnome": "https://megamitensei.fandom.com/wiki/Gnome",
+      "element-salamander": "https://megamitensei.fandom.com/wiki/Salamander",
+      "element-sylph": "https://megamitensei.fandom.com/wiki/Sylph",
+      "element-undine": "https://megamitensei.fandom.com/wiki/Undine",
+      "enigma-futotama": "https://megatenwiki.com/wiki/Futotama",
+      "enigma-kama": "https://megamitensei.fandom.com/wiki/Kama",
+      "enigma-kanbari": "https://megamitensei.fandom.com/wiki/Kanbari",
+      "enigma-kangiten": "https://megamitensei.fandom.com/wiki/Kangiten",
+      "enigma-kinmamon": "https://megamitensei.fandom.com/wiki/Kinmamon",
+      "fairy-demonee-ho": "https://megatenwiki.com/wiki/Demonee-Ho",
+      "fairy-goblin": "https://megamitensei.fandom.com/wiki/Goblin",
+      "fairy-kelpie": "https://megamitensei.fandom.com/wiki/Kelpie",
+      "fairy-lorelei": "https://megamitensei.fandom.com/wiki/Lorelei",
+      "fairy-nadja": "https://megamitensei.fandom.com/wiki/Nadja",
+      "fairy-napaea": "https://megamitensei.fandom.com/wiki/Napaea",
+      "fairy-oread": "https://megamitensei.fandom.com/wiki/Oread",
+      "fairy-pyro-jack": "https://megamitensei.fandom.com/wiki/Jack-o%27-Lantern",
+      "fairy-setanta": "https://megamitensei.fandom.com/wiki/Setanta",
+      "fairy-silky": "https://megamitensei.fandom.com/wiki/Silky",
+      "fairy-spriggan": "https://megamitensei.fandom.com/wiki/Spriggan",
+      "fairy-vivian": "https://megamitensei.fandom.com/wiki/Vivian",
+      "fallen-barbatos": "https://megamitensei.fandom.com/wiki/Barbatos",
+      "fallen-bifrons": "https://megamitensei.fandom.com/wiki/Bifrons",
+      "fallen-botis": "https://megamitensei.fandom.com/wiki/Botis",
+      "fallen-dantalian": "https://megamitensei.fandom.com/wiki/Dantalion",
+      "fallen-decarabia": "https://megamitensei.fandom.com/wiki/Decarabia",
+      "fallen-gemori": "https://megamitensei.fandom.com/wiki/Gemori",
+      "fallen-halphas": "https://megamitensei.fandom.com/wiki/Halphas",
+      "fallen-melchom": "https://megamitensei.fandom.com/wiki/Melchom",
+      "fallen-mitra": "https://megatenwiki.com/wiki/Mitra",
+      "fallen-murmur": "https://megamitensei.fandom.com/wiki/Murmur",
+      "fallen-nebiros": "https://megamitensei.fandom.com/wiki/Nebiros",
+      "fallen-orias": "https://megamitensei.fandom.com/wiki/Orias",
+      "fallen-ose": "https://megamitensei.fandom.com/wiki/Ose",
+      "fallen-samael": "https://megamitensei.fandom.com/wiki/Samael",
+      "fallen-shax": "https://megamitensei.fandom.com/wiki/Shax",
+      "famed-hagen": "https://megamitensei.fandom.com/wiki/Hagen",
+      "famed-huang-di": "https://megamitensei.fandom.com/wiki/Huang_Di",
+      "famed-jeanne-d-arc": "https://megamitensei.fandom.com/wiki/Jeanne_d%27Arc",
+      "famed-kanseiteikun": "https://megamitensei.fandom.com/wiki/Guan_Yu",
+      "famed-lanling-wang": "https://megamitensei.fandom.com/wiki/Lanling_Wang",
+      "famed-michizane": "https://megamitensei.fandom.com/wiki/Michizane",
+      "famed-rama": "https://megamitensei.fandom.com/wiki/Rama",
+      "famed-siegfried": "https://megamitensei.fandom.com/wiki/Siegfried",
+      "famed-tenkai": "https://megatenwiki.com/wiki/Tenkai",
+      "famed-tokisada": "https://megamitensei.fandom.com/wiki/Tokisada",
+      "famed-yamato-takeru": "https://megamitensei.fandom.com/wiki/Yamato-Takeru",
+      "famed-yoshitsune": "https://megamitensei.fandom.com/wiki/Yoshitsune",
+      "femme-atropos": "https://megamitensei.fandom.com/wiki/Atropos",
+      "femme-clotho": "https://megamitensei.fandom.com/wiki/Clotho",
+      "femme-dakini": "https://megamitensei.fandom.com/wiki/Dakini",
+      "femme-lachesis": "https://megamitensei.fandom.com/wiki/Lachesis",
+      "femme-leanan-sidhe": "https://megamitensei.fandom.com/wiki/Leanan_Sidhe",
+      "femme-medusa": "https://megatenwiki.com/wiki/Medusa",
+      "femme-rangda": "https://megamitensei.fandom.com/wiki/Rangda",
+      "femme-shikome": "https://megamitensei.fandom.com/wiki/Yomotsu-Shikome",
+      "femme-strix": "https://megamitensei.fandom.com/wiki/Strix",
+      "femme-taraka": "https://megamitensei.fandom.com/wiki/Taraka",
+      "femme-yuki-jyorou": "https://megamitensei.fandom.com/wiki/Yuki_Jyorou",
+      "fiend-black-rider": "https://megamitensei.fandom.com/wiki/Black_Rider",
+      "fiend-chemtrail": "https://megamitensei.fandom.com/wiki/Chemtrail",
+      "fiend-david": "https://megatenwiki.com/wiki/David",
+      "fiend-matador": "https://megamitensei.fandom.com/wiki/Matador",
+      "fiend-mother-harlot": "https://megamitensei.fandom.com/wiki/Mother_Harlot",
+      "fiend-pale-rider": "https://megamitensei.fandom.com/wiki/Pale_Rider",
+      "fiend-plasma": "https://megamitensei.fandom.com/wiki/Plasma",
+      "fiend-red-rider": "https://megamitensei.fandom.com/wiki/Red_Rider",
+      "fiend-trumpeter": "https://megamitensei.fandom.com/wiki/Trumpeter",
+      "fiend-white-rider": "https://megamitensei.fandom.com/wiki/White_Rider",
+      "flight-caladrius": "https://megamitensei.fandom.com/wiki/Caladrius",
+      "flight-da-peng": "https://megamitensei.fandom.com/wiki/Da_Peng",
+      "flight-gu-huo-niao": "https://megamitensei.fandom.com/wiki/Gu_Huo_Niao",
+      "flight-harpy": "https://megamitensei.fandom.com/wiki/Harpy",
+      "flight-rukh": "https://megamitensei.fandom.com/wiki/Rukh",
+      "flight-tangata-manu": "https://megamitensei.fandom.com/wiki/Tangata_Manu",
+      "flight-tuo-fei": "https://megatenwiki.com/wiki/Tuofei",
+      "flight-tuofei": "https://megatenwiki.com/wiki/Tuofei",
+      "food-chupacabra": "https://megamitensei.fandom.com/wiki/Chupacabra",
+      "food-hare-of-inaba": "https://megamitensei.fandom.com/wiki/Hare_of_Inaba",
+      "food-katakirauwa": "https://megamitensei.fandom.com/wiki/Katakirauwa",
+      "food-kuda": "https://megamitensei.fandom.com/wiki/Kuda",
+      "food-mamedanuki": "https://megamitensei.fandom.com/wiki/Mamedanuki",
+      "food-onmoraki": "https://megamitensei.fandom.com/wiki/Onmoraki",
+      "foul-hooligan": "https://megamitensei.fandom.com/wiki/Hooligan",
+      "foul-jack-the-ripper": "https://megamitensei.fandom.com/wiki/Jack_Ripper",
+      "foul-mad-gasser": "https://megamitensei.fandom.com/wiki/Mad_Gasser",
+      "foul-night-stalker": "https://megatenwiki.com/wiki/Night_Stalker",
+      "foul-slime": "https://trinarch.mediasaari.fi/wp-content/uploads/2024/11/Devil-Summoner-Compendium-SafeSmaller.pdf#page=147",
+      "foul-tattooed-man": "https://megamitensei.fandom.com/wiki/Tattooed_Man",
+      "fury-ares": "https://megamitensei.fandom.com/wiki/Ares",
+      "fury-asura": "https://megamitensei.fandom.com/wiki/Asura",
+      "fury-beiji-weng": "https://megamitensei.fandom.com/wiki/Hokuto_Seikun",
+      "fury-chernobog": "https://megamitensei.fandom.com/wiki/Chernobog",
+      "fury-kartikeya": "https://megamitensei.fandom.com/wiki/Kartikeya",
+      "fury-masakado-s-shadow": "https://megatenwiki.com/wiki/Masakado",
+      "fury-masakado": "https://megamitensei.fandom.com/wiki/Masakado",
+      "fury-tonatiuh": "https://megamitensei.fandom.com/wiki/Tonatiuh",
+      "fury-wu-kong": "https://megamitensei.fandom.com/wiki/Seiten_Taisei",
+      "genma-baldur": "https://megamitensei.fandom.com/wiki/Baldur",
+      "genma-frost-ace": "https://megamitensei.fandom.com/wiki/Frost_Ace",
+      "genma-heimdall": "https://megamitensei.fandom.com/wiki/Heimdall",
+      "genma-ictinike": "https://megamitensei.fandom.com/wiki/Ictinike",
+      "genma-jarilo": "https://megamitensei.fandom.com/wiki/Jarilo",
+      "genma-kresnik": "https://megamitensei.fandom.com/wiki/Kresnik",
+      "genma-kurama-tengu": "https://megamitensei.fandom.com/wiki/Kurama_Tengu",
+      "genma-nata-taishi": "https://megamitensei.fandom.com/wiki/Nezha",
+      "genma-tam-lin": "https://megamitensei.fandom.com/wiki/Tam_Lin",
+      "genma-tlaloc": "https://megamitensei.fandom.com/wiki/Tlaloc",
+      "ghost-churel": "https://megamitensei.fandom.com/wiki/Churel",
+      "ghost-dullahan": "https://megatenwiki.com/wiki/Dullahan",
+      "ghost-enku": "https://megamitensei.fandom.com/wiki/Enku",
+      "ghost-ghoul": "https://megamitensei.fandom.com/wiki/Ghoul",
+      "ghost-kudlak": "https://megamitensei.fandom.com/wiki/Kudlak",
+      "ghost-mou-ryo": "https://megamitensei.fandom.com/wiki/Mou-Ryo",
+      "ghost-obariyon": "https://megamitensei.fandom.com/wiki/Obariyon",
+      "ghost-preta": "https://megamitensei.fandom.com/wiki/Preta",
+      "ghost-strigoii": "https://megamitensei.fandom.com/wiki/Strigoii",
+      "ghost-vetala": "https://megamitensei.fandom.com/wiki/Vetala",
+      "ghost-mou-ryou": "https://megamitensei.fandom.com/wiki/Mou-Ryo",
+      "herald-aniel": "https://megamitensei.fandom.com/wiki/Aniel",
+      "herald-azrael": "https://megamitensei.fandom.com/wiki/Azrael",
+      "herald-gabriel": "https://megamitensei.fandom.com/wiki/Gabriel",
+      "herald-israfel": "https://megamitensei.fandom.com/wiki/Israfel",
+      "herald-kazfiel": "https://megamitensei.fandom.com/wiki/Kazfiel",
+      "herald-lailah": "https://megamitensei.fandom.com/wiki/Lailah",
+      "herald-mastema": "https://megamitensei.fandom.com/wiki/Mastema",
+      "herald-metatron": "https://megamitensei.fandom.com/wiki/Metatron",
+      "herald-michael": "https://megamitensei.fandom.com/wiki/Michael",
+      "herald-raphael": "https://megamitensei.fandom.com/wiki/Raphael",
+      "herald-seraph": "https://megatenwiki.com/wiki/Seraph",
+      "herald-sraosha": "https://megamitensei.fandom.com/wiki/Sraosha",
+      "herald-uriel": "https://megamitensei.fandom.com/wiki/Uriel",
+      "herald-victor": "https://megamitensei.fandom.com/wiki/Victor",
+      "holy-apis": "https://megamitensei.fandom.com/wiki/Apis",
+      "holy-baihu": "https://megamitensei.fandom.com/wiki/Byakko",
+      "holy-heqet": "https://megamitensei.fandom.com/wiki/Heqet",
+      "holy-pabilsag": "https://megamitensei.fandom.com/wiki/Pabilsag",
+      "holy-qing-niugai": "https://megatenwiki.com/wiki/Qing_Niuguai",
+      "holy-sleipnir": "https://megamitensei.fandom.com/wiki/Sleipnir_%28demon%29",
+      "holy-sphinx": "https://megamitensei.fandom.com/wiki/Sphinx",
+      "jaki-girimekhala": "https://megamitensei.fandom.com/wiki/Girimekhala",
+      "jaki-gremlin": "https://megamitensei.fandom.com/wiki/Gremlin",
+      "jaki-grendel": "https://megamitensei.fandom.com/wiki/Grendel",
+      "jaki-ippon-datara": "https://megamitensei.fandom.com/wiki/Ippon-Datara",
+      "jaki-lham-dearg": "https://megamitensei.fandom.com/wiki/Lham_Dearg",
+      "jaki-ogre": "https://megamitensei.fandom.com/wiki/Ogre",
+      "jaki-rakshasa": "https://megamitensei.fandom.com/wiki/Rakshasa",
+      "jaki-wendigo": "https://megamitensei.fandom.com/wiki/Wendigo",
+      "jirae-dwarf": "https://megamitensei.fandom.com/wiki/Dwarf",
+      "jirae-gogmagog": "https://megamitensei.fandom.com/wiki/Gogmagog",
+      "jirae-knocker": "https://megamitensei.fandom.com/wiki/Knocker",
+      "jirae-kuebiko": "https://megamitensei.fandom.com/wiki/Kuebiko",
+      "jirae-kwancha": "https://megamitensei.fandom.com/wiki/Kwancha",
+      "jirae-sudama": "https://megamitensei.fandom.com/wiki/Sudama",
+      "jirae-titan": "https://megamitensei.fandom.com/wiki/Titan",
+      "jirae-tlaltecuhtli": "https://megamitensei.fandom.com/wiki/Tlaltecuhtli",
+      "jirae-tsuchigumo": "https://megamitensei.fandom.com/wiki/Tsuchigumo",
+      "kishin-bishamonten": "https://megatenwiki.com/wiki/Bishamonten",
+      "kishin-jikokuten": "https://megamitensei.fandom.com/wiki/Jikokuten",
+      "kishin-koumokuten": "https://megamitensei.fandom.com/wiki/Koumokuten",
+      "kishin-marici": "https://megamitensei.fandom.com/wiki/Marici",
+      "kishin-zhong-kui": "https://megamitensei.fandom.com/wiki/Zhong_Kui",
+      "kishin-zouchouten": "https://megamitensei.fandom.com/wiki/Zouchouten",
+      "kunitsu-arahabaki": "https://megamitensei.fandom.com/wiki/Arahabaki",
+      "kunitsu-hitokotonushi": "https://megamitensei.fandom.com/wiki/Hitokoto-Nushi",
+      "kunitsu-kushinada-hime": "https://megamitensei.fandom.com/wiki/Kushinada-Hime",
+      "kunitsu-okuninushi": "https://megamitensei.fandom.com/wiki/Okuninushi",
+      "kunitsu-oumitsunu": "https://megamitensei.fandom.com/wiki/Oumitsunu",
+      "kunitsu-take-minakata": "https://megamitensei.fandom.com/wiki/Take-Minakata",
+      "kunitsu-kushinada-hime-2": "https://megamitensei.fandom.com/wiki/Kushinada-Hime",
+      "lady-asherah": "https://megamitensei.fandom.com/wiki/Asherah",
+      "lady-black-maria": "https://megamitensei.fandom.com/wiki/Black_Maria",
+      "lady-diana": "https://megatenwiki.com/wiki/Diana",
+      "lady-dzelarhons": "https://megamitensei.fandom.com/wiki/Dzelarhons",
+      "lady-hariti": "https://megamitensei.fandom.com/wiki/Hariti",
+      "lady-isis": "https://megamitensei.fandom.com/wiki/Isis",
+      "lady-pele": "https://megamitensei.fandom.com/wiki/Pele",
+      "lady-sedna": "https://megamitensei.fandom.com/wiki/Sedna",
+      "lady-skadi": "https://megamitensei.fandom.com/wiki/Skadi",
+      "lady-xi-wangmu": "https://megamitensei.fandom.com/wiki/Xi_Wangmu",
+      "megami-anat": "https://megamitensei.fandom.com/wiki/Anat",
+      "megami-brigid": "https://megamitensei.fandom.com/wiki/Brigid",
+      "megami-fortuna": "https://megamitensei.fandom.com/wiki/Fortuna",
+      "megami-hathor": "https://megamitensei.fandom.com/wiki/Hathor",
+      "megami-ishtar": "https://megamitensei.fandom.com/wiki/Ishtar",
+      "megami-lakshmi": "https://megamitensei.fandom.com/wiki/Lakshmi",
+      "megami-norn": "https://megamitensei.fandom.com/wiki/Norn",
+      "megami-pallas-athena": "https://megamitensei.fandom.com/wiki/Pallas_Athena",
+      "megami-parvati": "https://megamitensei.fandom.com/wiki/Parvati",
+      "megami-scathach": "https://megamitensei.fandom.com/wiki/Scathach",
+      "megami-tlazolteotl": "https://megamitensei.fandom.com/wiki/Tlazolteotl",
+      "night-fomorian": "https://megamitensei.fandom.com/wiki/Fomorian",
+      "night-incubus": "https://megamitensei.fandom.com/wiki/Incubus",
+      "night-kaiwan": "https://megamitensei.fandom.com/wiki/Kaiwan",
+      "night-kikimora": "https://megamitensei.fandom.com/wiki/Kikimora",
+      "night-lilim": "https://megamitensei.fandom.com/wiki/Lilim",
+      "night-maya": "https://megatenwiki.com/wiki/Maya_(Hindu)",
+      "night-mokoi": "https://megamitensei.fandom.com/wiki/Mokoi",
+      "night-queen-mab": "https://megamitensei.fandom.com/wiki/Queen_Mab",
+      "night-sandman": "https://megamitensei.fandom.com/wiki/Sandman",
+      "night-succubus": "https://megamitensei.fandom.com/wiki/Succubus",
+      "night-wild-hunt": "https://www.megatenwiki.com/wiki/Wild_Hunt",
+      "nymph-kikuri-hime": "https://megamitensei.fandom.com/wiki/Kikuri-Hime",
+      "nymph-peri": "https://megamitensei.fandom.com/wiki/Peri",
+      "nymph-sarasvati": "https://megamitensei.fandom.com/wiki/Sarasvati",
+      "nymph-senri": "https://megamitensei.fandom.com/wiki/Senri",
+      "raptor-anzu": "https://megamitensei.fandom.com/wiki/Anzu",
+      "raptor-camazotz": "https://megamitensei.fandom.com/wiki/Camazotz",
+      "raptor-fuxi": "https://megamitensei.fandom.com/wiki/Fuxi",
+      "raptor-gurr": "https://megamitensei.fandom.com/wiki/Gurulu",
+      "raptor-hresvelgr": "https://megamitensei.fandom.com/wiki/Hresvelgr",
+      "raptor-huoniao": "https://megamitensei.fandom.com/wiki/Huoniao",
+      "raptor-itsumade": "https://megamitensei.fandom.com/wiki/Itsumade",
+      "raptor-moh-shuvuu": "https://megamitensei.fandom.com/wiki/Moh_Shuvuu",
+      "raptor-zhen": "https://megamitensei.fandom.com/wiki/Zhen",
+      "reaper-cernunnos": "https://megamitensei.fandom.com/wiki/Cernunnos",
+      "reaper-guedhe": "https://megamitensei.fandom.com/wiki/Guedhe",
+      "reaper-hel": "https://megamitensei.fandom.com/wiki/Hel",
+      "reaper-ixtab": "https://megamitensei.fandom.com/wiki/Ixtab",
+      "reaper-mot": "https://megamitensei.fandom.com/wiki/Mot",
+      "reaper-nergal": "https://megamitensei.fandom.com/wiki/Nergal",
+      "reaper-orcus": "https://megamitensei.fandom.com/wiki/Orcus",
+      "reaper-persephone": "https://megamitensei.fandom.com/wiki/Persephone",
+      "snake-ananta": "https://megamitensei.fandom.com/wiki/Ananta",
+      "snake-gui-xian": "https://megamitensei.fandom.com/wiki/Genbu",
+      "snake-naga": "https://megamitensei.fandom.com/wiki/Naga",
+      "snake-nozuchi": "https://megamitensei.fandom.com/wiki/Nozuchi",
+      "snake-orochi": "https://megatenwiki.com/wiki/Orochi",
+      "snake-ouroboros": "https://megamitensei.fandom.com/wiki/Ouroboros",
+      "snake-pendragon": "https://megatenwiki.com/wiki/Pendragon",
+      "snake-vouivre": "https://megamitensei.fandom.com/wiki/Vouivre",
+      "snake-yurlungur": "https://megamitensei.fandom.com/wiki/Yurlungur",
+      "spirit-dybbuk": "https://megamitensei.fandom.com/wiki/Dybbuk",
+      "spirit-garrote": "https://megamitensei.fandom.com/wiki/Garrote",
+      "spirit-inferno": "https://megatenwiki.com/wiki/Inferno_(Demon)",
+      "spirit-legion": "https://megamitensei.fandom.com/wiki/Legion",
+      "spirit-macabre": "https://megamitensei.fandom.com/wiki/Macabre",
+      "spirit-pisaca": "https://megamitensei.fandom.com/wiki/Pisaca",
+      "spirit-poltergeist": "https://megamitensei.fandom.com/wiki/Poltergeist",
+      "spirit-quicksilver": "https://megamitensei.fandom.com/wiki/Quicksilver",
+      "spirit-wicker-man": "https://megamitensei.fandom.com/wiki/Wicker_Man",
+      "tree-daphne": "https://megamitensei.fandom.com/wiki/Daphne",
+      "tree-haoma": "https://megamitensei.fandom.com/wiki/Haoma",
+      "tree-kukunochi": "https://megamitensei.fandom.com/wiki/Kukunochi",
+      "tree-mayahuel": "https://megamitensei.fandom.com/wiki/Mayahuel",
+      "tree-narcissus": "https://megamitensei.fandom.com/wiki/Narcissus",
+      "tree-yggdrasil": "https://megamitensei.fandom.com/wiki/Yggdrasil",
+      "tyrant-aeshma": "https://megamitensei.fandom.com/wiki/Aeshma",
+      "tyrant-asmodeus": "https://megamitensei.fandom.com/wiki/Asmodeus",
+      "tyrant-astaroth": "https://megamitensei.fandom.com/wiki/Astaroth",
+      "tyrant-azazel": "https://megamitensei.fandom.com/wiki/Azazel",
+      "tyrant-balor": "https://megamitensei.fandom.com/wiki/Balor",
+      "tyrant-beelzebub": "https://megamitensei.fandom.com/wiki/Beelzebub",
+      "tyrant-belial": "https://megamitensei.fandom.com/wiki/Belial",
+      "tyrant-chi-you": "https://megamitensei.fandom.com/wiki/Chi_You",
+      "tyrant-horkos": "https://megamitensei.fandom.com/wiki/Horkos",
+      "tyrant-king-frost": "https://megamitensei.fandom.com/wiki/King_Frost",
+      "tyrant-lucifuge": "https://megamitensei.fandom.com/wiki/Lucifuge",
+      "tyrant-mithras": "https://megamitensei.fandom.com/wiki/Mithras",
+      "tyrant-morax": "https://megamitensei.fandom.com/wiki/Morax",
+      "tyrant-samyaza": "https://megamitensei.fandom.com/wiki/Shemyaza",
+      "tyrant-surt": "https://megamitensei.fandom.com/wiki/Surt",
+      "tyrant-tzitzimitl": "https://megamitensei.fandom.com/wiki/Tzitzimitl",
+      "undead-corpse": "https://megamitensei.fandom.com/wiki/Corpses",
+      "undead-patriot": "https://megamitensei.fandom.com/wiki/Patriot",
+      "undead-zombie-cop": "https://megamitensei.fandom.com/wiki/Zombie_Cop",
+      "vermin-myrmecolion": "https://megamitensei.fandom.com/wiki/Myrmecoleon",
+      "vermin-okiku-mushi": "https://megamitensei.fandom.com/wiki/Okiku-Mushi",
+      "vermin-ubu": "https://trinarch.mediasaari.fi/wp-content/uploads/2024/11/Devil-Summoner-Compendium-SafeSmaller.pdf#page=127",
+      "vile-alciel": "https://megatenwiki.com/wiki/Alciel",
+      "vile-demiurge": "https://megamitensei.fandom.com/wiki/Demiurge",
+      "vile-mishaguji": "https://megamitensei.fandom.com/wiki/Mishaguji",
+      "vile-pachacamac": "https://megamitensei.fandom.com/wiki/Pachacamac",
+      "vile-pales": "https://megamitensei.fandom.com/wiki/Pales",
+      "vile-seth": "https://megatenwiki.com/wiki/Seth",
+      "vile-taotie": "https://megamitensei.fandom.com/wiki/Tao_Tie",
+      "vile-yaso-magatsuhi": "https://megamitensei.fandom.com/wiki/Magatsuhi_%28demon%29",
+      "wilder-cabracan": "https://megamitensei.fandom.com/wiki/Cabracan",
+      "wilder-catoblepas": "https://megamitensei.fandom.com/wiki/Catoblepas",
+      "wilder-chagrin": "https://megamitensei.fandom.com/wiki/Chagrin",
+      "wilder-jueyuan": "https://megamitensei.fandom.com/wiki/Jueyuan",
+      "wilder-manticore": "https://megamitensei.fandom.com/wiki/Manticore",
+      "wilder-nue": "https://megamitensei.fandom.com/wiki/Nue",
+      "wilder-peallaidh": "https://megamitensei.fandom.com/wiki/Pellaidh",
+      "wilder-porewit": "https://megamitensei.fandom.com/wiki/Porewit",
+      "wilder-taowu": "https://megamitensei.fandom.com/wiki/Taown",
+      "wood-erlkonig": "https://megamitensei.fandom.com/wiki/Erlkonig",
+      "wood-mandrake": "https://megamitensei.fandom.com/wiki/Mandrake",
+      "wood-shan-xiao": "https://megamitensei.fandom.com/wiki/Shan_Xiao",
+      "wood-skogsra": "https://megamitensei.fandom.com/wiki/Skogsra",
+      "wood-zaccoum": "https://megamitensei.fandom.com/wiki/Zaccoum",
+      "yoma-centaur": "https://megamitensei.fandom.com/wiki/Centaur",
+      "yoma-dis": "https://megamitensei.fandom.com/wiki/Dis",
+      "yoma-karasu-tengu": "https://megamitensei.fandom.com/wiki/Karasu_Tengu",
+      "yoma-koppa-tengu": "https://megamitensei.fandom.com/wiki/Koppa_Tengu",
+      "yoma-master-therion": "https://megamitensei.fandom.com/wiki/Master_Therion",
+      "yoma-shiwanna": "https://megamitensei.fandom.com/wiki/Shiwanna",
+      "yoma-valkyrie": "https://megamitensei.fandom.com/wiki/Valkyrie",
+      "yoma-vodyanik": "https://megamitensei.fandom.com/wiki/Vodyanik",
+      "yoma-xiuhtecuhtli": "https://megamitensei.fandom.com/wiki/Xiuhtecuhtli",
+      "yoma-agathion": "https://megamitensei.fandom.com/wiki/Agathion",
+      "zealot-aramisaki": "https://megamitensei.fandom.com/wiki/Aramisaki",
+      "zealot-attis": "https://megamitensei.fandom.com/wiki/Attis",
+      "zealot-dionysus": "https://megamitensei.fandom.com/wiki/Dionysus",
+      "zealot-ogun": "https://megamitensei.fandom.com/wiki/Ogun",
+      "zealot-tezcatlipoca": "https://megamitensei.fandom.com/wiki/Tezcatlipoca"
+    }
+  }
 }

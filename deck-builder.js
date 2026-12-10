@@ -19,14 +19,16 @@ export function setupDeckBuilder(database, { inspect, play }) {
   const groups = new Map();
   const searchEntries = database.cards.map(card => ({
     card,
-    text: searchText([card.type, card.name, ...(card.skills ?? []).filter(Boolean).map(skill => skill.name)].join(" ")),
+    text: searchText([
+      card.type, card.name, ...(card.skills ?? []).filter(Boolean).map(skill => skill.name), ...(card.smt4Skills ?? []),
+    ].join(" ")),
   }));
   for (const card of database.cards) {
     if (!groups.has(card.type)) groups.set(card.type, []);
     groups.get(card.type).push(card);
   }
   let custom = [];
-  let active = "starter";
+  let selected = null;
   try {
     const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
     if (Array.isArray(saved?.custom)) {
@@ -34,7 +36,11 @@ export function setupDeckBuilder(database, { inspect, play }) {
         if (cards.has(id) && !limitFor(id)) custom.push(id);
       }
     }
-    if (Object.hasOwn(prebuilt, saved?.active)) active = saved.active;
+    if (saved?.selected === "custom" || Object.hasOwn(prebuilt, saved?.selected)) {
+      selected = saved.selected;
+    } else if (saved?.selected === undefined && saved?.active === "rival") {
+      selected = "rival";
+    }
   } catch {
     // A fresh deck can still be built when saved data is unavailable.
   }
@@ -58,14 +64,21 @@ export function setupDeckBuilder(database, { inspect, play }) {
     return "";
   }
 
+  function matchDeck() {
+    if (Object.hasOwn(prebuilt, selected)) return prebuilt[selected];
+    return custom.length === MAX_CARDS ? { name: "Custom Deck", ids: custom } : prebuilt.starter;
+  }
+
   function updateDeck() {
     const full = custom.length === MAX_CARDS;
+    const deck = matchDeck();
     get("deck-count").textContent = `${custom.length} / ${MAX_CARDS}`;
-    get("deck-status").textContent = full ? "20 / 20 cards · Your custom deck will load in the next match." :
-      `${custom.length} / ${MAX_CARDS} cards · A full custom deck loads automatically.`;
-    get("active-deck").textContent = `Selected deck: ${full ? "Custom Deck" : prebuilt[active].name}`;
+    get("deck-status").textContent = full ? `20 / 20 cards · Next match: ${deck.name}` :
+      `${custom.length} / ${MAX_CARDS} cards · Complete the deck to use it in a match.`;
+    get("use-custom-deck").disabled = !full;
+    get("active-deck").textContent = `Selected deck: ${deck.name}`;
     try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({ custom, active }));
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ custom, selected }));
     } catch {
       // The current session can still use the deck.
     }
@@ -139,7 +152,15 @@ export function setupDeckBuilder(database, { inspect, play }) {
       image.alt = "";
       image.src = card.image;
       image.loading = "lazy";
-      tile.prepend(image);
+      const name = document.createElement("span");
+      name.textContent = card.name;
+      tile.replaceChildren(image, name);
+      if (card.description) {
+        const description = document.createElement("span");
+        description.className = "card-description";
+        description.textContent = card.description;
+        tile.append(description);
+      }
       return tile;
     }));
     if (!entries.length) {
@@ -193,19 +214,25 @@ export function setupDeckBuilder(database, { inspect, play }) {
   };
   get("play-match").onclick = () => {
     show("board");
-    play([...(custom.length === MAX_CARDS ? custom : prebuilt[active].ids)]);
+    play([...matchDeck().ids]);
   };
   get("menu-back").onclick = () => {
     show(view === "prebuilt-menu" || view === "library" ? "build-menu" : "main-menu");
   };
   get("prebuilt-options").replaceChildren(...Object.entries(prebuilt).map(([key, deck]) =>
     button(`${deck.name} · ${deck.ids.length} cards`, "menu-choice", () => {
-      active = key;
+      selected = key;
       show("main-menu");
     })));
   get("deck-box").onclick = () => {
     renderDeckList();
     get("deck-dialog").showModal();
+  };
+  get("use-custom-deck").onclick = () => {
+    if (custom.length !== MAX_CARDS) return;
+    selected = "custom";
+    get("deck-dialog").close();
+    show("main-menu");
   };
   get("add-to-deck").onclick = () => {
     if (view !== "library" || !cards.has(inspection) || limitFor(inspection)) return;

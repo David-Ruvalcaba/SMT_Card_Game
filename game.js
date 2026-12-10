@@ -1,4 +1,4 @@
-import { createCard, eligibleTargets, isPlayableCard, skillAvailable, useSkill } from "./rules.js";
+import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, skillAvailable, useSkill } from "./rules.js";
 import { setupDeckBuilder } from "./deck-builder.js";
 
 const board = document.querySelector("#board");
@@ -192,15 +192,27 @@ function openInspector(card, library = false) {
   inspectorArt.src = definition.image;
   inspectorArt.alt = `${definition.name} portrait`;
   inspectorState.textContent = library ? "Card Library" : card.hp === 0 ? "In graveyard" :
-    playerHand.includes(card) ? "In hand" : card.skillUsed ? "Active · Skill used this turn" : "Active";
+    playerHand.includes(card) ? "In hand" : `Active · ${actionsRemaining(card)} actions left`;
+  document.querySelector("#inspector-description-section").hidden = !definition.description;
+  document.querySelector("#inspector-description").textContent = definition.description ?? "";
+  const loreSource = database.referenceSources?.demonLore?.[definition.id];
+  const loreLink = document.querySelector("#inspector-lore-source");
+  loreLink.hidden = !loreSource?.startsWith("https://");
+  if (!loreLink.hidden) loreLink.href = loreSource;
+  const compendiumSkills = definition.smt4Skills ?? [];
+  document.querySelector("#inspector-compendium").hidden = !compendiumSkills.length;
+  document.querySelector("#inspector-compendium-skills").textContent = compendiumSkills.join(", ");
   inspectorStats.replaceChildren(...["hp", "mp"].map(stat => card[stat] == null
     ? element("p", "skill-effect", `${labels[stat]} · Pending`)
     : statMeter(card, stat)),
     element("p", "inspector-cost", card.magnetite == null
       ? "Summon cost · Pending" : `Summon cost · ${card.magnetite} Magnetite`));
+  if (!library && card.hp > 0 && card.modifiers?.length) {
+    inspectorStats.append(element("p", "skill-effect", card.modifiers.map(modifierText).join(" · ")));
+  }
   inspectorSkills.replaceChildren(...(definition.skills ?? []).filter(Boolean).map(skill => {
     const entry = element("div", "inspector-skill");
-    entry.append(...skillSummary(skill));
+    entry.append(...skillSummary(skill, !library && !playerHand.includes(card) && card.hp > 0 ? card : null));
     return entry;
   }));
   if (!inspectorSkills.childElementCount) {
@@ -220,7 +232,9 @@ function cardView(card, canTarget, onClick, showCost = false) {
   button.classList.toggle("selected", targets.includes(card));
   button.classList.toggle("acting", card === actor || card === summonCard);
   button.classList.toggle("destroyed", card.hp === 0);
-  button.classList.toggle("exhausted", card.skillUsed);
+  const remaining = showCost ? 0 : actionsRemaining(card);
+  const exhausted = !showCost && remaining === 0;
+  button.classList.toggle("exhausted", exhausted);
   button.dataset.side = side;
   if (button.disabled) {
     slot.classList.add("inspect-only");
@@ -237,8 +251,8 @@ function cardView(card, canTarget, onClick, showCost = false) {
   portrait.append(image);
   if (card.hp === 0) portrait.append(element("span", "destroyed-label", "Destroyed"));
   if (canTarget) portrait.append(element("span", "target-label", targets.includes(card) ? "Selected" : "Select target"));
-  if (card.skillUsed && !canTarget && card.hp > 0) {
-    portrait.append(element("span", "exhausted-label", "Skill used"));
+  if (exhausted && !canTarget && card.hp > 0) {
+    portrait.append(element("span", "exhausted-label", card.actionsUsed > 1 ? "Skills used" : "Skill used"));
   }
 
   const face = element("span", "face");
@@ -258,7 +272,31 @@ function cardView(card, canTarget, onClick, showCost = false) {
   } else {
     face.append(element("span", "skill-effect", "Stats pending"));
   }
+  if (definition.description) {
+    face.append(element("span", "card-description", definition.description));
+  }
   button.append(portrait, face);
+  if (!showCost) {
+    const protection = card.modifiers.filter(modifier => modifier.stat === "damageTaken" && modifier.multiplier < 1);
+    if (protection.length) {
+      const shield = element("span", "defense-shield");
+      shield.title = protection.map(modifierText).join(" · ");
+      shield.setAttribute("role", "img");
+      shield.setAttribute("aria-label", shield.title);
+      button.append(shield);
+    } else if (card.modifiers.length) {
+      const badge = element("span", "modifier-label", "Effects");
+      badge.title = card.modifiers.map(modifierText).join(" · ");
+      button.append(badge);
+    }
+    if (remaining > 0) {
+      const pips = element("span", "action-pips");
+      pips.setAttribute("role", "img");
+      pips.setAttribute("aria-label", `${remaining} action${remaining === 1 ? "" : "s"} left`);
+      for (let i = 0; i < remaining; i++) pips.append(element("span", "action-diamond"));
+      button.append(pips);
+    }
+  }
   slot.append(button);
   return slot;
 }
@@ -270,19 +308,41 @@ function actionButton(text, handler, className = "quiet") {
   return button;
 }
 
-function effectText(skill) {
-  const { side, count } = skill.target;
-  const target = side === "self" ? "Self" :
-    `${count} ${side === "any" ? "" : side + " "}target${count === 1 ? "" : "s"}`;
-  if (skill.kind === "attack") return `${skill.damage} HP damage · ${target}`;
-  return `${skill.effects.map(({ stat, amount }) => `${amount > 0 ? "+" : ""}${amount} ${labels[stat]}`).join(", ")} · ${target}`;
+function targetText({ side, count }) {
+  return side === "self" ? "Self" :
+    count === "all" ? (side === "any" ? "All active cards" : `All active ${side === "ally" ? "allies" : "enemies"}`) :
+      `${count} ${side === "any" ? "" : side + " "}target${count === 1 ? "" : "s"}`;
 }
 
-function skillSummary(skill) {
+function effectText(skill) {
+  const target = targetText(skill.target);
+  if (skill.kind === "attack") return `${skill.damage} HP damage · ${target}`;
+  const statEffects = (skill.effects ?? []).map(({ stat, amount }) => `${amount > 0 ? "+" : ""}${amount} ${labels[stat]}`);
+  const modifiers = (skill.modifiers ?? []).map(modifierText);
+  return `${[...statEffects, ...modifiers].join(", ")} · ${target}`;
+}
+
+function modifierText({ stat, multiplier, amount, duration, pending }) {
+  if (stat === "actions") return `+${amount} action${amount === 1 ? "" : "s"} this turn`;
+  const timing = duration === "nextAttack" ? "on next attack" :
+    duration === "nextTurn" && pending !== false ? "next turn" : "this turn";
+  const direction = stat === "damageDealt" ? "dealt" : "taken";
+  return `${multiplier}× damage ${direction} ${timing}`;
+}
+
+function skillSummary(skill, card) {
+  const effect = element("span", "skill-effect", effectText(skill));
+  if (card && skill.kind === "attack") {
+    const damage = Math.round(outgoingDamage(card, skill));
+    if (damage > skill.damage) {
+      effect.replaceChildren(`(${skill.damage}) `, element("strong", "buffed-damage", String(damage)),
+        ` HP damage · ${targetText(skill.target)}`);
+    }
+  }
   return [
     element("span", "skill-meta", `${skill.kind} · ${skill.mpCost} MP`),
     element("strong", "skill-name", skill.name),
-    element("span", "skill-effect", effectText(skill)),
+    effect,
   ];
 }
 
@@ -293,22 +353,27 @@ function chooseTarget(card) {
     targets.push(card);
   }
   if (targets.length === selectedSkill.target.count) {
-    const used = selectedSkill;
-    const results = useSkill(actor, used, targets, activeCards());
-    const descriptions = results.map(({ card: target, changes }) => {
-      const delta = changes.filter(change => change.amount).map(({ stat, amount }) =>
-        `${amount > 0 ? "+" : "−"}${Math.abs(amount)} ${labels[stat]}`).join(", ");
-      return `${target.definition.name} ${delta || "unchanged"}${target.hp === 0 ? " (destroyed)" : ""}`;
-    });
-    feedback = `${actor.definition.name} used ${used.name}. ${descriptions.join(" · ")}.`;
-    moveDestroyedCards();
-    clearSelection();
+    resolveSkill(targets);
+  } else {
+    render();
   }
+}
+
+function resolveSkill(chosenTargets) {
+  const used = selectedSkill;
+  const results = useSkill(actor, used, chosenTargets, activeCards());
+  const descriptions = results.map(({ card: target, changes }) => {
+    const delta = changes.filter(change => change.amount).map(({ stat, amount }) =>
+      `${amount > 0 ? "+" : "−"}${Math.abs(amount)} ${labels[stat]}`).join(", ");
+    const result = delta || (used.modifiers?.length ? "" : "unchanged");
+    return [target.definition.name, result, target.hp === 0 ? "(destroyed)" : ""].filter(Boolean).join(" ");
+  });
+  feedback = `${actor.definition.name} used ${used.name}. ${descriptions.join(" · ")}.`;
+  moveDestroyedCards();
+  clearSelection();
   render();
-  if (!selectedSkill) {
-    (field.querySelector('.card:not(:disabled)') || (endTurn.disabled ? graveyardSlots.opponent : endTurn))
-      .focus({ preventScroll: true });
-  }
+  (field.querySelector('.card:not(:disabled)') || (endTurn.disabled ? graveyardSlots.opponent : endTurn))
+    .focus({ preventScroll: true });
 }
 
 function activeCards() {
@@ -469,10 +534,11 @@ function render() {
   const playerAlive = drawPile.length > 0 || playerHand.length > 0 || playerField.some(Boolean);
   const ended = !playerAlive || !opponent;
   const eligible = selectedSkill ? eligibleTargets(actor, selectedSkill, cards) : [];
+  const allTargets = selectedSkill?.target.count === "all";
   const renderCard = card => {
-    const canTarget = !ended && eligible.includes(card);
+    const canTarget = !ended && !allTargets && eligible.includes(card);
     const onClick = canTarget ? () => chooseTarget(card) : null;
-    if (!selectedSkill && !ended && card.side === "player" && !summonCard && !card.skillUsed) {
+    if (!selectedSkill && !ended && card.side === "player" && !summonCard && actionsRemaining(card) > 0) {
       return cardView(card, false, () => {
         actor = card;
         render();
@@ -519,25 +585,31 @@ function render() {
     }));
     field.querySelector(".empty-slot:not(:disabled)")?.focus({ preventScroll: true });
   } else if (selectedSkill) {
-    title.textContent = `Target ${selectedSkill.name}`;
-    const remaining = selectedSkill.target.count - targets.length;
-    status.textContent = `Select ${remaining} highlighted card${remaining === 1 ? "" : "s"}.`;
+    title.textContent = allTargets ? selectedSkill.name : `Target ${selectedSkill.name}`;
+    if (allTargets) {
+      status.textContent = effectText(selectedSkill);
+      actions.append(actionButton("Use skill", () => resolveSkill(eligible)));
+    } else {
+      const remaining = selectedSkill.target.count - targets.length;
+      status.textContent = `Select ${remaining} highlighted card${remaining === 1 ? "" : "s"}.`;
+    }
     actions.append(actionButton("Back to skills", () => {
       selectedSkill = null;
       targets = [];
       render();
     }));
-    board.querySelector(".targetable")?.focus({ preventScroll: true });
+    (allTargets ? actions.firstElementChild : board.querySelector(".targetable"))?.focus({ preventScroll: true });
   } else if (actor) {
     title.textContent = "Choose a skill";
-    status.textContent = `${actor.definition.name} has ${actor.mp} MP available.`;
+    const remaining = actionsRemaining(actor);
+    status.textContent = `${actor.definition.name} · ${actor.mp} MP · ${remaining} action${remaining === 1 ? "" : "s"} left.`;
     for (const skill of actor.definition.skills) {
       const button = actionButton("", () => {
         selectedSkill = skill;
         render();
       }, "skill");
       button.disabled = !skillAvailable(actor, skill, cards);
-      button.append(...skillSummary(skill));
+      button.append(...skillSummary(skill, actor));
       actions.append(button);
     }
     actions.append(actionButton("Cancel", () => {
@@ -594,7 +666,7 @@ try {
   endTurn.addEventListener("click", () => {
     turn += 1;
     magnetite = database.demo.magnetitePerTurn;
-    for (const card of activeCards()) card.skillUsed = false;
+    for (const card of activeCards()) advanceCardTurn(card);
     clearSelection();
     const drawn = drawPile.shift();
     if (drawn) playerHand.push(drawn);

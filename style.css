@@ -8,7 +8,7 @@
   --gold: #e5bb73;
   --silver: #d0d0d0;
   --selection-blue: #79bdff;
-  --portrait-height: clamp(29px, calc((100svh - 555px) / 3), 108px);
+  --portrait-height: clamp(29px, calc((100svh - 595px) / 3), 108px);
   --card-width: 145px;
 }
 
@@ -97,7 +97,7 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .type-pack:hover { transform: translateY(-2px); }
 .library-card {
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 4px;
   aspect-ratio: .8;
@@ -109,6 +109,16 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .library-empty { grid-column: 1 / -1; color: var(--silver); }
 .library-card:hover { box-shadow: 0 0 0 2px var(--type-color, var(--silver)); }
 .library-card img { width: 100%; height: 100%; min-height: 0; max-height: 125px; object-fit: contain; image-rendering: pixelated; border-radius: 3px; background: radial-gradient(ellipse, var(--type-color, #777), #333); }
+.card-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: .66rem;
+  line-height: 1.2;
+}
 @keyframes spread-card {
   from { opacity: 0; transform: translate(var(--spread-x), -38px) rotate(-9deg) scale(.68); }
   to { opacity: 1; transform: none; }
@@ -226,6 +236,7 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .side-label { font-size: .73rem; color: var(--silver); text-transform: uppercase; letter-spacing: .16em; margin-bottom: 10px; }
 .opponent-side .side-label { color: #ef9d83; }
 .card {
+  position: relative;
   width: 100%;
   display: block;
   text-align: left;
@@ -258,6 +269,11 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .exhausted .portrait, .exhausted .face { filter: grayscale(1); }
 .exhausted { background: #2b2b2b; border-color: #6d6d6d; }
 .exhausted-label { color: #e6e6e6; }
+.modifier-label { position: absolute; top: 3px; left: 3px; padding: 2px 4px; color: var(--silver); background: #141414; border-radius: 4px; font-size: .62rem; }
+.action-pips { position: absolute; top: 8px; right: 8px; display: flex; gap: 5px; pointer-events: none; }
+.action-diamond { width: 7px; height: 7px; transform: rotate(45deg); background: #71e486; border: 1px solid #246337; box-shadow: 0 0 3px #0c1b0e; }
+.defense-shield { position: absolute; top: 6px; left: 7px; width: 13px; height: 15px; background: linear-gradient(100deg, #a8d9ff 48%, #478ff1 49%); clip-path: polygon(50% 0%, 100% 18%, 91% 64%, 75% 83%, 50% 100%, 25% 83%, 9% 64%, 0% 18%); }
+.buffed-damage { color: #ff7878; font-weight: 800; }
 .face { display: grid; gap: 2px; padding: 4px; }
 .card-heading { line-height: 1.1; }
 .identity, .cost { display: grid; min-width: 0; }
@@ -340,18 +356,22 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .inspector-details, #inspector-stats, #inspector-skills, .inspector-skill { display: grid; gap: 6px; }
 .inspector-details { align-content: start; gap: 10px; }
 #inspector-state { color: var(--muted); font-size: .8rem; }
+.inspector-reference h3 { margin: 0 0 4px; font-size: .92rem; }
+.inspector-reference p { color: var(--muted); font-size: .8rem; line-height: 1.45; }
+.inspector-reference a { display: inline-block; margin-top: 4px; color: var(--silver); font-size: .72rem; }
 #inspector-stats .stat { font-size: .82rem; }
 .inspector-cost { color: var(--gold); font-size: .8rem; }
 #inspector-skills-title { margin: 0 0 6px; font-size: .96rem; }
 .inspector-skill { background: #292929; border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; gap: 3px; }
 @media (max-width: 580px) {
-  :root { --portrait-height: clamp(24px, calc((100svh - 578px) / 3), 90px); }
+  :root { --portrait-height: clamp(24px, calc((100svh - 602px) / 3), 90px); }
   .arena { padding-block: 6px 8px; }
   .board, .player-side { gap: 5px; }
   .opponent-side { gap: 4px; }
   .enemy-hand .card-back { height: 28px; }
   .player-tools { grid-template-columns: minmax(0, 1fr); gap: 5px; }
   .field, .hand { gap: 4px; }
+  .card-description { -webkit-line-clamp: 1; font-size: .58rem; }
   .hand-overflow { --hand-gap: 4px; }
   .hand .cost, .field .cost { padding: 2px 3px; font-size: .65rem; }
   .hand .cost-label, .field .cost-label { position: absolute; clip-path: inset(50%); }
