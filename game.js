@@ -1,8 +1,11 @@
-import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, resolveCardSkills, skillAvailable, useSkill } from "./rules.js";
+import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, resolveCardSkills, skillAvailable, summonCost, useSkill } from "./rules.js";
 import { setupDeckBuilder } from "./deck-builder.js";
+import { FIELD_SIZE, HAND_SIZE, shuffleDeck } from "./online-duel.js";
+import { setupOnlineMenu } from "./online-menu.js";
 
 const board = document.querySelector("#board");
 const hand = document.querySelector("#hand");
+const handCardPreview = document.querySelector("#hand-card-preview");
 const drawCount = document.querySelector("#draw-count");
 const drawDeck = document.querySelector("#draw-deck");
 const opponentDeck = document.querySelector("#opponent-deck");
@@ -33,8 +36,6 @@ const inspectorState = document.querySelector("#inspector-state");
 const inspectorStats = document.querySelector("#inspector-stats");
 const inspectorSkills = document.querySelector("#inspector-skills");
 const labels = { hp: "HP", mp: "MP", magnetite: "Magnetite" };
-const HAND_SIZE = 5;
-const FIELD_SIZE = 4;
 
 let database;
 let matchDeck;
@@ -48,6 +49,7 @@ let destroyedCards;
 let turn;
 let magnetite;
 let summonCard;
+let previewCard;
 let actor;
 let selectedSkill;
 let targets;
@@ -55,19 +57,22 @@ let feedback;
 let pendingCardClick;
 let handDrag;
 let suppressDragClick = false;
-
-function shuffleDeck(deckIds) {
-  const deck = [...deckIds];
-  if (deck.length < HAND_SIZE) throw new Error("Each demo deck needs at least five cards.");
-  for (let i = deck.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [deck[i], deck[j]] = [deck[j], deck[i]];
-  }
-  return deck;
-}
+let definitions;
+let deckMenu;
+let onlineMenu;
+let onlineSnapshot;
+let onlineOpponentField = [];
+let onlinePending = false;
+let onlineDisconnected = false;
 
 function resetDuel() {
-  const definitions = new Map(database.cards.map(card => [card.id, card]));
+  if (matchDeck.length < HAND_SIZE || database.demo.opponentDeck.length < HAND_SIZE) {
+    throw new Error("Each demo deck needs at least five cards.");
+  }
+  onlineSnapshot = null;
+  onlinePending = false;
+  onlineDisconnected = false;
+  board.classList.remove("online-board");
   const deal = (id, side) => {
     const definition = definitions.get(id);
     if (!definition) throw new Error(`Missing card definition for ${id}.`);
@@ -90,16 +95,49 @@ function resetDuel() {
   magnetite = database.demo.magnetitePerTurn;
   clearSelection();
   feedback = "";
-  enemyHand.replaceChildren(...opponentHand.map(() => element("span", "card-back")));
-  enemyHand.setAttribute("aria-label", `${opponentHand.length} face-down opponent cards`);
-  enemyHand.setAttribute("role", "img");
+  renderEnemyHand();
   render();
   hand.scrollLeft = 0;
   animateDeal();
 }
 
+function renderEnemyHand() {
+  enemyHand.replaceChildren(...opponentHand.map(() => element("span", "card-back")));
+  enemyHand.setAttribute("aria-label", `${opponentHand.length} face-down opponent cards`);
+  enemyHand.setAttribute("role", "img");
+}
+
+function applyOnlineState(state) {
+  const opening = !onlineSnapshot;
+  onlineSnapshot = state;
+  onlinePending = false;
+  onlineDisconnected = false;
+  const hydrate = (cards, side) => cards.map(card => card && ({
+    ...card, side, definition: definitions.get(card.id),
+  }));
+  playerHand = hydrate(state.yours.hand, "player");
+  playerField = hydrate(state.yours.field, "player");
+  onlineOpponentField = hydrate(state.opponent.field, "opponent");
+  opponentHand = Array(state.opponent.handCount).fill(null);
+  opponentDrawPile = Array(state.opponent.deckCount).fill(null);
+  drawPile = Array(state.yours.deckCount).fill(null);
+  destroyedCards = {
+    player: hydrate(state.yours.graveyard, "player"),
+    opponent: hydrate(state.opponent.graveyard, "opponent"),
+  };
+  turn = state.turn;
+  magnetite = state.yours.magnetite;
+  feedback = state.notice;
+  clearSelection();
+  board.classList.add("online-board");
+  renderEnemyHand();
+  render();
+  if (opening) animateDeal();
+}
+
 function clearSelection() {
   summonCard = null;
+  previewCard = null;
   actor = null;
   selectedSkill = null;
   targets = [];
@@ -107,7 +145,7 @@ function clearSelection() {
 
 function animateDeal() {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const slots = [...enemyHand.children, opponentSlot.firstElementChild, ...hand.children];
+  const slots = [...enemyHand.children, ...opponentSlot.children, ...hand.children];
   slots.forEach((slot, index) => {
     const rect = slot.getBoundingClientRect();
     const x = window.innerWidth / 2 - rect.left - rect.width / 2;
@@ -156,6 +194,10 @@ function cancelCardClick() {
 function bindInspection(node, card, onClick) {
   const inspect = event => {
     event.preventDefault();
+    if (event.type === "contextmenu" && handDrag?.card === card && !handDrag.preview) {
+      clearTimeout(handDrag.holdTimer);
+      handDrag.held = true;
+    }
     openInspector(card);
   };
   node.addEventListener("dblclick", inspect);
@@ -230,7 +272,7 @@ function cardView(card, canTarget, onClick, showCost = false) {
   button.disabled = card.hp === 0 || !onClick;
   button.classList.toggle("targetable", canTarget);
   button.classList.toggle("selected", targets.includes(card));
-  button.classList.toggle("acting", card === actor || card === summonCard);
+  button.classList.toggle("acting", card === actor || card === previewCard);
   button.classList.toggle("destroyed", card.hp === 0);
   const remaining = showCost ? 0 : actionsRemaining(card);
   const exhausted = !showCost && remaining === 0;
@@ -372,6 +414,11 @@ function chooseTarget(card) {
 
 function resolveSkill(chosenTargets) {
   const used = selectedSkill;
+  if (onlineSnapshot) {
+    onlineMenu.submit({ type: "USE_SKILL", card: actor.instanceId, skill: actor.definition.skills.indexOf(used),
+      targets: chosenTargets.map(card => card.instanceId) });
+    return;
+  }
   const results = useSkill(actor, used, chosenTargets, activeCards());
   const descriptions = results.map(({ card: target, changes }) => {
     const delta = changes.filter(change => change.amount).map(({ stat, amount }) =>
@@ -388,7 +435,7 @@ function resolveSkill(chosenTargets) {
 }
 
 function activeCards() {
-  return [...playerField, opponent].filter(Boolean);
+  return [...playerField, ...(onlineSnapshot ? onlineOpponentField : [opponent])].filter(Boolean);
 }
 
 function moveDestroyedCards() {
@@ -446,17 +493,44 @@ function openGraveyard(side) {
   graveyard.showModal();
 }
 
-function selectSummon(card) {
-  const wasSelected = summonCard === card;
+function renderHandCardPreview() {
+  handCardPreview.hidden = !previewCard;
+  if (!previewCard) {
+    handCardPreview.replaceChildren();
+    return;
+  }
+  const { definition, magnetite } = previewCard;
+  const heading = element("header", "hand-preview-heading");
+  heading.append(element("h3", "", definition.name),
+    element("span", "hand-preview-type", definition.type),
+    element("span", "hand-preview-cost", magnetite == null ? "Magnetite cost pending" : `${magnetite} Magnetite`));
+  const skills = element("div", "hand-preview-skills");
+  for (const skill of definition.skills ?? []) {
+    if (!skill) continue;
+    const entry = element("div", "skill");
+    entry.append(...skillSummary(skill));
+    skills.append(entry);
+  }
+  if (!skills.childElementCount) skills.append(element("p", "skill-effect", "Skills pending"));
+  applyFamilyColor(handCardPreview, previewCard);
+  handCardPreview.replaceChildren(heading, skills);
+}
+
+function selectSummon(card, canAct) {
+  const wasSelected = previewCard === card;
+  if (!canAct || selectedSkill) {
+    previewCard = wasSelected ? null : card;
+    render();
+    return;
+  }
   clearSelection();
+  previewCard = wasSelected ? null : card;
   if (wasSelected) {
     feedback = "";
   } else if (!isPlayableCard(card.definition)) {
     feedback = `${card.definition.name} can be drawn and inspected. Its duel stats are pending.`;
-  } else if (card.magnetite > magnetite) {
-    feedback = `${card.definition.name} costs ${card.magnetite} Magnetite. You have ${magnetite} left this turn.`;
-  } else if (playerField.every(Boolean)) {
-    feedback = "All four active slots are occupied.";
+  } else if (!canSummon(card)) {
+    feedback = `Not enough Magnetite to summon ${card.definition.name}, even with replacement credit.`;
   } else {
     summonCard = card;
     feedback = "";
@@ -464,17 +538,31 @@ function selectSummon(card) {
   render();
 }
 
-function canSummon(card) {
-  return card && opponent && !selectedSkill && playerHand.includes(card) &&
-    isPlayableCard(card.definition) && card.magnetite <= magnetite;
+function canSummon(card, index) {
+  return card && (onlineSnapshot ? onlineCanAct() : opponent) && !selectedSkill && playerHand.includes(card) &&
+    isPlayableCard(card.definition) && (index === undefined
+      ? playerField.some(active => summonCost(card, active) <= magnetite)
+      : Number.isInteger(index) && index >= 0 && index < playerField.length &&
+        summonCost(card, playerField[index]) <= magnetite);
 }
 
 function summonTo(index, card = summonCard) {
-  if (!canSummon(card) || playerField[index] !== null) return;
+  if (!canSummon(card, index)) return;
+  if (onlineSnapshot) {
+    onlineMenu.submit({ type: "PLAY_CARD", card: card.instanceId, slot: index });
+    return;
+  }
+  const replaced = playerField[index];
+  const cost = summonCost(card, replaced);
+  if (replaced) {
+    replaced.hp = 0;
+    destroyedCards.player.push(replaced);
+  }
   playerField[index] = card;
   playerHand = playerHand.filter(entry => entry !== card);
-  magnetite -= card.magnetite;
-  feedback = `${card.definition.name} summoned for ${card.magnetite} Magnetite.`;
+  magnetite -= cost;
+  feedback = replaced ? `${card.definition.name} replaced ${replaced.definition.name} for ${cost} Magnetite.` :
+    `${card.definition.name} summoned for ${cost} Magnetite.`;
   clearSelection();
   render();
   field.children[index].querySelector(".card")?.focus({ preventScroll: true });
@@ -482,20 +570,28 @@ function summonTo(index, card = summonCard) {
 
 function beginHandDrag(event) {
   if (!event.isPrimary || event.button !== 0 || handDrag) return;
-  const source = event.target.closest(".card[data-drag-index]");
+  const source = event.target.closest("[data-hand-index]");
   if (!source || !hand.contains(source)) return;
-  const card = playerHand[Number(source.dataset.dragIndex)];
-  handDrag = { card, source, pointerId: event.pointerId, x: event.clientX, y: event.clientY };
+  const card = playerHand[Number(source.dataset.handIndex)];
+  const press = { card, source, pointerId: event.pointerId, x: event.clientX, y: event.clientY };
+  handDrag = press;
+  press.holdTimer = setTimeout(() => {
+    if (handDrag !== press || inspector.open) return;
+    press.held = true;
+    openInspector(card);
+  }, 700);
 }
 
 function dropSlotAt(x, y) {
-  return document.elementFromPoint(x, y)?.closest("#field > [data-field-index]") ?? null;
+  return document.elementFromPoint(x, y)?.closest("#field > .drop-available") ?? null;
 }
 
 function moveHandDrag(event) {
-  if (handDrag?.pointerId !== event.pointerId) return;
+  if (handDrag?.pointerId !== event.pointerId || handDrag.held) return;
   if (!handDrag.preview) {
     if (Math.hypot(event.clientX - handDrag.x, event.clientY - handDrag.y) < 7) return;
+    clearTimeout(handDrag.holdTimer);
+    if (!canSummon(handDrag.card)) return;
     cancelCardClick();
     const slot = handDrag.source.closest(".slot");
     const preview = slot.cloneNode(true);
@@ -506,7 +602,9 @@ function moveHandDrag(event) {
     document.body.append(preview);
     handDrag.preview = preview;
     handDrag.source.classList.add("drag-source");
-    field.classList.add("drag-destinations");
+    for (const destination of field.children) {
+      destination.classList.toggle("drop-available", Boolean(canSummon(handDrag.card, Number(destination.dataset.fieldIndex))));
+    }
     hand.setPointerCapture(event.pointerId);
   }
   handDrag.preview.style.left = `${event.clientX}px`;
@@ -518,24 +616,29 @@ function moveHandDrag(event) {
 
 function cancelHandDrag() {
   if (!handDrag) return;
-  const { source, preview, target, pointerId } = handDrag;
+  const { source, preview, target, pointerId, holdTimer } = handDrag;
   handDrag = null;
+  clearTimeout(holdTimer);
   preview?.remove();
   target?.classList.remove("drop-target");
   source.classList.remove("drag-source");
-  field.classList.remove("drag-destinations");
+  for (const slot of field.children) slot.classList.remove("drop-available");
   if (hand.hasPointerCapture(pointerId)) hand.releasePointerCapture(pointerId);
 }
 
 function finishHandDrag(event) {
   if (handDrag?.pointerId !== event.pointerId) return;
-  const { card, preview } = handDrag;
+  const { card, preview, held } = handDrag;
   const target = preview && event.type === "pointerup" && dropSlotAt(event.clientX, event.clientY);
   cancelHandDrag();
-  if (!preview) return;
+  if (!preview && !held) return;
   suppressDragClick = true;
   setTimeout(() => { suppressDragClick = false; }, 0);
   if (target) summonTo(Number(target.dataset.fieldIndex), card);
+}
+
+function onlineCanAct() {
+  return onlineSnapshot.canAct && !onlinePending && !onlineDisconnected;
 }
 
 function render() {
@@ -543,13 +646,14 @@ function render() {
   cancelHandDrag();
   const cards = activeCards();
   const playerAlive = drawPile.length > 0 || playerHand.length > 0 || playerField.some(Boolean);
-  const ended = !playerAlive || !opponent;
-  const eligible = selectedSkill ? eligibleTargets(actor, selectedSkill, cards) : [];
+  const ended = onlineSnapshot ? Boolean(onlineSnapshot.outcome || onlineDisconnected) : !playerAlive || !opponent;
+  const canAct = !ended && (!onlineSnapshot || onlineCanAct());
+  const eligible = selectedSkill && canAct ? eligibleTargets(actor, selectedSkill, cards) : [];
   const allTargets = selectedSkill?.target.count === "all";
   const renderCard = card => {
-    const canTarget = !ended && !allTargets && eligible.includes(card);
+    const canTarget = canAct && !allTargets && eligible.includes(card);
     const onClick = canTarget ? () => chooseTarget(card) : null;
-    if (!selectedSkill && !ended && card.side === "player" && !summonCard && actionsRemaining(card) > 0) {
+    if (!selectedSkill && canAct && card.side === "player" && !summonCard && actionsRemaining(card) > 0) {
       return cardView(card, false, () => {
         actor = card;
         render();
@@ -559,42 +663,63 @@ function render() {
   };
   turnLabel.textContent = `Turn ${turn}`;
   budget.textContent = `${magnetite} / ${database.demo.magnetitePerTurn} Magnetite`;
-  endTurn.disabled = ended;
+  endTurn.disabled = !canAct;
   renderGraveyardSlot("player");
   renderGraveyardSlot("opponent");
   renderDrawPile(drawDeck, drawCount, drawPile.length);
   renderDrawPile(opponentDeck, opponentDrawCount, opponentDrawPile.length);
   hand.classList.toggle("hand-overflow", playerHand.length > HAND_SIZE);
   hand.replaceChildren(...playerHand.map((card, index) => {
-    const slot = cardView(card, false, ended || selectedSkill ? null : () => selectSummon(card), true);
-    if (!ended && canSummon(card) && playerField.includes(null)) {
+    const slot = cardView(card, false, () => selectSummon(card, canAct), true);
+    slot.dataset.handIndex = index;
+    if (canAct && canSummon(card)) {
       slot.querySelector(".card").dataset.dragIndex = index;
     }
     return slot;
   }));
+  renderHandCardPreview();
   field.replaceChildren(...playerField.map((card, index) => {
-    if (card) return renderCard(card);
-    const empty = actionButton(summonCard ? "Summon here" : "Empty slot", () => summonTo(index), "empty-slot");
+    const affordable = canAct && canSummon(summonCard, index);
+    if (card) {
+      const slot = affordable ? cardView(card, false, () => summonTo(index)) : renderCard(card);
+      slot.dataset.fieldIndex = index;
+      if (affordable) {
+        const button = slot.querySelector(".card");
+        const label = `Replace · ${summonCost(summonCard, card)} MT`;
+        button.classList.add("replace-slot");
+        button.append(element("span", "replacement-label", label));
+        button.setAttribute("aria-label", `Replace ${card.definition.name} for ${summonCost(summonCard, card)} Magnetite`);
+      }
+      return slot;
+    }
+    const empty = actionButton(affordable ? `Summon · ${summonCost(summonCard)} MT` : "Empty slot",
+      () => summonTo(index), "empty-slot");
     empty.dataset.fieldIndex = index;
-    empty.disabled = !summonCard;
+    empty.disabled = !affordable;
     empty.setAttribute("aria-label", `${empty.textContent} ${index + 1}`);
     return empty;
   }));
-  opponentSlot.replaceChildren(opponent ? renderCard(opponent) : element("div", "empty-slot vacant-slot", "Empty slot"));
+  opponentSlot.replaceChildren(...(onlineSnapshot ? onlineOpponentField : [opponent]).map(card =>
+    card ? renderCard(card) : element("div", "empty-slot vacant-slot", "Empty slot")));
   actions.replaceChildren();
 
   if (ended) {
-    title.textContent = playerAlive ? "Victory" : opponent ? "Defeat" : "Draw";
+    title.textContent = onlineSnapshot ? onlineSnapshot.outcome || "Opponent disconnected" :
+      playerAlive ? "Victory" : opponent ? "Defeat" : "Draw";
+    status.textContent = feedback;
+  } else if (!canAct) {
+    title.textContent = onlinePending ? "Waiting for the host" : "Opponent’s turn";
     status.textContent = feedback;
   } else if (summonCard) {
     title.textContent = `Summon ${summonCard.definition.name}`;
-    status.textContent = `Choose an empty slot. Cost: ${summonCard.magnetite} Magnetite.`;
+    status.textContent = `Choose an open slot or replace an active demon at the cost shown. MT means Magnetite.`;
+    actions.append(actionButton("Inspect card", () => openInspector(summonCard)));
     actions.append(actionButton("Cancel", () => {
       clearSelection();
       render();
       hand.querySelector(".card:not(:disabled)")?.focus({ preventScroll: true });
     }));
-    field.querySelector(".empty-slot:not(:disabled)")?.focus({ preventScroll: true });
+    field.querySelector(".empty-slot:not(:disabled), .replace-slot")?.focus({ preventScroll: true });
   } else if (selectedSkill) {
     title.textContent = allTargets ? selectedSkill.name : `Target ${selectedSkill.name}`;
     if (allTargets) {
@@ -642,7 +767,7 @@ function renderDrawPile(deck, label, count) {
 
 hand.addEventListener("pointerdown", beginHandDrag);
 hand.addEventListener("lostpointercapture", event => {
-  if (handDrag?.pointerId === event.pointerId) cancelHandDrag();
+  if (event.target === hand && handDrag?.pointerId === event.pointerId) cancelHandDrag();
 });
 window.addEventListener("pointermove", moveHandDrag);
 window.addEventListener("pointerup", finishHandDrag);
@@ -662,11 +787,36 @@ try {
   if (!Number.isSafeInteger(database.demo.magnetitePerTurn) || database.demo.magnetitePerTurn < 0) {
     throw new Error("Turn Magnetite must be a nonnegative integer.");
   }
-  setupDeckBuilder(database, {
+  definitions = new Map(database.cards.map(card => [card.id, card]));
+  deckMenu = setupDeckBuilder(database, {
     inspect: definition => openInspector({ ...definition, definition }, true),
     play: deck => {
       matchDeck = deck;
       resetDuel();
+    },
+    leaveOnline() {
+      onlineMenu?.leave();
+      onlineSnapshot = null;
+    },
+  });
+  if (!document.querySelector("#online-menu-button").disabled) onlineMenu = setupOnlineMenu({
+    menu: deckMenu, database, definitions, onState: applyOnlineState,
+    onPending(pending) {
+      onlinePending = pending;
+      clearSelection();
+      render();
+    },
+    onRejected(message) {
+      feedback = message;
+      clearSelection();
+      render();
+    },
+    onDisconnected(message) {
+      onlineDisconnected = true;
+      onlinePending = false;
+      feedback = message;
+      clearSelection();
+      render();
     },
   });
   document.querySelector("#startup-status").hidden = true;
@@ -676,6 +826,10 @@ try {
     slot.addEventListener("click", () => openGraveyard(side));
   }
   endTurn.addEventListener("click", () => {
+    if (onlineSnapshot) {
+      onlineMenu.submit({ type: "END_TURN" });
+      return;
+    }
     turn += 1;
     magnetite = database.demo.magnetitePerTurn;
     for (const card of activeCards()) advanceCardTurn(card);

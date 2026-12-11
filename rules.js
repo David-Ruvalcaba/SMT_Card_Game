@@ -2,6 +2,10 @@ const stats = new Set(["hp", "mp", "magnetite"]);
 const targetSides = new Set(["self", "ally", "enemy", "any"]);
 const modifierDurations = new Set(["turn", "nextTurn", "nextAttack"]);
 
+export function summonCost(incoming, outgoing) {
+  return Math.max(0, incoming.magnetite - (outgoing?.definition.magnetite ?? 0));
+}
+
 function integer(value, minimum) {
   return Number.isSafeInteger(value) && value >= minimum;
 }

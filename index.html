@@ -21,7 +21,28 @@
     <section id="main-menu" class="menu-panel" aria-label="Main menu" hidden>
       <button id="build-menu-button" class="menu-choice" type="button">Build Deck</button>
       <button id="play-match" class="menu-choice" type="button">Play Match</button>
+      <button id="online-menu-button" class="menu-choice" type="button" hidden disabled>Online Multiplayer</button>
       <p id="active-deck"></p>
+    </section>
+    <section id="online-menu" class="menu-panel" aria-labelledby="online-title" hidden>
+      <h2 id="online-title">Online Multiplayer</h2>
+      <div id="online-options" class="online-options">
+        <button id="create-private" class="menu-choice" type="button">Create Private Match</button>
+        <form id="join-private">
+          <label for="online-room-id">Room ID</label>
+          <input id="online-room-id" type="text" maxlength="32" required autocapitalize="none" autocomplete="off">
+          <button class="menu-choice" type="submit">Join Private Match</button>
+        </form>
+        <button id="find-online" class="menu-choice" type="button">Find Online Match</button>
+      </div>
+      <p id="online-status" role="status"></p>
+      <div id="online-invite" hidden>
+        <p>Room ID <code id="invite-room-code"></code></p>
+        <label for="invite-link">Invite link</label>
+        <input id="invite-link" type="url" readonly>
+        <button id="copy-invite" class="quiet" type="button">Copy invite</button>
+      </div>
+      <button id="cancel-online" class="quiet" type="button" hidden>Cancel</button>
     </section>
     <section id="build-menu" class="menu-panel" aria-label="Build deck" hidden>
       <h2>Build Deck</h2>
@@ -56,6 +77,7 @@
             <span id="opponent-draw-count" class="draw-count" role="status"></span>
           </div>
         </div>
+        <aside id="hand-card-preview" class="hand-card-preview" aria-label="Selected hand card" aria-live="polite" hidden></aside>
       </section>
       <div class="player-side">
         <div class="player-tools">

@@ -53,6 +53,9 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 }
 .menu-choice:hover { border-color: var(--silver); background: #3b3b3b; }
 #prebuilt-options { display: grid; gap: 10px; }
+.online-options, #join-private, #online-invite { display: grid; gap: 8px; }
+#join-private label, #online-invite label, #online-invite p, #online-status { color: var(--muted); font-size: .85rem; }
+#online-room-id, #invite-link { width: 100%; padding: 7px; border: 1px solid #656565; border-radius: 5px; background: #1c1c1c; color: inherit; }
 #active-deck, #deck-status, #inspector-deck-status { color: var(--muted); font-size: .8rem; }
 #active-deck { margin-top: 3px; }
 .deck-box { display: flex; align-items: center; gap: 7px; }
@@ -132,8 +135,27 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 #deck-list { list-style: none; padding: 0; }
 #deck-list li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .85rem; }
 .board { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-top: 7px; }
-.opponent-side { display: grid; justify-items: center; gap: 5px; }
+.opponent-side { position: relative; display: grid; justify-items: center; gap: 5px; }
 .opponent-side .side-label { margin: 0; }
+.hand-card-preview {
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 5px;
+  width: min(100%, 500px);
+  margin-inline: auto;
+  padding: 9px;
+  border: 1px solid var(--accent, var(--silver));
+  border-radius: 9px;
+  background: linear-gradient(160deg, #343434e8, #111111d9);
+  box-shadow: 0 8px 22px #0008;
+  pointer-events: none;
+}
+.hand-preview-heading, .hand-preview-skills { display: flex; gap: 6px; }
+.hand-preview-heading { align-items: baseline; flex-wrap: wrap; margin-bottom: 6px; }
+.hand-preview-heading h3 { margin: 0; font-size: 1rem; }
+.hand-preview-type { color: var(--silver); font-size: .75rem; }
+.hand-preview-cost { margin-inline-start: auto; color: var(--gold); font-size: .78rem; font-weight: 650; }
+.hand-preview-skills .skill { background: #1313138c; overflow-wrap: anywhere; }
 .enemy-hand { display: flex; gap: 7px; }
 .card-back {
   display: block;
@@ -155,6 +177,8 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
   gap: clamp(5px, 2vw, 13px);
 }
 .enemy-active-row { grid-template-columns: var(--graveyard-width) auto var(--graveyard-width); }
+.online-board .enemy-active-row { grid-template-columns: var(--graveyard-width) minmax(0, calc(4 * var(--card-width) + 18px)) var(--graveyard-width); width: 100%; }
+.online-board .enemy-active { width: auto; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .player-active-row { grid-template-columns: minmax(0, calc(4 * var(--card-width) + 18px)) var(--graveyard-width); }
 .graveyard-slot {
   display: grid;
@@ -186,6 +210,7 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
   align-items: start;
   gap: clamp(6px, 2vw, 16px);
 }
+.hand .slot { -webkit-touch-callout: none; user-select: none; }
 .hand { grid-template-columns: repeat(5, minmax(0, var(--card-width))); }
 .hand-overflow {
   --hand-gap: 6px;
@@ -218,7 +243,7 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .empty-slot:not(:disabled) { color: var(--silver); border-color: var(--silver); background: #3b3b3b; }
 .empty-slot:hover:not(:disabled) { background: #505050; }
 .card[data-drag-index] { cursor: grab; touch-action: pan-x; user-select: none; }
-.card.drag-source { opacity: .42; }
+.drag-source { opacity: .42; }
 .drag-preview {
   position: fixed;
   z-index: 10;
@@ -226,8 +251,20 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
   pointer-events: none;
 }
 .drag-preview .card { border-color: var(--selection-blue); box-shadow: 0 0 16px #499eff99; }
-.drag-destinations .empty-slot { border-color: var(--selection-blue); }
-.drag-destinations .empty-slot.drop-target { background: #223a50; box-shadow: 0 0 0 1px var(--selection-blue); }
+.empty-slot.drop-available, .drop-available > .card, .card.replace-slot, .card.replace-slot:hover {
+  border-color: var(--selection-blue);
+}
+.empty-slot.drop-target, .drop-target > .card { box-shadow: 0 0 0 2px var(--selection-blue), 0 0 16px #499eff99; }
+.replacement-label {
+  position: absolute;
+  inset: auto 3px 3px;
+  padding: 3px;
+  border-radius: 4px;
+  background: #172b40;
+  color: #fff;
+  text-align: center;
+  font-size: clamp(.58rem, 1.6vw, .73rem);
+}
 .vacant-slot { display: grid; place-items: center; }
 .slot { min-width: 0; --accent: var(--silver); }
 .inspect-only { cursor: zoom-in; }
@@ -401,6 +438,8 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
   .enemy-hand .card-back { height: 28px; }
   .player-tools { grid-template-columns: minmax(0, 1fr); gap: 5px; }
   .field, .hand { gap: 4px; }
+  .online-board .enemy-active-row { --graveyard-width: 48px; }
+  .online-board .enemy-active { gap: 3px; }
   .card-description { -webkit-line-clamp: 1; font-size: .58rem; }
   .hand-overflow { --hand-gap: 4px; }
   .hand .cost, .field .cost { padding: 2px 3px; font-size: .65rem; }

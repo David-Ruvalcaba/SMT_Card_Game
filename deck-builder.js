@@ -8,9 +8,9 @@ function searchText(value) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 }
 
-export function setupDeckBuilder(database, { inspect, play }) {
+export function setupDeckBuilder(database, { inspect, play, leaveOnline }) {
   const get = id => document.getElementById(id);
-  const views = ["main-menu", "build-menu", "prebuilt-menu", "library", "board"];
+  const views = ["main-menu", "build-menu", "prebuilt-menu", "library", "online-menu", "board"];
   const prebuilt = {
     starter: { name: "Starter Deck", ids: database.demo.playerDeck },
     rival: { name: "Rival Deck", ids: database.demo.opponentDeck },
@@ -203,6 +203,7 @@ export function setupDeckBuilder(database, { inspect, play }) {
   }
 
   get("build-menu-button").onclick = () => show("build-menu");
+  get("online-menu-button").onclick = () => show("online-menu");
   get("prebuilt-decks").onclick = () => show("prebuilt-menu");
   get("open-library").onclick = () => openLibrary("browse");
   get("custom-deck").onclick = () => openLibrary("custom");
@@ -217,6 +218,7 @@ export function setupDeckBuilder(database, { inspect, play }) {
     play([...matchDeck().ids]);
   };
   get("menu-back").onclick = () => {
+    if (view === "board" || view === "online-menu") leaveOnline();
     show(view === "prebuilt-menu" || view === "library" ? "build-menu" : "main-menu");
   };
   get("prebuilt-options").replaceChildren(...Object.entries(prebuilt).map(([key, deck]) =>
@@ -243,4 +245,5 @@ export function setupDeckBuilder(database, { inspect, play }) {
     get("add-to-deck").disabled = Boolean(limit);
   };
   show("main-menu");
+  return { show, deck: () => [...matchDeck().ids] };
 }
