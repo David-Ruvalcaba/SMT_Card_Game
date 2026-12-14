@@ -1,16 +1,17 @@
-import { isPlayableCard } from "./rules.js";
+import { isPlayableCard, MAX_DECK_SIZE } from "./rules.js";
 
-const MAX_CARDS = 20;
+const MAX_CARDS = MAX_DECK_SIZE;
 const MAX_COPIES = 3;
-const SAVE_KEY = "smt-card-game.deck.v1";
+const SAVE_KEY = "smt-card-game.deck.v2";
+const LEGACY_SAVE_KEY = "smt-card-game.deck.v1";
 
 function searchText(value) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 }
 
-export function setupDeckBuilder(database, { inspect, play, leaveOnline }) {
+export function setupDeckBuilder(database, { inspect, play, leaveOnline, protagonists }) {
   const get = id => document.getElementById(id);
-  const views = ["main-menu", "build-menu", "prebuilt-menu", "library", "online-menu", "board"];
+  const views = ["main-menu", "build-menu", "prebuilt-menu", "library", "protagonist-menu", "online-menu", "board"];
   const prebuilt = {
     starter: { name: "Starter Deck", ids: database.demo.playerDeck },
     rival: { name: "Rival Deck", ids: database.demo.opponentDeck },
@@ -30,7 +31,7 @@ export function setupDeckBuilder(database, { inspect, play, leaveOnline }) {
   let custom = [];
   let selected = null;
   try {
-    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+    const saved = JSON.parse(localStorage.getItem(SAVE_KEY) ?? localStorage.getItem(LEGACY_SAVE_KEY));
     if (Array.isArray(saved?.custom)) {
       for (const id of saved.custom) {
         if (cards.has(id) && !limitFor(id)) custom.push(id);
@@ -73,7 +74,7 @@ export function setupDeckBuilder(database, { inspect, play, leaveOnline }) {
     const full = custom.length === MAX_CARDS;
     const deck = matchDeck();
     get("deck-count").textContent = `${custom.length} / ${MAX_CARDS}`;
-    get("deck-status").textContent = full ? `20 / 20 cards · Next match: ${deck.name}` :
+    get("deck-status").textContent = full ? `${MAX_CARDS} / ${MAX_CARDS} cards · Next match: ${deck.name}` :
       `${custom.length} / ${MAX_CARDS} cards · Complete the deck to use it in a match.`;
     get("use-custom-deck").disabled = !full;
     get("active-deck").textContent = `Selected deck: ${deck.name}`;
@@ -214,9 +215,27 @@ export function setupDeckBuilder(database, { inspect, play, leaveOnline }) {
     get("card-search").focus();
   };
   get("play-match").onclick = () => {
-    show("board");
-    play([...matchDeck().ids]);
+    get("protagonist-deck").textContent = matchDeck().name;
+    show("protagonist-menu");
   };
+  get("protagonist-options").replaceChildren(...protagonists.map(protagonist => {
+    const choice = button("", "protagonist-choice", () => {
+      show("board");
+      play(protagonist, matchDeck().ids);
+    });
+    const portrait = document.createElement("img");
+    portrait.src = protagonist.image;
+    portrait.alt = "";
+    const name = document.createElement("strong");
+    name.textContent = protagonist.name;
+    const stats = document.createElement("span");
+    const generation = document.createElement("span");
+    generation.className = "magnetite-text";
+    generation.textContent = `${protagonist.magnetitePerTurn} Magnetite per turn`;
+    stats.append(`${protagonist.hp} HP · `, generation);
+    choice.append(portrait, name, stats);
+    return choice;
+  }));
   get("menu-back").onclick = () => {
     if (view === "board" || view === "online-menu") leaveOnline();
     show(view === "prebuilt-menu" || view === "library" ? "build-menu" : "main-menu");

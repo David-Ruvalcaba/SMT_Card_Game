@@ -1,4 +1,4 @@
-import { advanceCardTurn, createCard, isPlayableCard, summonCost, useSkill } from "./rules.js";
+import { DuelCard, isPlayableCard, MAX_DECK_SIZE, summonCost, useSkill } from "./rules.js";
 
 export const HAND_SIZE = 5;
 export const FIELD_SIZE = 4;
@@ -13,8 +13,8 @@ export function shuffleDeck(ids) {
 }
 
 export function onlineDeckError(ids, definitions) {
-  if (!Array.isArray(ids) || ids.length < HAND_SIZE || ids.length > 20) {
-    return "An online deck needs 5–20 cards.";
+  if (!Array.isArray(ids) || ids.length < HAND_SIZE || ids.length > MAX_DECK_SIZE) {
+    return `An online deck needs ${HAND_SIZE}–${MAX_DECK_SIZE} cards.`;
   }
   const counts = new Map();
   for (const id of ids) {
@@ -33,7 +33,7 @@ export function createOnlineDuel(definitions, decks, magnetitePerTurn) {
     const problem = onlineDeckError(decks[side], definitions);
     if (problem) throw new Error(problem);
     const deck = shuffleDeck(decks[side]).map((id, index) =>
-      Object.assign(createCard(definitions.get(id), side), { instanceId: `${side}-${index}` }));
+      Object.assign(new DuelCard(definitions.get(id), side), { instanceId: `${side}-${index}` }));
     return [side, {
       deck, hand: deck.splice(0, HAND_SIZE), field: Array(FIELD_SIZE).fill(null),
       graveyard: [], magnetite: side === "host" ? magnetitePerTurn : 0,
@@ -66,7 +66,7 @@ export function createOnlineDuel(definitions, decks, magnetitePerTurn) {
         const replaced = player.field[action.slot];
         const cost = summonCost(card, replaced);
         if (replaced) {
-          replaced.hp = 0;
+          replaced.destroy();
           player.graveyard.push(replaced);
         }
         player.hand.splice(index, 1);
@@ -103,7 +103,7 @@ export function createOnlineDuel(definitions, decks, magnetitePerTurn) {
       case "END_TURN": {
         current = sides.find(key => key !== side);
         turn += 1;
-        for (const card of activeCards()) advanceCardTurn(card);
+        for (const card of activeCards()) card.advanceTurn();
         const next = players[current];
         next.magnetite = magnetitePerTurn;
         if (next.deck.length) next.hand.push(next.deck.shift());

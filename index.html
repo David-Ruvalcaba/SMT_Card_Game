@@ -14,7 +14,7 @@
       <div class="header-actions">
         <button id="menu-back" class="quiet" type="button" hidden>Back</button>
         <button id="reset" class="quiet" type="button" hidden>Reset duel</button>
-        <button id="deck-box" class="quiet deck-box" type="button" hidden><span aria-hidden="true"></span>Deck <strong id="deck-count">0 / 20</strong></button>
+        <button id="deck-box" class="quiet deck-box" type="button" hidden><span aria-hidden="true"></span>Deck <strong id="deck-count"></strong></button>
       </div>
     </header>
     <p id="startup-status" role="status">Loading card catalog…</p>
@@ -23,6 +23,11 @@
       <button id="play-match" class="menu-choice" type="button">Play Match</button>
       <button id="online-menu-button" class="menu-choice" type="button" hidden disabled>Online Multiplayer</button>
       <p id="active-deck"></p>
+    </section>
+    <section id="protagonist-menu" class="menu-panel protagonist-menu" aria-labelledby="protagonist-title" hidden>
+      <h2 id="protagonist-title">Choose your protagonist</h2>
+      <p id="protagonist-deck"></p>
+      <div id="protagonist-options"></div>
     </section>
     <section id="online-menu" class="menu-panel" aria-labelledby="online-title" hidden>
       <h2 id="online-title">Online Multiplayer</h2>
@@ -66,12 +71,15 @@
       </div>
     </section>
     <section id="board" class="board" aria-label="Duel board" hidden>
+      <div id="win-overlay" class="win-overlay" hidden>
+        <strong role="status">WIN</strong>
+      </div>
       <section class="opponent-side" aria-labelledby="opponent-title">
         <h2 id="opponent-title" class="side-label">Opponent’s hand</h2>
         <div id="enemy-hand" class="enemy-hand"></div>
         <div class="enemy-active-row">
           <button id="opponent-graveyard" class="graveyard-slot" type="button" aria-haspopup="dialog"></button>
-          <div id="opponent" class="enemy-active" aria-label="Active opponent demon"></div>
+          <div id="opponent" class="enemy-active" aria-label="Opponent's active field"></div>
           <div id="opponent-deck" class="draw-deck" aria-label="Opponent draw pile">
             <span class="card-back draw-back" aria-hidden="true"></span>
             <span id="opponent-draw-count" class="draw-count" role="status"></span>
@@ -83,7 +91,10 @@
         <div class="player-tools">
           <div class="turn-bar">
             <span id="turn"></span>
-            <span id="budget" role="status"></span>
+            <div class="magnetite-budget">
+              <span id="budget" role="status"></span>
+              <span id="magnetite-change" role="status" aria-atomic="true"></span>
+            </div>
             <button id="end-turn" class="quiet" type="button" disabled>End turn</button>
           </div>
           <section class="controls" aria-labelledby="action-title">
@@ -100,6 +111,7 @@
           </div>
         </section>
         <section class="hand-area" aria-label="Your hand and draw pile">
+          <button id="protagonist-portrait" class="protagonist-portrait" type="button" aria-controls="hand-card-preview" aria-expanded="false" hidden></button>
           <div id="hand" class="hand" aria-label="Your hand"></div>
           <div id="draw-deck" class="draw-deck" aria-label="Draw pile">
             <span class="card-back draw-back" aria-hidden="true"></span>

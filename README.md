@@ -1,6 +1,15 @@
 # SMT_Card_Game
 This is a fan made card game based on and utilizing assets from SMTIV
 
+## Game code
+
+Edit `protagonists.json` to change the solo protagonist roster. Each entry has a name, portrait path, starting HP, Magnetite per turn, and an array of abilities. Abilities use the same attack and support fields as demon skills and spend the protagonist's one ability use per turn. A `self` ability adjusts the protagonist's HP. Other ability targets are active demons.
+
+In solo play, the opponent opens with its starting demon and spends its first Magnetite on summons. After the player ends their first turn, the opponent starts drawing cards and using recovery and attack skills in addition to summoning. On a regular opponent turn that begins with an empty player field, the opponent can also make one direct strike against the protagonist. Reaching zero protagonist HP ends the match in defeat. Clear the opponent's active field to win, even if it still has cards in hand or in its deck.
+
+- `cards.json` defines cards and reusable skills. `DuelCard` in `rules.js` owns each summoned or playable card's mutable match state and behaviors, including damage, turn resets, and modifiers.
+- Keep rules that coordinate multiple cards, such as target validation and skill resolution, in the shared rules module. Keep rendering in `game.js` and convert network snapshots to `DuelCard` instances when loading them into the board.
+
 ## Online multiplayer integration
 
 Online matches reuse the duel board and the summon costs, skills, modifiers, and target rules in `rules.js`. An independent match engine owns two fields, two shuffled decks, and the current turn. The host runs that engine for both players. Each browser renders a private view containing its own hand, both public fields and graveyards, and counts for the hidden zones.
@@ -46,6 +55,6 @@ export const firebaseEmulators = {
 ### Match rules and limitations
 
 - The host takes the first turn. Both players draw five cards and start with four empty active slots. The next player draws one card and receives a fresh Magnetite allowance when the turn passes. A player loses after all their cards are gone from their hand, deck, and field.
-- Online decks need 5–20 cards with complete stats and skills. The existing deck selection and three-copy limit apply. Both players need the same game data version.
+- Online decks need 5–10 cards with complete stats and skills. The existing deck selection and three-copy limit apply. Both players need the same game data version.
 - The host can see both decks and could modify the match. Guests receive only private snapshots for their own view. This is intended for casual play, with no ranked matchmaking, reconnection, or host migration.
 - Waiting rooms time out. Public search skips expired listings and opportunistically removes them. Room and signal cleanup also runs on cancellation and disconnect, and abandoned account leases expire after three minutes. A disconnected match cannot be resumed.

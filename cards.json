@@ -5396,7 +5396,7 @@
           "kind": "support",
           "mpCost": 4,
           "target": {
-            "side": "any",
+            "side": "ally",
             "count": "all"
           },
           "modifiers": [

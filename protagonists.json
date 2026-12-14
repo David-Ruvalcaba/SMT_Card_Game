@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Demi-fiend",
+    "image": "Sprites/Protagonists/Demi-fiend.webp",
+    "hp": 100,
+    "magnetitePerTurn": 5,
+    "abilities": [
+      { "name": "Feral Blow", "kind": "attack", "damage": 20, "target": { "side": "enemy", "count": 1 } },
+      { "name": "Resolve", "kind": "support", "target": { "side": "self", "count": 1 }, "effects": [{ "stat": "hp", "amount": 14 }] }
+    ]
+  },
+  {
+    "name": "Flynn",
+    "image": "Sprites/Protagonists/Flynn.webp",
+    "hp": 85,
+    "magnetitePerTurn": 6,
+    "abilities": [
+      { "name": "Samurai Strike", "kind": "attack", "damage": 15, "target": { "side": "enemy", "count": 1 } },
+      { "name": "Field Medicine", "kind": "support", "target": { "side": "ally", "count": 1 }, "effects": [{ "stat": "hp", "amount": 20 }] }
+    ]
+  },
+  {
+    "name": "Nanashi",
+    "image": "Sprites/Protagonists/Nanashi.webp",
+    "hp": 90,
+    "magnetitePerTurn": 5,
+    "abilities": [
+      { "name": "Hunter's Shot", "kind": "attack", "damage": 17, "target": { "side": "enemy", "count": "all" } },
+      { "name": "Reinforce", "kind": "support", "target": { "side": "ally", "count": "all" }, "modifiers": [{ "stat": "damageDealt", "multiplier": 1.5, "duration": "turn" }] }
+    ]
+  }
+]

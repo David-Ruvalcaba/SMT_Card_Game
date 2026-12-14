@@ -1,11 +1,16 @@
-import { actionsRemaining, advanceCardTurn, createCard, eligibleTargets, isPlayableCard, outgoingDamage, resolveCardSkills, skillAvailable, summonCost, useSkill } from "./rules.js";
+import { DuelCard, eligibleTargets, isPlayableCard, resolveCardSkills, skillAvailable, summonCost, useSkill } from "./rules.js";
 import { setupDeckBuilder } from "./deck-builder.js";
 import { FIELD_SIZE, HAND_SIZE, shuffleDeck } from "./online-duel.js";
 import { setupOnlineMenu } from "./online-menu.js";
+import { SoloOpponent } from "./solo-opponent.js";
+import { Protagonist } from "./protagonist.js";
+import { animateDefeat, animateSkill, animateSummon } from "./duel-motion.js";
 
 const board = document.querySelector("#board");
+const winOverlay = document.querySelector("#win-overlay");
 const hand = document.querySelector("#hand");
 const handCardPreview = document.querySelector("#hand-card-preview");
+const protagonistPortrait = document.querySelector("#protagonist-portrait");
 const drawCount = document.querySelector("#draw-count");
 const drawDeck = document.querySelector("#draw-deck");
 const opponentDeck = document.querySelector("#opponent-deck");
@@ -20,6 +25,7 @@ const reset = document.querySelector("#reset");
 const endTurn = document.querySelector("#end-turn");
 const turnLabel = document.querySelector("#turn");
 const budget = document.querySelector("#budget");
+const magnetiteChange = document.querySelector("#magnetite-change");
 const graveyard = document.querySelector("#graveyard");
 const graveyardTitle = document.querySelector("#graveyard-title");
 const graveyardSlots = {
@@ -36,18 +42,29 @@ const inspectorState = document.querySelector("#inspector-state");
 const inspectorStats = document.querySelector("#inspector-stats");
 const inspectorSkills = document.querySelector("#inspector-skills");
 const labels = { hp: "HP", mp: "MP", magnetite: "Magnetite" };
+const cardNodes = new WeakMap();
+let actionSequence;
+let opponentActing = false;
+
+function cancelActionSequence() {
+  actionSequence?.abort();
+  actionSequence = null;
+  opponentActing = false;
+}
 
 let database;
-let matchDeck;
+let protagonist;
 let drawPile;
 let playerHand;
 let opponentHand;
 let opponentDrawPile;
 let playerField;
-let opponent;
+let opponentField;
+const soloOpponent = new SoloOpponent();
 let destroyedCards;
 let turn;
 let magnetite;
+let magnetiteChangeTimer;
 let summonCard;
 let previewCard;
 let actor;
@@ -66,6 +83,9 @@ let onlinePending = false;
 let onlineDisconnected = false;
 
 function resetDuel() {
+  cancelActionSequence();
+  protagonist = new Protagonist(protagonist.definition, protagonist.deck);
+  const matchDeck = protagonist.deck;
   if (matchDeck.length < HAND_SIZE || database.demo.opponentDeck.length < HAND_SIZE) {
     throw new Error("Each demo deck needs at least five cards.");
   }
@@ -80,21 +100,25 @@ function resetDuel() {
       const { hp, mp, magnetite } = definition;
       return { definition, side, hp, mp, magnetite };
     }
-    return createCard(definition, side);
+    return new DuelCard(definition, side);
   };
   drawPile = shuffleDeck(matchDeck).map(id => deal(id, "player"));
   playerHand = drawPile.splice(0, HAND_SIZE);
-  opponentDrawPile = shuffleDeck(database.demo.opponentDeck);
-  opponentHand = opponentDrawPile.splice(0, HAND_SIZE).map(id => deal(id, "opponent"));
+  opponentDrawPile = shuffleDeck(database.demo.opponentDeck).map(id => deal(id, "opponent"));
+  opponentHand = opponentDrawPile.splice(0, HAND_SIZE);
   playerField = Array(FIELD_SIZE).fill(null);
-  opponent = deal(database.demo.opponentActive, "opponent");
+  opponentField = Array(FIELD_SIZE).fill(null);
+  opponentField[0] = deal(database.demo.opponentActive, "opponent");
+  const openingSummons = [...soloOpponent.summon(opponentHand, opponentField, database.demo.magnetitePerTurn)];
   destroyedCards = { player: [], opponent: [] };
   if (inspector.open) inspector.close();
   if (graveyard.open) graveyard.close();
   turn = 1;
-  magnetite = database.demo.magnetitePerTurn;
+  magnetite = protagonist.advanceTurn();
+  showMagnetiteChange(magnetite, true);
   clearSelection();
-  feedback = "";
+  const openingNames = [opponentField[0], ...openingSummons].map(demon => demon.definition.name);
+  feedback = `The opponent opened with ${openingNames.join(", ")}. Your turn.`;
   renderEnemyHand();
   render();
   hand.scrollLeft = 0;
@@ -108,13 +132,12 @@ function renderEnemyHand() {
 }
 
 function applyOnlineState(state) {
+  const previous = onlineSnapshot;
   const opening = !onlineSnapshot;
   onlineSnapshot = state;
   onlinePending = false;
   onlineDisconnected = false;
-  const hydrate = (cards, side) => cards.map(card => card && ({
-    ...card, side, definition: definitions.get(card.id),
-  }));
+  const hydrate = (cards, side) => cards.map(card => card && new DuelCard(definitions.get(card.id), side, card));
   playerHand = hydrate(state.yours.hand, "player");
   playerField = hydrate(state.yours.field, "player");
   onlineOpponentField = hydrate(state.opponent.field, "opponent");
@@ -127,6 +150,14 @@ function applyOnlineState(state) {
   };
   turn = state.turn;
   magnetite = state.yours.magnetite;
+  if (state.canAct && (opening || state.turn !== previous.turn)) {
+    showMagnetiteChange(magnetite - (previous?.yours.magnetite ?? 0), true);
+  } else if (state.canAct && state.yours.handCount < previous.yours.handCount) {
+    showMagnetiteChange(previous.yours.magnetite - magnetite, false);
+  } else if (opening) {
+    clearTimeout(magnetiteChangeTimer);
+    magnetiteChange.textContent = "";
+  }
   feedback = state.notice;
   clearSelection();
   board.classList.add("online-board");
@@ -234,7 +265,7 @@ function openInspector(card, library = false) {
   inspectorArt.src = definition.image;
   inspectorArt.alt = `${definition.name} portrait`;
   inspectorState.textContent = library ? "Card Library" : card.hp === 0 ? "In graveyard" :
-    playerHand.includes(card) ? "In hand" : `Active · ${actionsRemaining(card)} actions left`;
+    playerHand.includes(card) ? "In hand" : `Active · ${card.actionsRemaining} actions left`;
   document.querySelector("#inspector-description-section").hidden = !definition.description;
   document.querySelector("#inspector-description").textContent = definition.description ?? "";
   const loreSource = database.referenceSources?.demonLore?.[definition.id];
@@ -266,6 +297,7 @@ function openInspector(card, library = false) {
 function cardView(card, canTarget, onClick, showCost = false) {
   const { definition, side } = card;
   const slot = element("div", `slot ${side}`);
+  cardNodes.set(card, slot);
   applyFamilyColor(slot, card);
   const button = element("button", "card");
   button.type = "button";
@@ -274,7 +306,7 @@ function cardView(card, canTarget, onClick, showCost = false) {
   button.classList.toggle("selected", targets.includes(card));
   button.classList.toggle("acting", card === actor || card === previewCard);
   button.classList.toggle("destroyed", card.hp === 0);
-  const remaining = showCost ? 0 : actionsRemaining(card);
+  const remaining = showCost ? 0 : card.actionsRemaining;
   const exhausted = !showCost && remaining === 0;
   button.classList.toggle("exhausted", exhausted);
   button.dataset.side = side;
@@ -302,9 +334,9 @@ function cardView(card, canTarget, onClick, showCost = false) {
   const identity = element("span", "identity");
   identity.append(element("span", "type", definition.type), element("span", "name", definition.name));
   if (showCost) {
-    const cost = element("span", "cost");
-    cost.append(element("span", "cost-value", card.magnetite == null ? "—" : String(card.magnetite)),
-      element("span", "cost-label", "Magnetite"));
+    const cost = element("span", "cost", card.magnetite == null ? "—" : String(card.magnetite));
+    cost.setAttribute("role", "img");
+    cost.setAttribute("aria-label", card.magnetite == null ? "Magnetite cost pending" : `${card.magnetite} Magnetite`);
     portrait.append(cost);
   }
   heading.append(identity);
@@ -313,9 +345,6 @@ function cardView(card, canTarget, onClick, showCost = false) {
     face.append(statMeter(card, "hp"), statMeter(card, "mp"));
   } else {
     face.append(element("span", "skill-effect", "Stats pending"));
-  }
-  if (definition.description) {
-    face.append(element("span", "card-description", definition.description));
   }
   button.append(portrait, face);
   if (!showCost) {
@@ -383,20 +412,28 @@ function modifierText({ stat, multiplier, amount, duration, pending }) {
   return `${multiplier}× damage ${direction} ${timing}`;
 }
 
-function skillSummary(skill, card) {
+function skillSummary(skill, card, showMp = true) {
   const effect = element("span", "skill-effect", effectText(skill));
+  highlightMagnetite(effect);
   if (card && skill.kind === "attack") {
-    const damage = Math.round(outgoingDamage(card, skill));
+    const damage = Math.round(card.outgoingDamage(skill));
     if (damage !== skill.damage) {
       effect.replaceChildren(`(${skill.damage}) `, element("strong", damage > skill.damage ? "buffed-damage" : "", String(damage)),
         ` HP damage · ${targetText(skill.target)}`);
     }
   }
   return [
-    element("span", "skill-meta", `${skill.kind} · ${skill.mpCost} MP`),
+    element("span", "skill-meta", showMp ? `${skill.kind} · ${skill.mpCost} MP` : skill.kind),
     element("strong", "skill-name", skill.name),
     effect,
   ];
+}
+
+function highlightMagnetite(node) {
+  const text = node.textContent;
+  if (!text.includes("Magnetite")) return;
+  const parts = text.split(/([+−-]?\d+ Magnetite|Magnetite)/g);
+  node.replaceChildren(...parts.map((part, index) => index % 2 ? element("span", "magnetite-text", part) : part));
 }
 
 function chooseTarget(card) {
@@ -412,14 +449,21 @@ function chooseTarget(card) {
   }
 }
 
-function resolveSkill(chosenTargets) {
+async function resolveSkill(chosenTargets) {
   const used = selectedSkill;
   if (onlineSnapshot) {
     onlineMenu.submit({ type: "USE_SKILL", card: actor.instanceId, skill: actor.definition.skills.indexOf(used),
       targets: chosenTargets.map(card => card.instanceId) });
     return;
   }
-  const results = useSkill(actor, used, chosenTargets, activeCards());
+  if (actionSequence) return;
+  const controller = new AbortController();
+  actionSequence = controller;
+  const acting = actor;
+  const cards = activeCards();
+  const results = actor instanceof Protagonist
+    ? actor.useAbility(used, chosenTargets, cards)
+    : useSkill(actor, used, chosenTargets, cards);
   const descriptions = results.map(({ card: target, changes }) => {
     const delta = changes.filter(change => change.amount).map(({ stat, amount }) =>
       `${amount > 0 ? "+" : "−"}${Math.abs(amount)} ${labels[stat]}`).join(", ");
@@ -427,27 +471,44 @@ function resolveSkill(chosenTargets) {
     return [target.definition.name, result, target.hp === 0 ? "(destroyed)" : ""].filter(Boolean).join(" ");
   });
   feedback = `${actor.definition.name} used ${used.name}. ${descriptions.join(" · ")}.`;
-  moveDestroyedCards();
   clearSelection();
+  await playSkillMotion(acting, used.kind, results, controller.signal);
+  if (controller.signal.aborted) return;
+  actionSequence = null;
   render();
   (field.querySelector('.card:not(:disabled)') || (endTurn.disabled ? graveyardSlots.opponent : endTurn))
     .focus({ preventScroll: true });
 }
 
+function cardNode(card) {
+  return card instanceof Protagonist ? protagonistPortrait : cardNodes.get(card);
+}
+
+async function playSkillMotion(acting, kind, results, signal) {
+  render();
+  await animateSkill(acting, kind, results, cardNode, signal);
+  if (signal.aborted) return;
+  const defeated = results.map(result => result.card).filter(card => card.hp === 0 && !(card instanceof Protagonist));
+  await Promise.all(defeated.map(card => animateDefeat(cardNode(card), graveyardSlots[card.side], signal)));
+  if (!signal.aborted) moveDestroyedCards();
+}
+
 function activeCards() {
-  return [...playerField, ...(onlineSnapshot ? onlineOpponentField : [opponent])].filter(Boolean);
+  return [...playerField, ...(onlineSnapshot ? onlineOpponentField : opponentField)].filter(Boolean);
 }
 
 function moveDestroyedCards() {
-  playerField = playerField.map(card => {
-    if (card?.hp !== 0) return card;
-    destroyedCards.player.push(card);
-    return null;
-  });
-  if (opponent?.hp === 0) {
-    destroyedCards.opponent.push(opponent);
-    opponent = null;
+  for (const [side, cards] of [["player", playerField], ["opponent", opponentField]]) {
+    cards.forEach((card, index) => {
+      if (card?.hp !== 0) return;
+      destroyedCards[side].push(card);
+      cards[index] = null;
+    });
   }
+}
+
+function opponentHasActiveDemons() {
+  return opponentField.some(card => card?.hp > 0);
 }
 
 function renderGraveyardSlot(side) {
@@ -493,7 +554,30 @@ function openGraveyard(side) {
   graveyard.showModal();
 }
 
-function renderHandCardPreview() {
+function renderHandCardPreview(cards) {
+  if (actor instanceof Protagonist && !selectedSkill) {
+    const { definition } = actor;
+    const heading = element("header", "hand-preview-heading");
+    heading.append(element("h3", "", definition.name),
+      element("span", "hand-preview-status", actor.canUseAbility ? "1 ability available" : "Ability used"));
+    const skills = element("div", "hand-preview-skills");
+    for (const ability of definition.abilities) {
+      const button = actionButton("", () => {
+        selectedSkill = ability;
+        if (ability.target.side === "self") resolveSkill([actor]);
+        else render();
+      }, "skill");
+      button.disabled = !actor.abilityAvailable(ability, cards);
+      button.append(...skillSummary(ability, null, false));
+      skills.append(button);
+    }
+    handCardPreview.classList.add("ability-preview");
+    handCardPreview.style.removeProperty("--accent");
+    handCardPreview.replaceChildren(heading, skills);
+    handCardPreview.hidden = false;
+    return;
+  }
+  handCardPreview.classList.remove("ability-preview");
   handCardPreview.hidden = !previewCard;
   if (!previewCard) {
     handCardPreview.replaceChildren();
@@ -539,14 +623,15 @@ function selectSummon(card, canAct) {
 }
 
 function canSummon(card, index) {
-  return card && (onlineSnapshot ? onlineCanAct() : opponent) && !selectedSkill && playerHand.includes(card) &&
+  return card && !actionSequence && (onlineSnapshot ? onlineCanAct() : opponentHasActiveDemons() && !protagonist.defeated) &&
+    !selectedSkill && playerHand.includes(card) &&
     isPlayableCard(card.definition) && (index === undefined
       ? playerField.some(active => summonCost(card, active) <= magnetite)
       : Number.isInteger(index) && index >= 0 && index < playerField.length &&
         summonCost(card, playerField[index]) <= magnetite);
 }
 
-function summonTo(index, card = summonCard) {
+async function summonTo(index, card = summonCard, origin = cardNode(card)?.getBoundingClientRect()) {
   if (!canSummon(card, index)) return;
   if (onlineSnapshot) {
     onlineMenu.submit({ type: "PLAY_CARD", card: card.instanceId, slot: index });
@@ -554,16 +639,42 @@ function summonTo(index, card = summonCard) {
   }
   const replaced = playerField[index];
   const cost = summonCost(card, replaced);
+  const controller = new AbortController();
+  actionSequence = controller;
+  const { signal } = controller;
+  let departing;
   if (replaced) {
-    replaced.hp = 0;
+    const oldSlot = cardNode(replaced);
+    if (oldSlot && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const rect = oldSlot.getBoundingClientRect();
+      departing = oldSlot.cloneNode(true);
+      departing.classList.add("departing-card");
+      departing.inert = true;
+      departing.setAttribute("aria-hidden", "true");
+      Object.assign(departing.style, { left: `${rect.left}px`, top: `${rect.top}px`, width: `${rect.width}px` });
+      document.body.append(departing);
+    }
+    replaced.destroy();
     destroyedCards.player.push(replaced);
   }
   playerField[index] = card;
   playerHand = playerHand.filter(entry => entry !== card);
   magnetite -= cost;
+  showMagnetiteChange(cost, false);
   feedback = replaced ? `${card.definition.name} replaced ${replaced.definition.name} for ${cost} Magnetite.` :
     `${card.definition.name} summoned for ${cost} Magnetite.`;
   clearSelection();
+  render();
+  try {
+    await Promise.all([
+      animateSummon(cardNode(card), origin, signal),
+      animateDefeat(departing, graveyardSlots.player, signal),
+    ]);
+  } finally {
+    departing?.remove();
+  }
+  if (signal.aborted) return;
+  actionSequence = null;
   render();
   field.children[index].querySelector(".card")?.focus({ preventScroll: true });
 }
@@ -634,7 +745,9 @@ function finishHandDrag(event) {
   if (!preview && !held) return;
   suppressDragClick = true;
   setTimeout(() => { suppressDragClick = false; }, 0);
-  if (target) summonTo(Number(target.dataset.fieldIndex), card);
+  if (target) summonTo(Number(target.dataset.fieldIndex), card, {
+    left: event.clientX, top: event.clientY, width: 0, height: 0,
+  });
 }
 
 function onlineCanAct() {
@@ -645,16 +758,25 @@ function render() {
   cancelCardClick();
   cancelHandDrag();
   const cards = activeCards();
-  const playerAlive = drawPile.length > 0 || playerHand.length > 0 || playerField.some(Boolean);
-  const ended = onlineSnapshot ? Boolean(onlineSnapshot.outcome || onlineDisconnected) : !playerAlive || !opponent;
-  const canAct = !ended && (!onlineSnapshot || onlineCanAct());
-  const eligible = selectedSkill && canAct ? eligibleTargets(actor, selectedSkill, cards) : [];
+  const playerAlive = onlineSnapshot || !protagonist.defeated;
+  const ended = onlineSnapshot ? Boolean(onlineSnapshot.outcome || onlineDisconnected) :
+    !actionSequence && (!playerAlive || !opponentHasActiveDemons());
+  const outcome = ended
+    ? (onlineSnapshot ? onlineSnapshot.outcome || "Opponent disconnected" : playerAlive ? "Victory" : "Defeat")
+    : null;
+  winOverlay.hidden = outcome !== "Victory";
+  const canAct = !ended && !actionSequence && (!onlineSnapshot || onlineCanAct());
+  const usingAbility = actor instanceof Protagonist;
+  const eligible = selectedSkill && canAct
+    ? (usingAbility ? actor.targetsFor(selectedSkill, cards) : eligibleTargets(actor, selectedSkill, cards))
+    : [];
   const allTargets = selectedSkill?.target.count === "all";
   const renderCard = card => {
     const canTarget = canAct && !allTargets && eligible.includes(card);
     const onClick = canTarget ? () => chooseTarget(card) : null;
-    if (!selectedSkill && canAct && card.side === "player" && !summonCard && actionsRemaining(card) > 0) {
+    if (!selectedSkill && canAct && card.side === "player" && !summonCard && card.actionsRemaining > 0) {
       return cardView(card, false, () => {
+        clearSelection();
         actor = card;
         render();
       });
@@ -662,22 +784,35 @@ function render() {
     return cardView(card, canTarget, onClick);
   };
   turnLabel.textContent = `Turn ${turn}`;
-  budget.textContent = `${magnetite} / ${database.demo.magnetitePerTurn} Magnetite`;
+  const generation = onlineSnapshot ? database.demo.magnetitePerTurn : protagonist.definition.magnetitePerTurn;
+  budget.textContent = `${magnetite} / ${generation} Magnetite`;
   endTurn.disabled = !canAct;
+  protagonistPortrait.hidden = Boolean(onlineSnapshot);
+  if (!onlineSnapshot) {
+    const { definition, hp } = protagonist;
+    const portrait = element("img");
+    portrait.src = definition.image;
+    portrait.alt = "";
+    protagonistPortrait.replaceChildren(portrait, element("strong", "", definition.name),
+      element("span", "protagonist-hp", `${hp} / ${definition.hp} HP`));
+    protagonistPortrait.disabled = !canAct;
+    protagonistPortrait.setAttribute("aria-expanded", String(usingAbility && !selectedSkill));
+    protagonistPortrait.setAttribute("aria-label", `${definition.name}, ${hp} of ${definition.hp} HP. Abilities`);
+  }
   renderGraveyardSlot("player");
   renderGraveyardSlot("opponent");
   renderDrawPile(drawDeck, drawCount, drawPile.length);
   renderDrawPile(opponentDeck, opponentDrawCount, opponentDrawPile.length);
   hand.classList.toggle("hand-overflow", playerHand.length > HAND_SIZE);
   hand.replaceChildren(...playerHand.map((card, index) => {
-    const slot = cardView(card, false, () => selectSummon(card, canAct), true);
+    const slot = cardView(card, false, actionSequence ? null : () => selectSummon(card, canAct), true);
     slot.dataset.handIndex = index;
     if (canAct && canSummon(card)) {
       slot.querySelector(".card").dataset.dragIndex = index;
     }
     return slot;
   }));
-  renderHandCardPreview();
+  renderHandCardPreview(cards);
   field.replaceChildren(...playerField.map((card, index) => {
     const affordable = canAct && canSummon(summonCard, index);
     if (card) {
@@ -685,34 +820,33 @@ function render() {
       slot.dataset.fieldIndex = index;
       if (affordable) {
         const button = slot.querySelector(".card");
-        const label = `Replace · ${summonCost(summonCard, card)} MT`;
         button.classList.add("replace-slot");
-        button.append(element("span", "replacement-label", label));
         button.setAttribute("aria-label", `Replace ${card.definition.name} for ${summonCost(summonCard, card)} Magnetite`);
       }
       return slot;
     }
-    const empty = actionButton(affordable ? `Summon · ${summonCost(summonCard)} MT` : "Empty slot",
-      () => summonTo(index), "empty-slot");
+    const empty = actionButton("", () => summonTo(index), affordable ? "empty-slot summon-slot" : "empty-slot");
     empty.dataset.fieldIndex = index;
     empty.disabled = !affordable;
-    empty.setAttribute("aria-label", `${empty.textContent} ${index + 1}`);
+    empty.setAttribute("aria-label", affordable
+      ? `Summon to slot ${index + 1} for ${summonCost(summonCard)} Magnetite`
+      : `Empty slot ${index + 1}`);
     return empty;
   }));
-  opponentSlot.replaceChildren(...(onlineSnapshot ? onlineOpponentField : [opponent]).map(card =>
-    card ? renderCard(card) : element("div", "empty-slot vacant-slot", "Empty slot")));
+  opponentSlot.replaceChildren(...(onlineSnapshot ? onlineOpponentField : opponentField).map(card =>
+    card ? renderCard(card) : element("div", "empty-slot")));
   actions.replaceChildren();
 
   if (ended) {
-    title.textContent = onlineSnapshot ? onlineSnapshot.outcome || "Opponent disconnected" :
-      playerAlive ? "Victory" : opponent ? "Defeat" : "Draw";
+    title.textContent = outcome;
     status.textContent = feedback;
   } else if (!canAct) {
-    title.textContent = onlinePending ? "Waiting for the host" : "Opponent’s turn";
+    title.textContent = opponentActing || onlineSnapshot
+      ? (onlinePending ? "Waiting for the host" : "Opponent’s turn") : "Resolving move";
     status.textContent = feedback;
   } else if (summonCard) {
     title.textContent = `Summon ${summonCard.definition.name}`;
-    status.textContent = `Choose an open slot or replace an active demon at the cost shown. MT means Magnetite.`;
+    status.textContent = "";
     actions.append(actionButton("Inspect card", () => openInspector(summonCard)));
     actions.append(actionButton("Cancel", () => {
       clearSelection();
@@ -724,20 +858,24 @@ function render() {
     title.textContent = allTargets ? selectedSkill.name : `Target ${selectedSkill.name}`;
     if (allTargets) {
       status.textContent = effectText(selectedSkill);
-      actions.append(actionButton("Use skill", () => resolveSkill(eligible)));
+      actions.append(actionButton(usingAbility ? "Use ability" : "Use skill", () => resolveSkill(eligible)));
     } else {
       const remaining = selectedSkill.target.count - targets.length;
       status.textContent = `Select ${remaining} highlighted card${remaining === 1 ? "" : "s"}.`;
     }
-    actions.append(actionButton("Back to skills", () => {
+    actions.append(actionButton(usingAbility ? "Back to abilities" : "Back to skills", () => {
       selectedSkill = null;
       targets = [];
       render();
+      if (usingAbility) (handCardPreview.querySelector("button:not(:disabled)") || protagonistPortrait).focus();
     }));
     (allTargets ? actions.firstElementChild : board.querySelector(".targetable"))?.focus({ preventScroll: true });
+  } else if (usingAbility) {
+    title.textContent = "Protagonist abilities";
+    status.textContent = "";
   } else if (actor) {
     title.textContent = "Choose a skill";
-    const remaining = actionsRemaining(actor);
+    const remaining = actor.actionsRemaining;
     status.textContent = `${actor.definition.name} · ${actor.mp} MP · ${remaining} action${remaining === 1 ? "" : "s"} left.`;
     for (const skill of actor.definition.skills) {
       const button = actionButton("", () => {
@@ -758,11 +896,19 @@ function render() {
     title.textContent = "Choose your move";
     status.textContent = feedback || "Select a card in your hand to summon it, or select an active demon to use a skill.";
   }
+  highlightMagnetite(status);
 }
 
 function renderDrawPile(deck, label, count) {
   label.textContent = `${count} ${count === 1 ? "card" : "cards"}`;
   deck.classList.toggle("deck-empty", count === 0);
+}
+
+function showMagnetiteChange(amount, gained) {
+  clearTimeout(magnetiteChangeTimer);
+  magnetiteChange.classList.toggle("magnetite-spent", !gained);
+  magnetiteChange.textContent = `${gained ? "+" : "−"}${amount}`;
+  magnetiteChangeTimer = setTimeout(() => { magnetiteChange.textContent = ""; }, 2800);
 }
 
 hand.addEventListener("pointerdown", beginHandDrag);
@@ -780,9 +926,12 @@ window.addEventListener("click", event => {
 }, true);
 
 try {
-  const response = await fetch("./cards.json");
+  const [response, protagonistResponse] = await Promise.all([fetch("./cards.json"), fetch("./protagonists.json")]);
   if (!response.ok) throw new Error(`Card database returned HTTP ${response.status}.`);
+  if (!protagonistResponse.ok) throw new Error(`Protagonist database returned HTTP ${protagonistResponse.status}.`);
   database = await response.json();
+  const protagonists = (await protagonistResponse.json()).map(Protagonist.parseDefinition);
+  if (!protagonists.length) throw new Error("Add at least one protagonist to start a match.");
   database.cards = database.cards.map(card => resolveCardSkills(card, database.skillTemplates ?? {}));
   if (!Number.isSafeInteger(database.demo.magnetitePerTurn) || database.demo.magnetitePerTurn < 0) {
     throw new Error("Turn Magnetite must be a nonnegative integer.");
@@ -790,11 +939,13 @@ try {
   definitions = new Map(database.cards.map(card => [card.id, card]));
   deckMenu = setupDeckBuilder(database, {
     inspect: definition => openInspector({ ...definition, definition }, true),
-    play: deck => {
-      matchDeck = deck;
+    protagonists,
+    play: (definition, deck) => {
+      protagonist = new Protagonist(definition, deck);
       resetDuel();
     },
     leaveOnline() {
+      cancelActionSequence();
       onlineMenu?.leave();
       onlineSnapshot = null;
     },
@@ -822,22 +973,64 @@ try {
   document.querySelector("#startup-status").hidden = true;
   reset.disabled = false;
   reset.addEventListener("click", resetDuel);
+  protagonistPortrait.addEventListener("click", () => {
+    const wasOpen = actor === protagonist && !selectedSkill;
+    clearSelection();
+    if (!wasOpen) actor = protagonist;
+    render();
+    if (!wasOpen) handCardPreview.querySelector("button:not(:disabled)")?.focus();
+  });
   for (const [side, slot] of Object.entries(graveyardSlots)) {
     slot.addEventListener("click", () => openGraveyard(side));
   }
-  endTurn.addEventListener("click", () => {
+  endTurn.addEventListener("click", async () => {
     if (onlineSnapshot) {
       onlineMenu.submit({ type: "END_TURN" });
       return;
     }
-    turn += 1;
-    magnetite = database.demo.magnetitePerTurn;
-    for (const card of activeCards()) advanceCardTurn(card);
+    if (actionSequence || protagonist.defeated || !opponentHasActiveDemons()) return;
+    const controller = new AbortController();
+    actionSequence = controller;
+    opponentActing = true;
+    const { signal } = controller;
+    const enemyDraw = opponentDrawPile.shift();
+    if (enemyDraw) opponentHand.push(enemyDraw);
     clearSelection();
+    const moves = [];
+    for (const move of soloOpponent.takeTurn({
+      hand: opponentHand, field: opponentField, playerField, protagonist,
+      magnetite: database.demo.magnetitePerTurn,
+    })) {
+      moves.push(move.message);
+      feedback = move.message;
+      renderEnemyHand();
+      if (move.summoned) {
+        render();
+        await animateSummon(cardNode(move.summoned), enemyHand.getBoundingClientRect(), signal);
+      } else {
+        await playSkillMotion(move.actor, move.kind, move.results, signal);
+      }
+      if (signal.aborted) return;
+    }
+    const opponentMove = moves.length ? moves.join(" ") : "Opponent passed.";
+    renderEnemyHand();
+    actionSequence = null;
+    opponentActing = false;
+    if (protagonist.defeated) {
+      feedback = opponentMove;
+      render();
+      return;
+    }
+    turn += 1;
+    const previousMagnetite = magnetite;
+    magnetite = protagonist.advanceTurn();
+    showMagnetiteChange(magnetite - previousMagnetite, true);
+    for (const card of playerField.filter(Boolean)) card.advanceTurn();
     const drawn = drawPile.shift();
     if (drawn) playerHand.push(drawn);
     feedback = drawn ? `Drew ${drawn.definition.name}. Magnetite and skills refreshed.` :
       "Deck empty. Magnetite and skills refreshed.";
+    feedback = `${opponentMove} ${feedback}`;
     render();
     if (drawn && hand.classList.contains("hand-overflow")) hand.scrollLeft = hand.scrollWidth;
   });
