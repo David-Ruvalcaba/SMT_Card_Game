@@ -1,4 +1,4 @@
-import { DuelCard, eligibleTargets, isPlayableCard, resolveCardSkills, skillAvailable, summonCost, useSkill } from "./rules.js";
+import { BASIC_ATTACK, DuelCard, basicAttackRange, demonActions, eligibleTargets, isPlayableCard, resolveCardSkills, skillAvailable, summonCost, useSkill } from "./rules.js";
 import { setupDeckBuilder } from "./deck-builder.js";
 import { FIELD_SIZE, HAND_SIZE, shuffleDeck } from "./online-duel.js";
 import { setupOnlineMenu } from "./online-menu.js";
@@ -7,6 +7,37 @@ import { Protagonist } from "./protagonist.js";
 import { animateDefeat, animateSkill, animateSummon } from "./duel-motion.js";
 
 const board = document.querySelector("#board");
+const musicToggle = document.querySelector("#music-toggle");
+const battleMusic = new Audio();
+battleMusic.volume = 0.35;
+battleMusic.loop = true;
+let musicTracks = [];
+
+function playBattleMusic() {
+  if (!battleMusic.getAttribute("src") || musicToggle.getAttribute("aria-pressed") !== "true") return;
+  battleMusic.play().catch(error => {
+    if (error.name !== "AbortError") musicToggle.setAttribute("aria-pressed", "false");
+  });
+}
+
+function stopBattleMusic() {
+  battleMusic.pause();
+  musicToggle.hidden = true;
+}
+
+musicToggle.addEventListener("click", () => {
+  const enabled = musicToggle.getAttribute("aria-pressed") !== "true";
+  musicToggle.setAttribute("aria-pressed", String(enabled));
+  if (enabled) playBattleMusic();
+  else battleMusic.pause();
+});
+
+const musicPlaylistReady = fetch("./music/playlist.json").then(response => response.ok ? response.json() : []).then(files => {
+  if (!Array.isArray(files)) return;
+  musicTracks = files.filter(file => typeof file === "string" && file.toLowerCase().endsWith(".mp3"))
+    .map(file => `./music/${encodeURIComponent(file)}`);
+  if (musicTracks.length) musicToggle.setAttribute("aria-pressed", "true");
+}).catch(() => {});
 const winOverlay = document.querySelector("#win-overlay");
 const hand = document.querySelector("#hand");
 const handCardPreview = document.querySelector("#hand-card-preview");
@@ -84,6 +115,11 @@ let onlineDisconnected = false;
 
 function resetDuel() {
   cancelActionSequence();
+  if (musicTracks.length) {
+    battleMusic.src = musicTracks[Math.floor(Math.random() * musicTracks.length)];
+    musicToggle.hidden = false;
+    playBattleMusic();
+  }
   protagonist = new Protagonist(protagonist.definition, protagonist.deck);
   const matchDeck = protagonist.deck;
   if (matchDeck.length < HAND_SIZE || database.demo.opponentDeck.length < HAND_SIZE) {
@@ -243,6 +279,7 @@ function bindInspection(node, card, onClick) {
     node.tabIndex = 0;
     node.setAttribute("role", "button");
     node.setAttribute("aria-label", `Inspect ${card.definition.name}`);
+    if (card.side === "opponent") node.addEventListener("click", inspect);
     return;
   }
   node.addEventListener("click", event => {
@@ -291,6 +328,10 @@ function openInspector(card, library = false) {
   if (!inspectorSkills.childElementCount) {
     inspectorSkills.append(element("p", "skill-effect", "Skills pending."));
   }
+  const basicAttack = element("div", "inspector-skill");
+  basicAttack.append(element("strong", "skill-name", "Basic Attack"),
+    element("span", "skill-effect", basicAttackText(definition)));
+  inspectorSkills.append(basicAttack);
   if (!inspector.open) inspector.showModal();
 }
 
@@ -402,6 +443,11 @@ function effectText(skill) {
   return `${[...statEffects, ...modifiers].join(", ")} · ${target}`;
 }
 
+function basicAttackText(definition) {
+  const { min, max } = basicAttackRange(definition);
+  return `${min === max ? min : `${min}–${max}`} HP damage`;
+}
+
 function modifierText({ stat, multiplier, amount, duration, pending }) {
   const timing = duration === "nextAttack" ? "on next attack" :
     duration === "nextTurn" && pending !== false ? "next turn" : "this turn";
@@ -452,7 +498,7 @@ function chooseTarget(card) {
 async function resolveSkill(chosenTargets) {
   const used = selectedSkill;
   if (onlineSnapshot) {
-    onlineMenu.submit({ type: "USE_SKILL", card: actor.instanceId, skill: actor.definition.skills.indexOf(used),
+    onlineMenu.submit({ type: "USE_SKILL", card: actor.instanceId, skill: used === BASIC_ATTACK ? "basicAttack" : actor.definition.skills.indexOf(used),
       targets: chosenTargets.map(card => card.instanceId) });
     return;
   }
@@ -633,12 +679,16 @@ function canSummon(card, index) {
 
 async function summonTo(index, card = summonCard, origin = cardNode(card)?.getBoundingClientRect()) {
   if (!canSummon(card, index)) return;
+  const replaced = playerField[index];
+  const cost = summonCost(card, replaced);
+  if (replaced && !window.confirm(
+    `Replace ${replaced.definition.name} with ${card.definition.name} for ${cost} Magnetite? ` +
+    `${replaced.definition.name} will go to your graveyard.`,
+  )) return;
   if (onlineSnapshot) {
     onlineMenu.submit({ type: "PLAY_CARD", card: card.instanceId, slot: index });
     return;
   }
-  const replaced = playerField[index];
-  const cost = summonCost(card, replaced);
   const controller = new AbortController();
   actionSequence = controller;
   const { signal } = controller;
@@ -765,6 +815,7 @@ function render() {
     ? (onlineSnapshot ? onlineSnapshot.outcome || "Opponent disconnected" : playerAlive ? "Victory" : "Defeat")
     : null;
   winOverlay.hidden = outcome !== "Victory";
+  if (ended) stopBattleMusic();
   const canAct = !ended && !actionSequence && (!onlineSnapshot || onlineCanAct());
   const usingAbility = actor instanceof Protagonist;
   const eligible = selectedSkill && canAct
@@ -877,13 +928,17 @@ function render() {
     title.textContent = "Choose a skill";
     const remaining = actor.actionsRemaining;
     status.textContent = `${actor.definition.name} · ${actor.mp} MP · ${remaining} action${remaining === 1 ? "" : "s"} left.`;
-    for (const skill of actor.definition.skills) {
+    for (const skill of demonActions(actor)) {
       const button = actionButton("", () => {
         selectedSkill = skill;
         render();
       }, "skill");
       button.disabled = !skillAvailable(actor, skill, cards);
-      button.append(...skillSummary(skill, actor));
+      if (skill === BASIC_ATTACK) {
+        button.append(element("strong", "skill-name", skill.name),
+          element("span", "skill-effect", basicAttackText(actor.definition)));
+      }
+      else button.append(...skillSummary(skill, actor));
       actions.append(button);
     }
     actions.append(actionButton("Cancel", () => {
@@ -926,7 +981,9 @@ window.addEventListener("click", event => {
 }, true);
 
 try {
-  const [response, protagonistResponse] = await Promise.all([fetch("./cards.json"), fetch("./protagonists.json")]);
+  const [response, protagonistResponse] = await Promise.all([
+    fetch("./cards.json"), fetch("./protagonists.json"), musicPlaylistReady,
+  ]);
   if (!response.ok) throw new Error(`Card database returned HTTP ${response.status}.`);
   if (!protagonistResponse.ok) throw new Error(`Protagonist database returned HTTP ${protagonistResponse.status}.`);
   database = await response.json();
@@ -945,6 +1002,7 @@ try {
       resetDuel();
     },
     leaveOnline() {
+      stopBattleMusic();
       cancelActionSequence();
       onlineMenu?.leave();
       onlineSnapshot = null;

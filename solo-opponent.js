@@ -1,4 +1,4 @@
-import { eligibleTargets, skillAvailable, useSkill } from "./rules.js";
+import { BASIC_ATTACK, basicAttackRange, demonActions, eligibleTargets, skillAvailable, useSkill } from "./rules.js";
 
 export class SoloOpponent {
   *summon(hand, field, magnetite) {
@@ -52,16 +52,21 @@ export class SoloOpponent {
 
   #pickSkill(demon, cards) {
     const candidates = [];
-    for (const skill of demon.definition.skills) {
+    for (const skill of demonActions(demon)) {
       if (!skillAvailable(demon, skill, cards)) continue;
       const healing = (skill.effects ?? []).reduce((total, effect) =>
         effect.stat === "hp" && effect.amount > 0 ? total + effect.amount : total, 0);
       const attack = skill.kind === "attack";
       if (!attack && !healing) continue;
+      let baseDamage = skill.damage;
+      if (skill === BASIC_ATTACK) {
+        const { min, max } = basicAttackRange(demon.definition);
+        baseDamage = min + (max - min) / 2;
+      }
       const targets = eligibleTargets(demon, skill, cards);
       const score = target => {
         if (attack && target.side !== demon.side) {
-          const damage = target.damageTaken(demon.outgoingDamage(skill));
+          const damage = target.damageTaken(demon.outgoingDamage(skill, baseDamage));
           const nearDeath = target.hp <= damage || target.hp <= target.definition.hp / 4;
           return (nearDeath ? 1000 : 1) + Math.min(damage, target.hp);
         }

@@ -3,9 +3,20 @@ const targetSides = new Set(["self", "ally", "enemy", "any"]);
 const modifierDurations = new Set(["turn", "nextTurn", "nextAttack"]);
 
 export const MAX_DECK_SIZE = 10;
+export const BASIC_ATTACK = Object.freeze({
+  name: "ATTACK",
+  kind: "attack",
+  mpCost: 0,
+  target: Object.freeze({ side: "enemy", count: 1 }),
+});
 
 export function summonCost(incoming, outgoing) {
   return Math.max(0, incoming.magnetite - (outgoing?.definition.magnetite ?? 0));
+}
+
+export function basicAttackRange(definition) {
+  const { min, max } = definition.basicAttack ?? {};
+  return integer(min, 1) && integer(max, min) ? { min, max } : { min: 10, max: 10 };
 }
 
 function integer(value, minimum) {
@@ -96,8 +107,8 @@ export class DuelCard {
       .reduce((product, modifier) => product * modifier.multiplier, 1);
   }
 
-  outgoingDamage(skill) {
-    return skill.damage * this.#damageMultiplier("damageDealt");
+  outgoingDamage(skill, baseDamage = skill.damage) {
+    return baseDamage * this.#damageMultiplier("damageDealt");
   }
 
   damageTaken(damage) {
@@ -138,19 +149,29 @@ export function eligibleTargets(actor, skill, cards) {
   });
 }
 
+export function demonActions(card) {
+  const skills = card.definition.skills;
+  return skills.some(skill => card.mp >= skill.mpCost) ? skills : [BASIC_ATTACK];
+}
+
 export function skillAvailable(actor, skill, cards) {
-  return actor.actionsRemaining > 0 && actor.hp > 0 && actor.mp > 0 && actor.mp >= skill.mpCost &&
+  return cards.includes(actor) && actor.actionsRemaining > 0 && actor.hp > 0 &&
+    demonActions(actor).includes(skill) && actor.mp >= skill.mpCost &&
     eligibleTargets(actor, skill, cards).length >= (skill.target.count === "all" ? 1 : skill.target.count);
 }
 
 export function useSkill(actor, skill, targets, cards) {
-  if (!cards.includes(actor) || !actor.definition.skills.includes(skill) ||
-      !skillAvailable(actor, skill, cards) || !validSkillTargets(actor, skill, targets, cards)) {
+  if (!skillAvailable(actor, skill, cards) || !validSkillTargets(actor, skill, targets, cards)) {
     throw new Error("That skill or target selection is unavailable.");
   }
 
   actor.spendAction(skill.mpCost);
-  const results = applySkillEffects(skill, targets, skill.kind === "attack" ? actor.outgoingDamage(skill) : 0);
+  let baseDamage = skill.damage;
+  if (skill === BASIC_ATTACK) {
+    const { min, max } = basicAttackRange(actor.definition);
+    baseDamage = min + Math.floor(Math.random() * (max - min + 1));
+  }
+  const results = applySkillEffects(skill, targets, skill.kind === "attack" ? actor.outgoingDamage(skill, baseDamage) : 0);
   if (skill.kind === "attack") actor.spendAttackModifiers();
   return results;
 }

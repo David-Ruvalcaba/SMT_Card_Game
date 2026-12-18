@@ -1,4 +1,4 @@
-import { DuelCard, isPlayableCard, MAX_DECK_SIZE, summonCost, useSkill } from "./rules.js";
+import { BASIC_ATTACK, DuelCard, isPlayableCard, MAX_DECK_SIZE, summonCost, useSkill } from "./rules.js";
 
 export const HAND_SIZE = 5;
 export const FIELD_SIZE = 4;
@@ -78,8 +78,9 @@ export function createOnlineDuel(definitions, decks, magnetitePerTurn) {
       }
       case "USE_SKILL": {
         const actor = player.field.find(card => card?.instanceId === action.card);
-        const skill = Number.isInteger(action.skill) ? actor?.definition.skills[action.skill] : null;
-        if (!skill || !Array.isArray(action.targets) || action.targets.length > FIELD_SIZE * 2) {
+        const skill = action.skill === "basicAttack" ? BASIC_ATTACK :
+          Number.isInteger(action.skill) ? actor?.definition.skills[action.skill] : null;
+        if (!actor || !skill || !Array.isArray(action.targets) || action.targets.length > FIELD_SIZE * 2) {
           throw new Error("Invalid skill or targets.");
         }
         const active = activeCards();

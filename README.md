@@ -3,6 +3,8 @@ This is a fan made card game based on and utilizing assets from SMTIV
 
 ## Game code
 
+Put battle MP3s in `music/` and list their filenames in `music/playlist.json`, for example `["battle.mp3", "boss.mp3"]`. Each solo duel randomly selects one track and loops it until the duel ends. The Music button pauses or resumes playback.
+
 Edit `protagonists.json` to change the solo protagonist roster. Each entry has a name, portrait path, starting HP, Magnetite per turn, and an array of abilities. Abilities use the same attack and support fields as demon skills and spend the protagonist's one ability use per turn. A `self` ability adjusts the protagonist's HP. Other ability targets are active demons.
 
 In solo play, the opponent opens with its starting demon and spends its first Magnetite on summons. After the player ends their first turn, the opponent starts drawing cards and using recovery and attack skills in addition to summoning. On a regular opponent turn that begins with an empty player field, the opponent can also make one direct strike against the protagonist. Reaching zero protagonist HP ends the match in defeat. Clear the opponent's active field to win, even if it still has cards in hand or in its deck.

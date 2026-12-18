@@ -1377,6 +1377,7 @@
     },
     {
       "id": "divine-angel",
+      "basicAttack": { "min": 10, "max": 20 },
       "type": "Divine",
       "name": "Angel",
       "image": "Sprites/Demons/Divine/Status/Angel.png",
