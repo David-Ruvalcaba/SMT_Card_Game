@@ -2,6 +2,7 @@
   {
     "name": "Demi-fiend",
     "image": "Sprites/Protagonists/Demi-fiend.webp",
+    "musicPlaylist": "demi-fiend.json",
     "hp": 100,
     "magnetitePerTurn": 5,
     "abilities": [
@@ -12,6 +13,7 @@
   {
     "name": "Flynn",
     "image": "Sprites/Protagonists/Flynn.webp",
+    "musicPlaylist": "flynn.json",
     "hp": 85,
     "magnetitePerTurn": 6,
     "abilities": [
@@ -22,6 +24,7 @@
   {
     "name": "Nanashi",
     "image": "Sprites/Protagonists/Nanashi.webp",
+    "musicPlaylist": "nanashi.json",
     "hp": 90,
     "magnetitePerTurn": 5,
     "abilities": [

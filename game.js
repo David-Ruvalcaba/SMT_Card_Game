@@ -9,9 +9,27 @@ import { animateDefeat, animateSkill, animateSummon } from "./duel-motion.js";
 const board = document.querySelector("#board");
 const musicToggle = document.querySelector("#music-toggle");
 const battleMusic = new Audio();
+const skillAudio = new Audio();
+const defeatAudio = new Audio();
 battleMusic.volume = 0.35;
+skillAudio.volume = 0.65;
+defeatAudio.volume = skillAudio.volume;
 battleMusic.loop = true;
-let musicTracks = [];
+const DEFAULT_MUSIC_PLAYLIST = "playlist.json";
+const musicPlaylists = new Map();
+
+for (const [id, channels] of [["music-volume", [battleMusic]], ["effects-volume", [skillAudio, defeatAudio]]]) {
+  const slider = document.querySelector(`#${id}`);
+  slider.addEventListener("input", () => {
+    for (const audio of channels) audio.volume = slider.valueAsNumber / 100;
+  });
+}
+
+function playSound(audio, filename) {
+  if (typeof filename !== "string" || !/\.(mp3|wav|ogg)$/i.test(filename) || audio.volume === 0) return;
+  audio.src = `./sounds/${encodeURIComponent(filename)}`;
+  audio.play().catch(() => {});
+}
 
 function playBattleMusic() {
   if (!battleMusic.getAttribute("src") || musicToggle.getAttribute("aria-pressed") !== "true") return;
@@ -32,15 +50,23 @@ musicToggle.addEventListener("click", () => {
   else battleMusic.pause();
 });
 
-const musicPlaylistReady = fetch("./music/playlist.json").then(response => response.ok ? response.json() : []).then(files => {
-  if (!Array.isArray(files)) return;
-  musicTracks = files.filter(file => typeof file === "string" && file.toLowerCase().endsWith(".mp3"))
-    .map(file => `./music/${encodeURIComponent(file)}`);
-  if (musicTracks.length) musicToggle.setAttribute("aria-pressed", "true");
-}).catch(() => {});
+async function loadMusicPlaylist(name) {
+  try {
+    const response = await fetch(`./music/${encodeURIComponent(name)}`);
+    if (!response.ok) return;
+    const files = await response.json();
+    if (!Array.isArray(files)) return;
+    const tracks = files.filter(file => typeof file === "string" && file.toLowerCase().endsWith(".mp3"))
+      .map(file => `./music/${encodeURIComponent(file)}`);
+    if (tracks.length) musicPlaylists.set(name, tracks);
+  } catch {
+    // A duel can use the default playlist or run without music.
+  }
+}
 const winOverlay = document.querySelector("#win-overlay");
 const hand = document.querySelector("#hand");
 const handCardPreview = document.querySelector("#hand-card-preview");
+const replaceConfirm = document.querySelector("#replace-confirm");
 const protagonistPortrait = document.querySelector("#protagonist-portrait");
 const drawCount = document.querySelector("#draw-count");
 const drawDeck = document.querySelector("#draw-deck");
@@ -78,6 +104,9 @@ let actionSequence;
 let opponentActing = false;
 
 function cancelActionSequence() {
+  if (replaceConfirm.open) replaceConfirm.close("cancel");
+  skillAudio.pause();
+  defeatAudio.pause();
   actionSequence?.abort();
   actionSequence = null;
   opponentActing = false;
@@ -115,6 +144,9 @@ let onlineDisconnected = false;
 
 function resetDuel() {
   cancelActionSequence();
+  const musicTracks = musicPlaylists.get(protagonist.definition.musicPlaylist)
+    ?? musicPlaylists.get(DEFAULT_MUSIC_PLAYLIST) ?? [];
+  stopBattleMusic();
   if (musicTracks.length) {
     battleMusic.src = musicTracks[Math.floor(Math.random() * musicTracks.length)];
     musicToggle.hidden = false;
@@ -168,6 +200,7 @@ function renderEnemyHand() {
 }
 
 function applyOnlineState(state) {
+  if (replaceConfirm.open) replaceConfirm.close("cancel");
   const previous = onlineSnapshot;
   const opening = !onlineSnapshot;
   onlineSnapshot = state;
@@ -518,7 +551,7 @@ async function resolveSkill(chosenTargets) {
   });
   feedback = `${actor.definition.name} used ${used.name}. ${descriptions.join(" · ")}.`;
   clearSelection();
-  await playSkillMotion(acting, used.kind, results, controller.signal);
+  await playSkillMotion(acting, used, results, controller.signal);
   if (controller.signal.aborted) return;
   actionSequence = null;
   render();
@@ -530,11 +563,16 @@ function cardNode(card) {
   return card instanceof Protagonist ? protagonistPortrait : cardNodes.get(card);
 }
 
-async function playSkillMotion(acting, kind, results, signal) {
+async function playSkillMotion(acting, skill, results, signal) {
   render();
-  await animateSkill(acting, kind, results, cardNode, signal);
+  const customSound = skill === BASIC_ATTACK ? acting.definition.basicAttack?.soundEffect : skill.soundEffect;
+  const defaultSound = skill.kind === "support" ? "shield.wav" :
+    acting instanceof Protagonist ? "cartoonpunch.wav" : undefined;
+  await animateSkill(acting, skill.kind, results, cardNode, signal,
+    () => playSound(skillAudio, customSound ?? defaultSound));
   if (signal.aborted) return;
   const defeated = results.map(result => result.card).filter(card => card.hp === 0 && !(card instanceof Protagonist));
+  if (defeated.length) playSound(defeatAudio, "woosh_fire-2.wav");
   await Promise.all(defeated.map(card => animateDefeat(cardNode(card), graveyardSlots[card.side], signal)));
   if (!signal.aborted) moveDestroyedCards();
 }
@@ -678,13 +716,20 @@ function canSummon(card, index) {
 }
 
 async function summonTo(index, card = summonCard, origin = cardNode(card)?.getBoundingClientRect()) {
-  if (!canSummon(card, index)) return;
+  if (replaceConfirm.open || !canSummon(card, index)) return;
   const replaced = playerField[index];
   const cost = summonCost(card, replaced);
-  if (replaced && !window.confirm(
-    `Replace ${replaced.definition.name} with ${card.definition.name} for ${cost} Magnetite? ` +
-    `${replaced.definition.name} will go to your graveyard.`,
-  )) return;
+  if (replaced) {
+    replaceConfirm.querySelector("#replace-confirm-cost").textContent = `${cost} Magnetite`;
+    replaceConfirm.querySelector("#replace-confirm-details").textContent =
+      `${card.definition.name} will take the slot. ${replaced.definition.name} will go to your graveyard.`;
+    replaceConfirm.returnValue = "cancel";
+    const confirmation = new Promise(resolve => {
+      replaceConfirm.addEventListener("close", () => resolve(replaceConfirm.returnValue), { once: true });
+    });
+    replaceConfirm.showModal();
+    if (await confirmation !== "replace" || playerField[index] !== replaced || !canSummon(card, index)) return;
+  }
   if (onlineSnapshot) {
     onlineMenu.submit({ type: "PLAY_CARD", card: card.instanceId, slot: index });
     return;
@@ -982,12 +1027,20 @@ window.addEventListener("click", event => {
 
 try {
   const [response, protagonistResponse] = await Promise.all([
-    fetch("./cards.json"), fetch("./protagonists.json"), musicPlaylistReady,
+    fetch("./cards.json"), fetch("./protagonists.json"),
   ]);
   if (!response.ok) throw new Error(`Card database returned HTTP ${response.status}.`);
   if (!protagonistResponse.ok) throw new Error(`Protagonist database returned HTTP ${protagonistResponse.status}.`);
   database = await response.json();
   const protagonists = (await protagonistResponse.json()).map(Protagonist.parseDefinition);
+  const playlistNames = new Set([DEFAULT_MUSIC_PLAYLIST]);
+  for (const { musicPlaylist } of protagonists) {
+    if (typeof musicPlaylist === "string" && musicPlaylist.toLowerCase().endsWith(".json")) {
+      playlistNames.add(musicPlaylist);
+    }
+  }
+  await Promise.all([...playlistNames].map(loadMusicPlaylist));
+  if (musicPlaylists.size) musicToggle.setAttribute("aria-pressed", "true");
   if (!protagonists.length) throw new Error("Add at least one protagonist to start a match.");
   database.cards = database.cards.map(card => resolveCardSkills(card, database.skillTemplates ?? {}));
   if (!Number.isSafeInteger(database.demo.magnetitePerTurn) || database.demo.magnetitePerTurn < 0) {
@@ -1066,7 +1119,7 @@ try {
         render();
         await animateSummon(cardNode(move.summoned), enemyHand.getBoundingClientRect(), signal);
       } else {
-        await playSkillMotion(move.actor, move.kind, move.results, signal);
+        await playSkillMotion(move.actor, move.skill, move.results, signal);
       }
       if (signal.aborted) return;
     }

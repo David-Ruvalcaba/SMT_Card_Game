@@ -31,8 +31,12 @@ export function animateDefeat(node, graveyard, signal) {
   ], 380, signal);
 }
 
-export async function animateSkill(actor, kind, results, cardNode, signal) {
-  if (signal.aborted || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+export async function animateSkill(actor, kind, results, cardNode, signal, onImpact) {
+  if (signal.aborted) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    onImpact();
+    return;
+  }
   const source = cardNode(actor);
   const attacking = kind === "attack";
   const target = cardNode(results[0]?.card);
@@ -57,6 +61,7 @@ export async function animateSkill(actor, kind, results, cardNode, signal) {
     ], 210, signal);
   }
   if (signal.aborted) return;
+  onImpact();
   await Promise.all(results.map(async ({ card, changes }) => {
     const node = cardNode(card);
     if (!node) return;

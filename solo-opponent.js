@@ -29,7 +29,7 @@ export class SoloOpponent {
         if (!move) break;
         const results = useSkill(demon, move.skill, move.targets, cards);
         yield {
-          actor: demon, kind: move.skill.kind, results,
+          actor: demon, skill: move.skill, results,
           message: `${demon.definition.name} used ${move.skill.name} on ${move.targets.map(card => card.definition.name).join(", ")}.`,
         };
       }
@@ -42,7 +42,7 @@ export class SoloOpponent {
         const before = protagonist.hp;
         protagonist.applyEffects([{ stat: "hp", amount: -attack.damage }]);
         yield {
-          actor: attacker, kind: "attack",
+          actor: attacker, skill: attack,
           results: [{ card: protagonist, changes: [{ stat: "hp", amount: protagonist.hp - before }] }],
           message: `${attacker.definition.name} dealt ${before - protagonist.hp} damage to ${protagonist.definition.name}.`,
         };

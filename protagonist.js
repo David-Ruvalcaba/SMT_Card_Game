@@ -4,7 +4,7 @@ export class Protagonist {
   #abilityUsed = false;
 
   static parseDefinition(definition) {
-    const { name, image, hp, magnetitePerTurn, abilities } = definition;
+    const { name, image, hp, magnetitePerTurn, abilities, musicPlaylist } = definition;
     if (!name || !image || !Number.isSafeInteger(hp) || hp < 1 ||
         !Number.isSafeInteger(magnetitePerTurn) || magnetitePerTurn < 0 ||
         !Array.isArray(abilities) || !abilities.length) {
@@ -18,7 +18,7 @@ export class Protagonist {
       }
       return skill;
     });
-    return { name, image, hp, magnetitePerTurn, abilities: checked };
+    return { name, image, hp, magnetitePerTurn, abilities: checked, musicPlaylist };
   }
 
   constructor(definition, deck) {

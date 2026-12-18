@@ -183,13 +183,19 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
   inset: auto 0 5px;
   width: min(100%, 500px);
   margin-inline: auto;
+  pointer-events: none;
+}
+.hand-card-preview, .replace-confirm {
   padding: 9px;
   border: 1px solid var(--accent, var(--silver));
   border-radius: 9px;
   background: linear-gradient(160deg, #343434e8, #111111d9);
   box-shadow: 0 8px 22px #0008;
-  pointer-events: none;
 }
+.replace-confirm { width: min(440px, calc(100% - 28px)); padding: 14px; color: inherit; }
+.replace-confirm::backdrop { background: #08080880; }
+.replace-confirm p { color: var(--muted); font-size: .85rem; }
+.replace-confirm-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
 .hand-preview-heading, .hand-preview-skills { display: flex; gap: 6px; }
 .hand-preview-heading { align-items: baseline; flex-wrap: wrap; margin-bottom: 6px; }
 .hand-preview-heading h3 { margin: 0; font-size: 1rem; }
@@ -241,6 +247,10 @@ h1 { font: 500 clamp(1.65rem, 5vw, 2.4rem)/1 Georgia, serif; letter-spacing: -.0
 .player-tools { display: grid; grid-template-columns: max-content minmax(0, 520px); align-items: start; justify-content: center; gap: 12px; }
 .turn-bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 9px; font-size: .84rem; }
 #turn { color: var(--muted); }
+.audio-settings { color: var(--silver); }
+.audio-settings summary { cursor: pointer; }
+.audio-settings label { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.audio-settings input { width: 70px; }
 .magnetite-budget { display: grid; justify-items: center; gap: 2px; }
 #magnetite-change {
   min-height: 1em;

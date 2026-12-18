@@ -97,6 +97,11 @@
               <span id="magnetite-change" role="status" aria-atomic="true"></span>
             </div>
             <button id="end-turn" class="quiet" type="button" disabled>End turn</button>
+            <details class="audio-settings">
+              <summary>Audio</summary>
+              <label>Music <input id="music-volume" type="range" min="0" max="100" value="35"></label>
+              <label>Effects <input id="effects-volume" type="range" min="0" max="100" value="65"></label>
+            </details>
           </div>
           <section class="controls" aria-labelledby="action-title">
             <h2 id="action-title">Loading duel</h2>
@@ -121,6 +126,17 @@
         </section>
       </div>
     </section>
+    <dialog id="replace-confirm" class="replace-confirm" aria-labelledby="replace-confirm-title" aria-describedby="replace-confirm-details">
+      <header class="hand-preview-heading">
+        <h3 id="replace-confirm-title">Replace demon?</h3>
+        <span id="replace-confirm-cost" class="hand-preview-cost"></span>
+      </header>
+      <p id="replace-confirm-details"></p>
+      <form method="dialog" class="replace-confirm-actions">
+        <button type="submit" value="cancel" class="quiet" autofocus>Cancel</button>
+        <button type="submit" value="replace" class="quiet">Replace</button>
+      </form>
+    </dialog>
     <dialog id="graveyard" aria-labelledby="graveyard-title">
       <div class="graveyard-heading">
         <h2 id="graveyard-title">Graveyard</h2>
