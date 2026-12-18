@@ -16,7 +16,10 @@ skillAudio.volume = 0.65;
 defeatAudio.volume = skillAudio.volume;
 battleMusic.loop = true;
 const DEFAULT_MUSIC_PLAYLIST = "playlist.json";
+const MENU_THEME = "./music/Main%20Theme.mp3";
 const musicPlaylists = new Map();
+let musicTrack;
+let musicEnabled = true;
 
 for (const [id, channels] of [["music-volume", [battleMusic]], ["effects-volume", [skillAudio, defeatAudio]]]) {
   const slider = document.querySelector(`#${id}`);
@@ -31,23 +34,32 @@ function playSound(audio, filename) {
   audio.play().catch(() => {});
 }
 
-function playBattleMusic() {
-  if (!battleMusic.getAttribute("src") || musicToggle.getAttribute("aria-pressed") !== "true") return;
-  battleMusic.play().catch(error => {
-    if (error.name !== "AbortError") musicToggle.setAttribute("aria-pressed", "false");
-  });
+function playMusic() {
+  if (musicTrack && musicEnabled) battleMusic.play().catch(() => {});
 }
 
-function stopBattleMusic() {
+function selectMusic(track) {
+  if (musicTrack === track) return;
   battleMusic.pause();
-  musicToggle.hidden = true;
+  musicTrack = track;
+  musicToggle.hidden = !track;
+  if (track) {
+    battleMusic.src = track;
+    playMusic();
+  }
 }
 
+battleMusic.addEventListener("playing", () => musicToggle.setAttribute("aria-pressed", "true"));
+battleMusic.addEventListener("pause", () => musicToggle.setAttribute("aria-pressed", "false"));
 musicToggle.addEventListener("click", () => {
-  const enabled = musicToggle.getAttribute("aria-pressed") !== "true";
-  musicToggle.setAttribute("aria-pressed", String(enabled));
-  if (enabled) playBattleMusic();
+  musicEnabled = battleMusic.paused;
+  if (musicEnabled) playMusic();
   else battleMusic.pause();
+});
+document.addEventListener("click", event => {
+  if (event.isTrusted && !musicToggle.contains(event.target) && musicTrack === MENU_THEME && battleMusic.paused) {
+    playMusic();
+  }
 });
 
 async function loadMusicPlaylist(name) {
@@ -146,12 +158,8 @@ function resetDuel() {
   cancelActionSequence();
   const musicTracks = musicPlaylists.get(protagonist.definition.musicPlaylist)
     ?? musicPlaylists.get(DEFAULT_MUSIC_PLAYLIST) ?? [];
-  stopBattleMusic();
-  if (musicTracks.length) {
-    battleMusic.src = musicTracks[Math.floor(Math.random() * musicTracks.length)];
-    musicToggle.hidden = false;
-    playBattleMusic();
-  }
+  selectMusic(undefined);
+  selectMusic(musicTracks[Math.floor(Math.random() * musicTracks.length)]);
   protagonist = new Protagonist(protagonist.definition, protagonist.deck);
   const matchDeck = protagonist.deck;
   if (matchDeck.length < HAND_SIZE || database.demo.opponentDeck.length < HAND_SIZE) {
@@ -203,6 +211,7 @@ function applyOnlineState(state) {
   if (replaceConfirm.open) replaceConfirm.close("cancel");
   const previous = onlineSnapshot;
   const opening = !onlineSnapshot;
+  if (opening) selectMusic(undefined);
   onlineSnapshot = state;
   onlinePending = false;
   onlineDisconnected = false;
@@ -860,7 +869,7 @@ function render() {
     ? (onlineSnapshot ? onlineSnapshot.outcome || "Opponent disconnected" : playerAlive ? "Victory" : "Defeat")
     : null;
   winOverlay.hidden = outcome !== "Victory";
-  if (ended) stopBattleMusic();
+  if (ended) selectMusic(MENU_THEME);
   const canAct = !ended && !actionSequence && (!onlineSnapshot || onlineCanAct());
   const usingAbility = actor instanceof Protagonist;
   const eligible = selectedSkill && canAct
@@ -1040,7 +1049,6 @@ try {
     }
   }
   await Promise.all([...playlistNames].map(loadMusicPlaylist));
-  if (musicPlaylists.size) musicToggle.setAttribute("aria-pressed", "true");
   if (!protagonists.length) throw new Error("Add at least one protagonist to start a match.");
   database.cards = database.cards.map(card => resolveCardSkills(card, database.skillTemplates ?? {}));
   if (!Number.isSafeInteger(database.demo.magnetitePerTurn) || database.demo.magnetitePerTurn < 0) {
@@ -1048,6 +1056,9 @@ try {
   }
   definitions = new Map(database.cards.map(card => [card.id, card]));
   deckMenu = setupDeckBuilder(database, {
+    onViewChange: view => {
+      if (view !== "board") selectMusic(MENU_THEME);
+    },
     inspect: definition => openInspector({ ...definition, definition }, true),
     protagonists,
     play: (definition, deck) => {
@@ -1055,7 +1066,6 @@ try {
       resetDuel();
     },
     leaveOnline() {
-      stopBattleMusic();
       cancelActionSequence();
       onlineMenu?.leave();
       onlineSnapshot = null;

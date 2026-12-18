@@ -9,7 +9,7 @@ function searchText(value) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 }
 
-export function setupDeckBuilder(database, { inspect, play, leaveOnline, protagonists }) {
+export function setupDeckBuilder(database, { inspect, play, leaveOnline, protagonists, onViewChange }) {
   const get = id => document.getElementById(id);
   const views = ["main-menu", "build-menu", "prebuilt-menu", "library", "protagonist-menu", "online-menu", "board"];
   const prebuilt = {
@@ -93,6 +93,7 @@ export function setupDeckBuilder(database, { inspect, play, leaveOnline, protago
     get("reset").hidden = view !== "board";
     get("deck-box").hidden = view !== "library";
     updateDeck();
+    onViewChange?.(view);
     document.querySelector(`#${view} button:not([disabled])`)?.focus({ preventScroll: true });
   }
 
